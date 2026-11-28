@@ -45,12 +45,20 @@ All notable changes to this guide. Format: [Keep a Changelog](https://keepachang
     `#typische-effekte`.
 
 ### Added
-- Texts for three web fixes on master, not yet in the pilot zone (platform#277, #278, #280), with the pilot hint:
-  chapter 2 „Farben“ (orange while a registration is under way, red only for rejected, revoked or invalid) and
+- Pilot release of 28.11.2026, 16:38 (backend 1.23.0, web 1.31.0, billing 1.14.0), with the pilot hint: „Aktiv ab“ as
+  the requested day of the activation for online communities (platform#272). Chapter 2: step 4 of „Neues Mitglied
+  anlegen“, „Aktiv am …“ (start is the later of „Mitglied seit“ and „Aktiv ab“, at most 30 working days ahead, nothing
+  is sent beyond), new section „Aktiv ab: Wunschtermin und Aktivierungsdatum“ (labels by state, grid operator's date
+  after the activation, „Zählpunkt aktiv ab …“, re-activation keeps the first date, offline unchanged), adding a
+  metering point to a member; chapter 8 „Zählpunkt aktivieren“ with the new image `prozesse-aktivieren`. „Was ist
+  neu?“ lists it under „In der Pilot-Zone“. The demo data set RC100100 online again (as in the fixture), so the meter
+  images show the field of an online community.
+- Texts for three web fixes of the same pilot release (platform#277, #278, #280), with the pilot hint: chapter 2 „Farben“ (orange while a registration is under way, red only for rejected, revoked or invalid) and
   „Neues Mitglied anlegen“ step 6 („Registrieren“ refused without an added metering point or with an unsaved metering
   point form); chapter 3 „Gut zu wissen“ (hint below the send button when the mails went out with the default text).
   „Was ist neu?“ lists the colours and the registration rule under „In der Pilot-Zone“; the hint is not listed (no
-  changed task). The pilot hints of steps 6 and „Gut zu wissen“ sit in the affected list item, not under the heading. Merge only after the pilot release of web and billing with these fixes.
+  changed task).
+  The pilot hints of step 6 and „Gut zu wissen“ sit in the affected list item, not under the heading.
 - Pilot release of 28.11.2026 (web 1.30.0, billing 1.13.1, eda-xp 1.6.1), chapter 5 with the pilot hint: „Format der
   Dateien“ (SEPA in ISO 20022 version 2019, pain.008.001.08 / pain.001.001.09) and „Kopf je Zählpunkt“ (equipment
   number back in the block header, discount in the same parenthesis). „Was ist neu?“ lists both under „In der

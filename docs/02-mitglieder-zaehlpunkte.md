@@ -114,10 +114,15 @@ Lege zuerst die [Tarife](04-tarife.md) an — beim Zählpunkt wählst du einen d
    Pflicht; mit **Adresse vom Besitzer übernehmen** wird die Adresse des Mitglieds eingetragen. Gehört die Nummer schon
    einem anderen Mitglied der Gemeinschaft, siehe
    [Zählpunkt verschieben oder Besitzer wechselt](#zahlpunkt-verschieben-oder-besitzer-wechselt).
-    - Bei Gemeinschaften mit Online-Anbindung lässt du das Datum **Aktiv ab …** leer: Es kommt mit der Meldung des
-      Netzbetreibers.
+    - Bei Gemeinschaften mit Online-Anbindung ist **Aktiv ab (noch nicht beantragt)** der Tag, für den eegFaktura die
+      Aktivierung beim Netzbetreiber beantragt (Wunschtermin). Ohne eigene Wahl ist das morgen; der Kalender bietet
+      Tage von morgen bis höchstens 30 Arbeitstage im Voraus an. Siehe [Aktiv ab](#aktiv-ab).
+
+        --8<-- "pilot.md"
+
     - Bei Gemeinschaften ohne Online-Anbindung wählst du zusätzlich den **Status** („Noch nicht registriert“ oder
       „Bereits registriert“) und trägst **Aktiv ab …** ein.
+
 5. Klicke auf **Hinzufügen** — erst damit steht der Zählpunkt in der Liste. Weitere Zählpunkte fügst du genauso
    hinzu.
 6. Klicke auf **Registrieren**. Verlässt du die Seite vor dem Speichern, fragt eegFaktura nach.
@@ -135,11 +140,15 @@ Lege zuerst die [Tarife](04-tarife.md) an — beim Zählpunkt wählst du einen d
 
 ### Aktiv am …: ab wann das Mitglied teilnimmt {#aktiv-am}
 
-Das Datum **Aktiv am …** ist mit heute vorbelegt. eegFaktura speichert es als „Mitglied seit“ und meldet die
-Zählpunkte beim Zulassen ab diesem Tag beim Netzbetreiber an, frühestens ab morgen. Du kannst auch einen späteren Tag
-wählen, z. B. den Ersten des nächsten Abrechnungszeitraums. Nach den Regeln der Marktkommunikation darf er höchstens
-**30 Arbeitstage nach dem Zulassen** liegen; liegt er weiter weg, lehnt der Netzbetreiber die Anmeldung ab. Lass das
-Mitglied dann erst später zu. eegFaktura prüft das nicht.
+--8<-- "pilot.md"
+
+Das Datum **Aktiv am …** ist mit heute vorbelegt. eegFaktura speichert es als „Mitglied seit“. Du kannst auch einen
+späteren Tag wählen, z. B. den Ersten des nächsten Abrechnungszeitraums. Bei Gemeinschaften mit Online-Anbindung
+beginnt die Anmeldung eines Zählpunkts beim Zulassen am späteren Tag aus „Mitglied seit“ und seinem
+[Aktiv ab](#aktiv-ab), frühestens morgen. Entscheidet „Mitglied seit“, nennt der Dialog zum Zulassen das je Zählpunkt
+(„… es gilt „Mitglied seit““); zulassen kannst du trotzdem. Nach den Regeln der Marktkommunikation darf die Anmeldung
+höchstens **30 Arbeitstage im Voraus** beginnen. Läge der Beginn später, sendet eegFaktura nichts und nennt den letzten
+erlaubten Tag: Ändere dann „Aktiv ab“ am Zählpunkt oder „Mitglied seit“ am Mitglied, oder lass das Mitglied später zu.
 
 **Tipp:** Mitgliedsbeitrag und Zählpunktgebühr kommen je Abrechnung in voller Höhe, nicht anteilig nach Tagen, sobald
 für den Zeitraum Energiedaten da sind (siehe [Vorschau erstellen](05-abrechnung.md#vorschau-erstellen)). Wird ein
@@ -270,9 +279,31 @@ der neuen Richtung.
 Prozessen „Verbraucher - Name - Nummer“ bzw. „Erzeuger - Name - Nummer“ — praktisch bei mehreren Anlagen eines
 Mitglieds.
 
-**Aktiv ab:** Bei Online-Anmeldungen setzt eegFaktura das Datum aus der Meldung des Netzbetreibers, beim Import aus
-der Spalte „registriert seit“. Es begrenzt, ab wann Energiedaten angefordert und abgerechnet werden; ändere es nur,
-wenn es nicht zum Netzbetreiber passt.
+### Aktiv ab: Wunschtermin und Aktivierungsdatum {#aktiv-ab}
+
+--8<-- "pilot.md"
+
+Das Datum **Aktiv ab** begrenzt, ab wann Energiedaten angefordert und abgerechnet werden.
+
+Bei Gemeinschaften **mit Online-Anbindung** ist es vor der Aktivierung der **Wunschtermin**: der Tag, für den
+eegFaktura die Aktivierung beim Netzbetreiber beantragt. Wählbar ist jeder Tag von morgen bis höchstens 30 Arbeitstage
+im Voraus; andere Tage bietet der Kalender nicht an. Hat dein Netzbetreiber eigene Regeln für den Tag (z. B. nur
+bestimmte Tage), musst du dich danach richten. Die Beschriftung des Felds zeigt den Stand:
+
+| Beschriftung | Stand | Ändern |
+|--------------|-------|--------|
+| Aktiv ab (noch nicht beantragt) | neuer Zählpunkt, die Anmeldung ist noch nicht gesendet (z. B. Mitglied noch nicht zugelassen) | ja |
+| Aktiv ab (beantragt) | die Anmeldung läuft beim Netzbetreiber | nein, bis zum Abschluss oder zur Ablehnung |
+| Aktiv ab … | abgewiesen, ungültig, aufgehoben oder inaktiv | ja: der Tag der nächsten Anmeldung (**Prozesse → Zählpunkt aktivieren**) |
+| Aktiv ab (vom Netzbetreiber gemeldet) | aktiv | nein, nur der [Support](einrichtung-hilfe.md#hilfe-und-support) |
+
+Mit der Aktivierung gilt das **Datum des Netzbetreibers**. Meldet der Netzbetreiber die Aktivierung schon vor diesem
+Tag, steht beim Zählpunkt „Zählpunkt aktiv ab TT.MM.JJJJ“ statt „Zählpunkt aktiv“; Energiedaten und Abrechnung zählen
+erst ab diesem Tag. Wird ein inaktiver oder aufgehobener Zählpunkt beim selben Mitglied wieder aktiviert, bleibt das
+Datum der ersten Aktivierung erhalten.
+
+Bei Gemeinschaften **ohne Online-Anbindung** trägst du **Aktiv ab …** selbst ein; beim Import kommt es aus der Spalte
+„registriert seit“. Ändere es nur, wenn es nicht zum Netzbetreiber passt.
 
 ### Status eines Zählpunkts
 
@@ -307,6 +338,11 @@ Klicke in der Mitgliederliste beim Mitglied auf **+**. Bei einem Mitglied, das o
 wartet, gibt es das **+** noch nicht. Das Formular ist dasselbe wie beim
 [Anlegen eines Mitglieds](#neues-mitglied-anlegen); gespeichert wird mit **Registrieren**. Ist das Mitglied schon
 zugelassen, meldet eegFaktura den neuen Zählpunkt bei Gemeinschaften mit Online-Anbindung gleich beim Netzbetreiber an.
+
+--8<-- "pilot.md"
+
+Die Aktivierung beginnt am Wunschtermin aus [Aktiv ab](#aktiv-ab), frühestens morgen. Liegt „Mitglied seit“ später,
+gilt dieser Tag; eegFaktura weist vor dem Speichern darauf hin.
 
 ## Dokumente eines Mitglieds
 
