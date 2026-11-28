@@ -9,6 +9,12 @@ Stand.
 
 - **SEPA-Dateien:** im Format ISO 20022 Version 2019 → [Format der Dateien](05-abrechnung.md#format-der-dateien)
 - **Belege:** die Anlage-Nr. steht wieder im Kopf je Zählpunkt → [Kopf je Zählpunkt](05-abrechnung.md#kopf-je-zahlpunkt)
+- **Mitgliederliste:** Rot heißt nur noch abgewiesen, aufgehoben oder ungültig; solange die Anmeldung läuft, ist
+  der Zählpunkt orange → [Farben](02-mitglieder-zaehlpunkte.md#farben)
+- **Aktiv ab:** Wunschtermin für die Aktivierung beim Netzbetreiber wählen, von morgen bis 30 Arbeitstage im Voraus
+  (Online-Gemeinschaften) → [Aktiv ab](02-mitglieder-zaehlpunkte.md#aktiv-ab)
+- **Mitglied registrieren:** geht nur mit mindestens einem hinzugefügten Zählpunkt →
+  [Neues Mitglied anlegen](02-mitglieder-zaehlpunkte.md#neues-mitglied-anlegen)
 
 ## November 2026
 
