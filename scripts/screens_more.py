@@ -222,8 +222,21 @@ def chapter_messages_documents(page: Page, shot, step, goto) -> None:
         shot("dokumente-hochladen", page)
         page.get_by_role("button", name="Abbrechen").last.click()
 
+    def activate_meter():
+        # „Zählpunkt aktivieren“ for Anna Steiner's inactive metering point: the requested day („Aktiv ab“) with its
+        # hint; nothing is sent
+        goto(page, "/page/processes", "Zählpunktdaten nachfordern")
+        page.locator("ion-card", has=page.locator("h2", has_text="Zählpunkt aktivieren")).click()
+        for text, choice in (("Steiner", "Steiner"), ("100103", "100103")):
+            page.locator("div[class*='-control']", has_text="Select").first.click()
+            page.keyboard.type(text)
+            page.locator("div[class*='-option']", has_text=choice).first.click()
+        page.get_by_text("Für diesen Tag wird die Aktivierung", exact=False).first.wait_for()
+        shot("prozesse-aktivieren", page)
+
     step("nachrichten", messages)
     step("dokumente-hochladen", documents)
+    step("prozesse-aktivieren", activate_meter)
 
 
 def chapter_processes(page: Page, shot, step, goto) -> None:

@@ -29,7 +29,8 @@ UPDATE base.eeg SET name = 'EEG Sonnenhang', description = 'EEG Sonnenhang', "co
        email = 'office@eeg-sonnenhang.example', website = 'https://www.eeg-sonnenhang.example',
        phone = '+43 316 123456', "bankName" = 'Musterbank', owner = 'EEG Sonnenhang', bic = 'MUSTATWWXXX',
        "businessNr" = '123456789', "vatNumber" = 'ATU12345678', creditor_id = 'AT12ZZZ00000012345',
-       gridoperator_code = 'AT008000', gridoperator_name = 'Energienetze Steiermark GmbH'
+       gridoperator_code = 'AT008000', gridoperator_name = 'Energienetze Steiermark GmbH',
+       online = true  -- as in the fixture (local test runs switched it off): the meter form shows „Aktiv ab“ online
  WHERE tenant = 'RC100100';
 
 -- the other fixture communities appear in the community picker and the process images: names without „Fixture“
