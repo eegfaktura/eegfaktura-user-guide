@@ -635,6 +635,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#aktiv-ab" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Aktiv ab: Wunschtermin und Aktivierungsdatum
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#status-eines-zahlpunkts" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -995,6 +1006,12 @@ Mitgliedsnummer und E-Mail des Mitglieds sowie in Zählpunktnummer und Anlagenna
 <li>Bei jedem Mitglied stehen die Verbraucher vor den Erzeugern.</li>
 </ul>
 <h3 id="farben">Farben<a class="headerlink" href="#farben" title="Link zu diesem Abschnitt">&para;</a></h3>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
 <table>
 <thead>
 <tr>
@@ -1009,16 +1026,15 @@ Mitgliedsnummer und E-Mail des Mitglieds sowie in Zählpunktnummer und Anlagenna
 </tr>
 <tr>
 <td>Orange</td>
-<td>neu angelegt und noch nicht angemeldet, oder eegFaktura wartet auf die Zustimmung des Mitglieds</td>
+<td>die Anmeldung läuft noch: neu angelegt, beim Netzbetreiber angemeldet, oder eegFaktura wartet auf die Zustimmung des Mitglieds bzw. auf die Abschlussmeldung des Netzbetreibers</td>
 </tr>
 <tr>
 <td>Rot</td>
-<td>vom Netzbetreiber abgewiesen, aufgehoben oder ungültig; derzeit auch, solange die erste Antwort oder die Abschlussmeldung des Netzbetreibers noch aussteht</td>
+<td>vom Netzbetreiber abgewiesen, aufgehoben oder ungültig</td>
 </tr>
 </tbody>
 </table>
-<p>Rot heißt also nicht immer, dass etwas zu tun ist. Was gerade gilt, sagt der Hinweis beim Zählpunkt (siehe
-<a href="#status-eines-zahlpunkts">Status eines Zählpunkts</a>).</p>
+<p>Was gerade gilt, sagt der Hinweis beim Zählpunkt (siehe <a href="#status-eines-zahlpunkts">Status eines Zählpunkts</a>).</p>
 <p>Ein Mitglied, das noch zugelassen werden muss, steht orange mit einem „!“ in der Liste; bei einem importierten
 Mitglied sind nur die Zählpunkte orange. Steht neben einem Namen grau „inaktiv“, hat das Mitglied keinen aktiven
 Zählpunkt mehr.</p>
@@ -1055,27 +1071,60 @@ Zählpunkt mehr.</p>
    einem anderen Mitglied der Gemeinschaft, siehe
    <a href="#zahlpunkt-verschieben-oder-besitzer-wechselt">Zählpunkt verschieben oder Besitzer wechselt</a>.</p>
 <ul>
-<li>Bei Gemeinschaften mit Online-Anbindung lässt du das Datum <strong>Aktiv ab …</strong> leer: Es kommt mit der Meldung des
-  Netzbetreibers.</li>
-<li>Bei Gemeinschaften ohne Online-Anbindung wählst du zusätzlich den <strong>Status</strong> („Noch nicht registriert“ oder
-  „Bereits registriert“) und trägst <strong>Aktiv ab …</strong> ein.</li>
+<li>
+<p>Bei Gemeinschaften mit Online-Anbindung ist <strong>Aktiv ab (noch nicht beantragt)</strong> der Tag, für den eegFaktura die
+  Aktivierung beim Netzbetreiber beantragt (Wunschtermin). Ohne eigene Wahl ist das morgen; der Kalender bietet
+  Tage von morgen bis höchstens 30 Arbeitstage im Voraus an. Siehe <a href="#aktiv-ab">Aktiv ab</a>.</p>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+</li>
+<li>
+<p>Bei Gemeinschaften ohne Online-Anbindung wählst du zusätzlich den <strong>Status</strong> („Noch nicht registriert“ oder
+  „Bereits registriert“) und trägst <strong>Aktiv ab …</strong> ein.</p>
+</li>
 </ul>
 </li>
-<li>Klicke auf <strong>Hinzufügen</strong> — erst damit steht der Zählpunkt in der Liste. Weitere Zählpunkte fügst du genauso
-   hinzu.</li>
-<li>Klicke auf <strong>Registrieren</strong>. Verlässt du die Seite vor dem Speichern, fragt eegFaktura nach.
-   <strong>Achtung:</strong> Ohne <strong>Hinzufügen</strong> wird das Mitglied ohne Zählpunkt angelegt. Du findest es dann nur unter
-   <strong>Anzeige: Alle</strong> oder <strong>Inaktive</strong>.</li>
-<li>Das Mitglied steht jetzt orange mit „!“ in der Liste und wartet auf die Zulassung. <strong>Lasse es zu</strong> (siehe
+<li>
+<p>Klicke auf <strong>Hinzufügen</strong> — erst damit steht der Zählpunkt in der Liste. Weitere Zählpunkte fügst du genauso
+   hinzu.</p>
+</li>
+<li>
+<p>Klicke auf <strong>Registrieren</strong>. Verlässt du die Seite vor dem Speichern, fragt eegFaktura nach.</p>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<p><strong>Achtung:</strong> Ohne hinzugefügten Zählpunkt registriert eegFaktura nicht („Zuerst einen Zählpunkt hinzufügen.“).
+Steht im Formular noch ein Zählpunkt, den du nicht mit <strong>Hinzufügen</strong> (bzw. <strong>Übernehmen</strong>) übernommen hast,
+registriert eegFaktura ebenfalls nicht und weist darauf hin: Klicke dann auf <strong>Hinzufügen</strong> oder verwirf die
+Eingabe mit <strong>Abbrechen</strong>.</p>
+</li>
+<li>
+<p>Das Mitglied steht jetzt orange mit „!“ in der Liste und wartet auf die Zulassung. <strong>Lasse es zu</strong> (siehe
    <a href="#neues-mitglied-zulassen">Neues Mitglied zulassen</a>) — erst dann werden die Zählpunkte beim Netzbetreiber
-   angemeldet bzw. aktiv. Den Fortschritt siehst du am Status des Zählpunkts.</li>
+   angemeldet bzw. aktiv. Den Fortschritt siehst du am Status des Zählpunkts.</p>
+</li>
 </ol>
 <h3 id="aktiv-am">Aktiv am …: ab wann das Mitglied teilnimmt<a class="headerlink" href="#aktiv-am" title="Link zu diesem Abschnitt">&para;</a></h3>
-<p>Das Datum <strong>Aktiv am …</strong> ist mit heute vorbelegt. eegFaktura speichert es als „Mitglied seit“ und meldet die
-Zählpunkte beim Zulassen ab diesem Tag beim Netzbetreiber an, frühestens ab morgen. Du kannst auch einen späteren Tag
-wählen, z. B. den Ersten des nächsten Abrechnungszeitraums. Nach den Regeln der Marktkommunikation darf er höchstens
-<strong>30 Arbeitstage nach dem Zulassen</strong> liegen; liegt er weiter weg, lehnt der Netzbetreiber die Anmeldung ab. Lass das
-Mitglied dann erst später zu. eegFaktura prüft das nicht.</p>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<p>Das Datum <strong>Aktiv am …</strong> ist mit heute vorbelegt. eegFaktura speichert es als „Mitglied seit“. Du kannst auch einen
+späteren Tag wählen, z. B. den Ersten des nächsten Abrechnungszeitraums. Bei Gemeinschaften mit Online-Anbindung
+beginnt die Anmeldung eines Zählpunkts beim Zulassen am späteren Tag aus „Mitglied seit“ und seinem
+<a href="#aktiv-ab">Aktiv ab</a>, frühestens morgen. Entscheidet „Mitglied seit“, nennt der Dialog zum Zulassen das je Zählpunkt
+(„… es gilt „Mitglied seit““); zulassen kannst du trotzdem. Nach den Regeln der Marktkommunikation darf die Anmeldung
+höchstens <strong>30 Arbeitstage im Voraus</strong> beginnen. Läge der Beginn später, sendet eegFaktura nichts und nennt den letzten
+erlaubten Tag: Ändere dann „Aktiv ab“ am Zählpunkt oder „Mitglied seit“ am Mitglied, oder lass das Mitglied später zu.</p>
 <p><strong>Tipp:</strong> Mitgliedsbeitrag und Zählpunktgebühr kommen je Abrechnung in voller Höhe, nicht anteilig nach Tagen, sobald
 für den Zeitraum Energiedaten da sind (siehe <a href="../05-abrechnung/#vorschau-erstellen">Vorschau erstellen</a>). Wird ein
 Mitglied wenige Tage vor dem Ende eines Abrechnungszeitraums aktiv, zahlt es sie für diesen Zeitraum ganz. Mit
@@ -1229,9 +1278,55 @@ der neuen Richtung.</p>
 <p><strong>Anlagenname:</strong> Hat ein Zählpunkt einen Anlagennamen, steht in der Liste dieser Name statt der Nummer, in den
 Prozessen „Verbraucher - Name - Nummer“ bzw. „Erzeuger - Name - Nummer“ — praktisch bei mehreren Anlagen eines
 Mitglieds.</p>
-<p><strong>Aktiv ab:</strong> Bei Online-Anmeldungen setzt eegFaktura das Datum aus der Meldung des Netzbetreibers, beim Import aus
-der Spalte „registriert seit“. Es begrenzt, ab wann Energiedaten angefordert und abgerechnet werden; ändere es nur,
-wenn es nicht zum Netzbetreiber passt.</p>
+<h3 id="aktiv-ab">Aktiv ab: Wunschtermin und Aktivierungsdatum<a class="headerlink" href="#aktiv-ab" title="Link zu diesem Abschnitt">&para;</a></h3>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<p>Das Datum <strong>Aktiv ab</strong> begrenzt, ab wann Energiedaten angefordert und abgerechnet werden.</p>
+<p>Bei Gemeinschaften <strong>mit Online-Anbindung</strong> ist es vor der Aktivierung der <strong>Wunschtermin</strong>: der Tag, für den
+eegFaktura die Aktivierung beim Netzbetreiber beantragt. Wählbar ist jeder Tag von morgen bis höchstens 30 Arbeitstage
+im Voraus; andere Tage bietet der Kalender nicht an. Hat dein Netzbetreiber eigene Regeln für den Tag (z. B. nur
+bestimmte Tage), musst du dich danach richten. Die Beschriftung des Felds zeigt den Stand:</p>
+<table>
+<thead>
+<tr>
+<th>Beschriftung</th>
+<th>Stand</th>
+<th>Ändern</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aktiv ab (noch nicht beantragt)</td>
+<td>neuer Zählpunkt, die Anmeldung ist noch nicht gesendet (z. B. Mitglied noch nicht zugelassen)</td>
+<td>ja</td>
+</tr>
+<tr>
+<td>Aktiv ab (beantragt)</td>
+<td>die Anmeldung läuft beim Netzbetreiber</td>
+<td>nein, bis zum Abschluss oder zur Ablehnung</td>
+</tr>
+<tr>
+<td>Aktiv ab …</td>
+<td>abgewiesen, ungültig, aufgehoben oder inaktiv</td>
+<td>ja: der Tag der nächsten Anmeldung (<strong>Prozesse → Zählpunkt aktivieren</strong>)</td>
+</tr>
+<tr>
+<td>Aktiv ab (vom Netzbetreiber gemeldet)</td>
+<td>aktiv</td>
+<td>nein, nur der <a href="../einrichtung-hilfe/#hilfe-und-support">Support</a></td>
+</tr>
+</tbody>
+</table>
+<p>Mit der Aktivierung gilt das <strong>Datum des Netzbetreibers</strong>. Meldet der Netzbetreiber die Aktivierung schon vor diesem
+Tag, steht beim Zählpunkt „Zählpunkt aktiv ab TT.MM.JJJJ“ statt „Zählpunkt aktiv“; Energiedaten und Abrechnung zählen
+erst ab diesem Tag. Wird ein inaktiver oder aufgehobener Zählpunkt beim selben Mitglied wieder aktiviert, bleibt das
+Datum der ersten Aktivierung erhalten.</p>
+<p>Bei Gemeinschaften <strong>ohne Online-Anbindung</strong> trägst du <strong>Aktiv ab …</strong> selbst ein; beim Import kommt es aus der Spalte
+„registriert seit“. Ändere es nur, wenn es nicht zum Netzbetreiber passt.</p>
 <h3 id="status-eines-zahlpunkts">Status eines Zählpunkts<a class="headerlink" href="#status-eines-zahlpunkts" title="Link zu diesem Abschnitt">&para;</a></h3>
 <p>Ist ein Zählpunkt nicht aktiv, steht über den Details ein Hinweis zum Stand:</p>
 <table>
@@ -1293,6 +1388,14 @@ beiden Fällen oben.</p>
 wartet, gibt es das <strong>+</strong> noch nicht. Das Formular ist dasselbe wie beim
 <a href="#neues-mitglied-anlegen">Anlegen eines Mitglieds</a>; gespeichert wird mit <strong>Registrieren</strong>. Ist das Mitglied schon
 zugelassen, meldet eegFaktura den neuen Zählpunkt bei Gemeinschaften mit Online-Anbindung gleich beim Netzbetreiber an.</p>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<p>Die Aktivierung beginnt am Wunschtermin aus <a href="#aktiv-ab">Aktiv ab</a>, frühestens morgen. Liegt „Mitglied seit“ später,
+gilt dieser Tag; eegFaktura weist vor dem Speichern darauf hin.</p>
 <h2 id="dokumente-eines-mitglieds">Dokumente eines Mitglieds<a class="headerlink" href="#dokumente-eines-mitglieds" title="Link zu diesem Abschnitt">&para;</a></h2>
 <p>Unter <strong>Dokumente</strong> legst du Unterlagen zum Mitglied ab, z. B. den unterschriebenen Beitritt. Sie stehen dort unter
 <strong>Verträge</strong>. <strong>Hochladen</strong> (bzw. <strong>Hinzufügen</strong>) öffnet das Fenster zum Hochladen; erlaubt sind PDF, PNG und JPEG:</p>
