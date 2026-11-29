@@ -5,8 +5,7 @@ Stand.
 
 ## November 2026
 
-- **SEPA-Dateien und Belege:** SEPA-Dateien im Format ISO 20022 Version 2019; auf den Belegen steht die Anlage-Nr.
-  wieder im Kopf je Zählpunkt → [Format der Dateien](05-abrechnung.md#format-der-dateien)
+- **SEPA-Dateien:** im Format ISO 20022 Version 2019 → [Format der Dateien](05-abrechnung.md#format-der-dateien)
 - **Abrechnungsintervall:** monatlich, vierteljährlich, halbjährlich oder jährlich stellst du selbst auf der EEG-Seite
   um → [Abrechnungsintervall wechseln](05-abrechnung.md#abrechnungszeitraum-wechseln)
 - **Anmeldung beim Netzbetreiber:** nur noch online, die Offline-Registrierung mit Aktivierungs-Code gibt es nicht
