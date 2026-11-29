@@ -47,6 +47,13 @@ Status** (Texte wie beim [Mitglied](02-mitglieder-zaehlpunkte.md#beitrittsgebuhr
 Mitglieds keine Gebühr, bleiben beide Zellen leer. Ist die Abrechnung gerade nicht erreichbar, sagt eegFaktura das; der
 Export enthält dann alle Mitglieder, nur die Status-Spalte bleibt leer.
 
+--8<-- "pilot.md"
+
+Die Spalte **registriert** enthält bei Gemeinschaften mit Online-Anbindung den Wunschtermin, für den die Aktivierung
+des Zählpunkts beantragt wird (siehe [Aktiv ab](02-mitglieder-zaehlpunkte.md#aktiv-ab)), nicht mehr den Tag des
+Anlegens bzw. „Mitglied seit“; schon früher angemeldete Zählpunkte behalten ihren Wert. Das Datum des Netzbetreibers
+steht wie bisher in **aktiviert**.
+
 Die Excel-Datei mit den Energiedaten hat zwei Blätter:
 
 - **Summary**: Summen der Gemeinschaft (Verbrauch, Erzeugung, Eigendeckung, Überschuss, Mengenbilanz — sie sollte
