@@ -45,6 +45,9 @@ All notable changes to this guide. Format: [Keep a Changelog](https://keepachang
     `#typische-effekte`.
 
 ### Added
+- Chapter 6 „Energiedaten exportieren“, with the pilot hint: the column „registriert“ of the master data export is the
+  requested day („Aktiv ab“) for online communities, the grid operator's date stays in „aktiviert“ (platform#272,
+  backend 1.23.0).
 - Pilot release of 28.11.2026, 16:38 (backend 1.23.0, web 1.31.0, billing 1.14.0), with the pilot hint: „Aktiv ab“ as
   the requested day of the activation for online communities (platform#272). Chapter 2: step 4 of „Neues Mitglied
   anlegen“, „Aktiv am …“ (start is the later of „Mitglied seit“ and „Aktiv ab“, at most 30 working days ahead, nothing
