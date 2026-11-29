@@ -70,8 +70,6 @@ Mitgliedsnummer und E-Mail des Mitglieds sowie in Zählpunktnummer und Anlagenna
 
 ### Farben
 
---8<-- "pilot.md"
-
 | Farbe des Zählpunkts | Bedeutung |
 |----------------------|-----------|
 | Dunkelgrün | Zählpunkt ist aktiv (oder inaktiv mit früheren Daten) |
@@ -118,16 +116,12 @@ Lege zuerst die [Tarife](04-tarife.md) an — beim Zählpunkt wählst du einen d
       Aktivierung beim Netzbetreiber beantragt (Wunschtermin). Ohne eigene Wahl ist das morgen; der Kalender bietet
       Tage von morgen bis höchstens 30 Arbeitstage im Voraus an. Siehe [Aktiv ab](#aktiv-ab).
 
-        --8<-- "pilot.md"
-
     - Bei Gemeinschaften ohne Online-Anbindung wählst du zusätzlich den **Status** („Noch nicht registriert“ oder
       „Bereits registriert“) und trägst **Aktiv ab …** ein.
 
 5. Klicke auf **Hinzufügen** — erst damit steht der Zählpunkt in der Liste. Weitere Zählpunkte fügst du genauso
    hinzu.
 6. Klicke auf **Registrieren**. Verlässt du die Seite vor dem Speichern, fragt eegFaktura nach.
-
-    --8<-- "pilot.md"
 
     **Achtung:** Ohne hinzugefügten Zählpunkt registriert eegFaktura nicht („Zuerst einen Zählpunkt hinzufügen.“).
     Steht im Formular noch ein Zählpunkt, den du nicht mit **Hinzufügen** (bzw. **Übernehmen**) übernommen hast,
@@ -139,8 +133,6 @@ Lege zuerst die [Tarife](04-tarife.md) an — beim Zählpunkt wählst du einen d
    angemeldet bzw. aktiv. Den Fortschritt siehst du am Status des Zählpunkts.
 
 ### Aktiv am …: ab wann das Mitglied teilnimmt {#aktiv-am}
-
---8<-- "pilot.md"
 
 Das Datum **Aktiv am …** ist mit heute vorbelegt. eegFaktura speichert es als „Mitglied seit“. Du kannst auch einen
 späteren Tag wählen, z. B. den Ersten des nächsten Abrechnungszeitraums. Bei Gemeinschaften mit Online-Anbindung
@@ -281,8 +273,6 @@ Mitglieds.
 
 ### Aktiv ab: Wunschtermin und Aktivierungsdatum {#aktiv-ab}
 
---8<-- "pilot.md"
-
 Das Datum **Aktiv ab** begrenzt, ab wann Energiedaten angefordert und abgerechnet werden.
 
 Bei Gemeinschaften **mit Online-Anbindung** ist es vor der Aktivierung der **Wunschtermin**: der Tag, für den
@@ -338,8 +328,6 @@ Klicke in der Mitgliederliste beim Mitglied auf **+**. Bei einem Mitglied, das o
 wartet, gibt es das **+** noch nicht. Das Formular ist dasselbe wie beim
 [Anlegen eines Mitglieds](#neues-mitglied-anlegen); gespeichert wird mit **Registrieren**. Ist das Mitglied schon
 zugelassen, meldet eegFaktura den neuen Zählpunkt bei Gemeinschaften mit Online-Anbindung gleich beim Netzbetreiber an.
-
---8<-- "pilot.md"
 
 Die Aktivierung beginnt am Wunschtermin aus [Aktiv ab](#aktiv-ab), frühestens morgen. Liegt „Mitglied seit“ später,
 gilt dieser Tag; eegFaktura weist vor dem Speichern darauf hin.

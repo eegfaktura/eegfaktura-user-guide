@@ -5,6 +5,9 @@ All notable changes to this guide. Format: [Keep a Changelog](https://keepachang
 ## [Unreleased]
 
 ### Changed
+- Production release 2026-11-29: pilot hints removed from all chapters (`snippets/pilot.md` stays for future
+  pilot features); „Was ist neu?“ entries moved from „In der Pilot-Zone“ to November 2026 and merged with existing
+  entries; the empty section „In der Pilot-Zone“ removed.
 - Screenshots regenerated with realistic demo data: the demo community is „EEG Sonnenhang“ with complete master data
   (grid operator Energienetze Steiermark, AT008000), members with names and addresses, tariffs „Mitgliedsbeitrag“,
   „Einspeisung“ and „Bezug Standard“, a joining fee with 20 % VAT. Billing images show the closed quarter Jul-Sep 2026

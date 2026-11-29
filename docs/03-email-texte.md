@@ -142,8 +142,6 @@ Mit **Abbrechen** bleibt alles, wie es war.
   Gutschrift“ geht in Kopie an die Gemeinschaft, an die Adresse zum Zeitpunkt der Abrechnung.
 - **Wenn eure Fassung nicht verwendet werden kann:**
 
-    --8<-- "pilot.md"
-
     Lässt sich ein gespeicherter eigener Text beim Versand nicht
     verwenden, verschickt eegFaktura den Standardtext — die Mail kommt also trotzdem an. Bei den Mitglieder-Mails
     meldet eegFaktura das unter **Nachrichten**; prüfe dann deinen Text in der Vorschau. Bei der Rechnungs-Mail steht
