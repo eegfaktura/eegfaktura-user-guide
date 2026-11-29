@@ -61,8 +61,6 @@ Die Positionen sind je Zählpunkt gruppiert (siehe [Kopf je Zählpunkt](#kopf-je
 
 #### Kopf je Zählpunkt
 
---8<-- "pilot.md"
-
 Über den Positionen eines Zählpunkts steht „Zählpunkt AT… – Anlagenname (Anlage-Nr. …)“. Hat der Tarif einen Rabatt,
 steht er in derselben Klammer: „(Anlage-Nr. …, Rabatt 10 %)“. Fehlt der Anlagenname oder die Anlage-Nr., fällt der
 jeweilige Teil weg. Schon erstellte Belege bleiben, wie sie sind.
@@ -218,8 +216,6 @@ Die Hinweise darunter nennen, was nicht in den Dateien ist, z. B.:
 - Mitglieder ohne IBAN — diese bitte händisch abwickeln.
 
 #### Format der Dateien
-
---8<-- "pilot.md"
 
 Die Dateien entsprechen ISO 20022 in der Version 2019: Lastschrift `pain.008.001.08`, Überweisung
 `pain.001.001.09`. Fragt eure Bank nach dem Format, nenne diese Bezeichnungen. Nimmt eure Bank die Datei nicht an,

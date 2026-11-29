@@ -35,8 +35,6 @@ behoben ist. Wähle **Mitglied** und **Zählpunkt**, klicke auf **Anfordern** un
 werden immer online beim Netzbetreiber angemeldet: Das Mitglied muss die Datenfreigabe danach bestätigen; es bekommt
 dazu die Mail „Freigabe-Aufforderung“.
 
---8<-- "pilot.md"
-
 Nach der Wahl des Zählpunkts zeigt **Aktiv ab …** seinen gespeicherten Wunschtermin (ist der Tag schon vorbei: morgen).
 Du kannst einen anderen Tag von morgen bis höchstens 30 Arbeitstage im Voraus wählen; für ihn beantragt eegFaktura die
 Aktivierung (siehe [Aktiv ab](02-mitglieder-zaehlpunkte.md#aktiv-ab)). Läuft die Anmeldung schon, steht

@@ -3,32 +3,23 @@
 Neue Funktionen von eegFaktura, die du als EEG-Admin bemerkst. Die Kapitel beschreiben jeweils den aktuellen
 Stand.
 
-## In der Pilot-Zone
-
---8<-- "pilot.md"
-
-- **SEPA-Dateien:** im Format ISO 20022 Version 2019 → [Format der Dateien](05-abrechnung.md#format-der-dateien)
-- **Belege:** die Anlage-Nr. steht wieder im Kopf je Zählpunkt → [Kopf je Zählpunkt](05-abrechnung.md#kopf-je-zahlpunkt)
-- **Mitgliederliste:** Rot heißt nur noch abgewiesen, aufgehoben oder ungültig; solange die Anmeldung läuft, ist
-  der Zählpunkt orange → [Farben](02-mitglieder-zaehlpunkte.md#farben)
-- **Aktiv ab:** Wunschtermin für die Aktivierung beim Netzbetreiber wählen, von morgen bis 30 Arbeitstage im Voraus
-  (Online-Gemeinschaften) → [Aktiv ab](02-mitglieder-zaehlpunkte.md#aktiv-ab)
-- **Mitglied registrieren:** geht nur mit mindestens einem hinzugefügten Zählpunkt →
-  [Neues Mitglied anlegen](02-mitglieder-zaehlpunkte.md#neues-mitglied-anlegen)
-
 ## November 2026
 
+- **SEPA-Dateien:** im Format ISO 20022 Version 2019 → [Format der Dateien](05-abrechnung.md#format-der-dateien)
 - **Abrechnungsintervall:** monatlich, vierteljährlich, halbjährlich oder jährlich stellst du selbst auf der EEG-Seite
   um → [Abrechnungsintervall wechseln](05-abrechnung.md#abrechnungszeitraum-wechseln)
+- **Anmeldung beim Netzbetreiber:** nur noch online, die Offline-Registrierung mit Aktivierungs-Code gibt es nicht
+  mehr; den Wunschtermin für die Aktivierung wählst du von morgen bis 30 Arbeitstage im Voraus →
+  [Aktiv ab](02-mitglieder-zaehlpunkte.md#aktiv-ab)
 - **Zählpunkt abmelden:** inaktiv wird der Zählpunkt erst mit der Antwort des Netzbetreibers; die optionale
   Begründung geht an ihn mit → [Zählpunkt abmelden](08-prozesse.md#zahlpunkt-abmelden)
-- **Anmeldung nur noch online:** die Offline-Registrierung mit Aktivierungs-Code gibt es nicht mehr →
-  [Neues Mitglied zulassen](02-mitglieder-zaehlpunkte.md#neues-mitglied-zulassen)
-- **Mitglied registrieren:** einen eingetragenen Zählpunkt vor dem Registrieren ändern oder entfernen →
-  [Zählpunkt vor dem Registrieren ändern](02-mitglieder-zaehlpunkte.md#zahlpunkt-vor-dem-registrieren-andern-oder-entfernen)
+- **Mitglied registrieren:** geht nur mit mindestens einem hinzugefügten Zählpunkt; einen eingetragenen Zählpunkt
+  änderst oder entfernst du vor dem Registrieren →
+  [Neues Mitglied anlegen](02-mitglieder-zaehlpunkte.md#neues-mitglied-anlegen)
 - **Peer-to-Peer und Eigenversorgung:** Abrechnung als Vorschau, z. B. für Vorlage-Rechnungen; keine endgültige
   Abrechnung → [Peer-to-Peer und Eigenversorgung](eeg-seite.md#peer-to-peer-und-eigenversorgung)
-- **Mitgliederliste:** Suche mit mehreren Begriffen, Sortierung nach Energiemenge, Mitgliedsnummer hinter dem Namen →
+- **Mitgliederliste:** Suche mit mehreren Begriffen, Sortierung nach Energiemenge, Mitgliedsnummer hinter dem Namen;
+  Rot heißt nur noch abgewiesen, aufgehoben oder ungültig, eine laufende Anmeldung ist orange →
   [Die Mitgliederliste](02-mitglieder-zaehlpunkte.md#die-mitgliederliste)
 - **Stammdaten-Import:** übernimmt auch Mitgliedstarif und Zählpunkttarif; neue Vorlage →
   [Stammdaten aus Excel importieren](stammdaten-import.md)
