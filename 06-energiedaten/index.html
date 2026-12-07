@@ -627,6 +627,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Energiedaten exportieren">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mit-viertelstundenwerten" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mit Viertelstundenwerten
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -793,7 +810,9 @@ Export enthält dann alle Mitglieder, nur die Status-Spalte bleibt leer.</p>
 des Zählpunkts beantragt wird (siehe <a href="../02-mitglieder-zaehlpunkte/#aktiv-ab">Aktiv ab</a>), nicht mehr den Tag des
 Anlegens bzw. „Mitglied seit“; schon früher angemeldete Zählpunkte behalten ihren Wert. Das Datum des Netzbetreibers
 steht wie bisher in <strong>aktiviert</strong>.</p>
-<p>Die Excel-Datei mit den Energiedaten hat zwei Blätter:</p>
+<p>Die Excel-Datei mit den Energiedaten hat das Blatt <strong>Summary</strong> und, wenn du <strong>Mit Viertelstundenwerten</strong> ankreuzt, das Blatt
+<strong>Energiedaten</strong>
+(siehe <a href="#mit-viertelstundenwerten">Mit Viertelstundenwerten</a>):</p>
 <ul>
 <li><strong>Summary</strong>: Summen der Gemeinschaft (Verbrauch, Erzeugung, Eigendeckung, Überschuss, Mengenbilanz — sie sollte
   nahe 0 sein) und je Zählpunkt, ab wann und bis wann Daten da sind und ob sie <strong>vollständig</strong> sind. Die Spalten
@@ -835,6 +854,17 @@ steht wie bisher in <strong>aktiviert</strong>.</p>
 <p>Werte mit L0 oder L3 machen einen Zählpunkt „nicht vollständig“. Für sie kannst du die Daten unter
 <a href="../08-prozesse/#zahlpunktdaten-nachfordern">Prozesse → Zählpunktdaten nachfordern</a> erneut anfordern — mit „Smart“
 nur die fehlenden.</p>
+<h3 id="mit-viertelstundenwerten">Mit Viertelstundenwerten<a class="headerlink" href="#mit-viertelstundenwerten" title="Link zu diesem Abschnitt">&para;</a></h3>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<p>Unter dem Zeitraum steht das Häkchen <strong>Mit Viertelstundenwerten</strong>; es ist zu Beginn aus. Ohne Häkchen enthält die
+Datei nur das Blatt <strong>Summary</strong>: Sie ist deutlich kleiner und schneller erstellt. Brauchst du die einzelnen
+Viertelstundenwerte, setz das Häkchen vor dem Export; dann kommt das Blatt <strong>Energiedaten</strong> dazu. Klickst du ohne
+Zeitraum auf <strong>Export</strong>, sagt eegFaktura „Bitte zuerst einen Zeitraum wählen.“</p>
 <h2 id="woraus-die-werte-entstehen">Woraus die Werte entstehen<a class="headerlink" href="#woraus-die-werte-entstehen" title="Link zu diesem Abschnitt">&para;</a></h2>
 <p>Abgerechnet wird beim Erzeuger <strong>Erzeugung minus Überschuss</strong>, also der in der Gemeinschaft verteilte Teil. Das zeigen
 auch die Karten in der Mitgliederliste.</p>

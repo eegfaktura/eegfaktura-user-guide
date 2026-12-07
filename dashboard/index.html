@@ -449,6 +449,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Anderen Zeitraum für eine Kachel wählen">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vorgewahlter-abschnitt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vorgewählter Abschnitt
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
     </ul>
@@ -782,7 +799,8 @@ kannst du sie unter <strong>Prozesse → Zählpunktdaten nachfordern</strong> an
 sagt, wie viele Zählpunkte deshalb fehlen und mit wie vielen kWh.</p>
 <h2 id="anderen-zeitraum-fur-eine-kachel-wahlen">Anderen Zeitraum für eine Kachel wählen<a class="headerlink" href="#anderen-zeitraum-fur-eine-kachel-wahlen" title="Link zu diesem Abschnitt">&para;</a></h2>
 <p>Das Zahnrad von <strong>Lastverlauf</strong> oder <strong>Tagesverlauf</strong> ändert den Zeitraum nur für diese Kachel; die Übersicht und die
-Mitgliederliste behalten ihren. Zur Wahl stehen Jahr, Halbjahr, Vierteljahr, Monat oder ein einzelner Tag:</p>
+Mitgliederliste behalten ihren. Zur Wahl stehen Jahr, Halbjahr, Vierteljahr, Monat oder ein einzelner Tag (welcher
+Abschnitt dabei vorgewählt ist, steht unter <a href="#vorgewahlter-abschnitt">Vorgewählter Abschnitt</a>):</p>
 <ul>
 <li><strong>Tag:</strong> Wähle ein Datum (Tage mit Energiedaten bis gestern); mit den Pfeilen blätterst du tageweise. Eine andere
   Zeile im Zahnrad-Menü führt zurück.</li>
@@ -790,6 +808,18 @@ Mitgliederliste behalten ihren. Zur Wahl stehen Jahr, Halbjahr, Vierteljahr, Mon
   <strong>Winterhalbjahr</strong> (Oktober bis März). So vergleichst du etwa den Tagesverlauf im Sommer und im Winter, um Tarife
   nach Tageszeit zu planen.</li>
 </ul>
+<h3 id="vorgewahlter-abschnitt">Vorgewählter Abschnitt<a class="headerlink" href="#vorgewahlter-abschnitt" title="Link zu diesem Abschnitt">&para;</a></h3>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<p>Stellst du auf einen anderen Zeitraum um (z. B. von Vierteljahr auf Monat), wählt eegFaktura den Abschnitt mit den
+letzten Energiedaten der Gemeinschaft vor, nicht den heutigen: Ist Anfang Dezember „Okt-Dez 2026“ gewählt und reichen die
+Daten bis Ende November, öffnet <strong>Monat</strong> den November statt des fast leeren Dezembers. Der vorgewählte Abschnitt liegt im
+gewählten Zeitraum bzw. enthält ihn (z. B. von Oktober auf Vierteljahr: Okt-Dez). Von einem gewählten Tag aus öffnet ein längerer Zeitraum den Monat, das Vierteljahr oder
+das Halbjahr mit diesem Tag; vom Sommer- oder Winterhalbjahr aus bleibt die Wahl in diesem Halbjahr.</p>
 
 
 

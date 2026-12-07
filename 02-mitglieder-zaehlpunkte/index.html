@@ -493,6 +493,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Suche">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#umlaute-und-akzente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Umlaute und Akzente
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
         
           <li class="md-nav__item">
@@ -503,6 +520,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Anzeige, Zeitraum und Sortierung">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sortierung-nach-name" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sortierung nach Name
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -968,6 +1002,15 @@ Mitgliedsnummer und E-Mail des Mitglieds sowie in Zählpunktnummer und Anlagenna
 <li><strong>Begriffe, die nur bei Zählpunkten vorkommen</strong> (Anlagenname, Zählpunktnummer), grenzen die Zählpunkte ein:
   „markt pumpwerk“ zeigt bei der Marktgemeinde nur die Pumpwerke, „pv dach“ nur die Anlage „PV Dach“.</li>
 </ul>
+<h4 id="umlaute-und-akzente">Umlaute und Akzente<a class="headerlink" href="#umlaute-und-akzente" title="Link zu diesem Abschnitt">&para;</a></h4>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<p>Umlaute und Akzente spielen bei der Suche keine Rolle (Groß- und Kleinschreibung ohnehin nicht): „muller“ findet
+„Müller“, „zoe“ findet „Zoë“.</p>
 <h3 id="anzeige-zeitraum-und-sortierung">Anzeige, Zeitraum und Sortierung<a class="headerlink" href="#anzeige-zeitraum-und-sortierung" title="Link zu diesem Abschnitt">&para;</a></h3>
 <ul>
 <li>Oben steht <strong>Anzeige:</strong> mit der gewählten Ansicht. Ein Klick darauf öffnet die Auswahl <strong>Standard</strong>, <strong>Alle</strong>,
@@ -991,8 +1034,8 @@ Mitgliedsnummer und E-Mail des Mitglieds sowie in Zählpunktnummer und Anlagenna
 </ul>
 <p><img alt="Anzeige" src="../images/mitglieder-filter.png" /></p>
 <ul>
-<li>Das Pfeil-Symbol ganz rechts öffnet die <strong>Sortierung</strong>: Mitgliedsnummer (voreingestellt), Nachname, Vorname,
-  Mitglied seit (neueste bzw. älteste zuerst), Aktiv ab (neueste zuerst), Einzugsart, Ort oder Energiemenge. Mit dem
+<li>Das Pfeil-Symbol ganz rechts öffnet die <strong>Sortierung</strong>: Mitgliedsnummer (voreingestellt), <a href="#sortierung-nach-name">Name</a>,
+  Mitglied seit, Aktiv ab oder Energiemenge; unter <strong>Richtung</strong> wählst du z. B. „A → Z“ oder „neueste zuerst“. Mit dem
   Haken <strong>Mitglieder mit nötiger Aktion oben</strong> bleiben Mitglieder, bei denen etwas zu tun ist, vor den anderen; ohne
   Haken gilt die Sortierung für alle gleich. Die Wahl gilt nach <strong>Übernehmen</strong> und bleibt in deinem Browser
   gespeichert.</li>
@@ -1005,6 +1048,16 @@ Mitgliedsnummer und E-Mail des Mitglieds sowie in Zählpunktnummer und Anlagenna
   deine Wahl gilt wieder, sobald die Energiemenge wählbar ist.</li>
 <li>Bei jedem Mitglied stehen die Verbraucher vor den Erzeugern.</li>
 </ul>
+<h4 id="sortierung-nach-name">Sortierung nach Name<a class="headerlink" href="#sortierung-nach-name" title="Link zu diesem Abschnitt">&para;</a></h4>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<p><strong>Name</strong> sortiert Privatpersonen nach dem Nachnamen, bei gleichem Nachnamen nach dem Vornamen, und Firmen nach dem
+Firmennamen; Firmen und Privatpersonen stehen gemeinsam in einer alphabetischen Reihenfolge. Eine eigene Sortierung
+nach dem Vornamen gibt es nicht.</p>
 <h3 id="farben">Farben<a class="headerlink" href="#farben" title="Link zu diesem Abschnitt">&para;</a></h3>
 <table>
 <thead>
@@ -1322,6 +1375,10 @@ Datum der ersten Aktivierung erhalten.</p>
 <tr>
 <td>Zählpunkt wurde vom Netzbetreiber abgewiesen.</td>
 <td>Der Netzbetreiber hat die Anmeldung abgelehnt.</td>
+</tr>
+<tr>
+<td>Die Anmeldung wurde abgebrochen.</td>
+<td>Der Netzbetreiber hat die Anmeldung abgebrochen, weil das Mitglied die Zustimmung im Portal entzogen hat (siehe <a href="../08-prozesse/#abbruch-durch-den-netzbetreiber">Abbruch durch den Netzbetreiber</a>).</td>
 </tr>
 <tr>
 <td>Zählpunkt wurde vom Netzbetreiber nicht angenommen.</td>
