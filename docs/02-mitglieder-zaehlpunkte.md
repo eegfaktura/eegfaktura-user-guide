@@ -39,8 +39,8 @@ Mitgliedsnummer und E-Mail des Mitglieds sowie in Zählpunktnummer und Anlagenna
 
 --8<-- "pilot.md"
 
-Groß- und Kleinschreibung, Umlaute und Akzente spielen bei der Suche keine Rolle: „muller“ findet „Müller“, „zoe“
-findet „Zoë“.
+Umlaute und Akzente spielen bei der Suche keine Rolle (Groß- und Kleinschreibung ohnehin nicht): „muller“ findet
+„Müller“, „zoe“ findet „Zoë“.
 
 ### Anzeige, Zeitraum und Sortierung
 
@@ -62,7 +62,7 @@ findet „Zoë“.
   ![Anzeige](images/mitglieder-filter.png)
 
 - Das Pfeil-Symbol ganz rechts öffnet die **Sortierung**: Mitgliedsnummer (voreingestellt), [Name](#sortierung-nach-name),
-  Mitglied seit (neueste bzw. älteste zuerst), Aktiv ab (neueste zuerst) oder Energiemenge. Mit dem
+  Mitglied seit, Aktiv ab oder Energiemenge; unter **Richtung** wählst du z. B. „A → Z“ oder „neueste zuerst“. Mit dem
   Haken **Mitglieder mit nötiger Aktion oben** bleiben Mitglieder, bei denen etwas zu tun ist, vor den anderen; ohne
   Haken gilt die Sortierung für alle gleich. Die Wahl gilt nach **Übernehmen** und bleibt in deinem Browser
   gespeichert.
@@ -80,8 +80,8 @@ findet „Zoë“.
 --8<-- "pilot.md"
 
 **Name** sortiert Privatpersonen nach dem Nachnamen, bei gleichem Nachnamen nach dem Vornamen, und Firmen nach dem
-Firmennamen. Firmen stehen also mitten in der Liste, nicht gesammelt am Ende. Eine eigene Sortierung nach dem Vornamen
-gibt es nicht; eine gespeicherte Wahl „Nachname“ oder „Vorname“ gilt als **Name**.
+Firmennamen; Firmen und Privatpersonen stehen gemeinsam in einer alphabetischen Reihenfolge. Eine eigene Sortierung
+nach dem Vornamen gibt es nicht.
 
 ### Farben
 

@@ -50,12 +50,13 @@ Der Netzbetreiber kann eine laufende Anmeldung abbrechen. Der Zählpunkt wartet 
 
 | Grund | Folge |
 |---|---|
-| Das Mitglied hat die Zustimmung im Netzbetreiber-Portal entzogen. | Der Zählpunkt ist **abgewiesen**; in seinen Details steht „Die Anmeldung wurde abgebrochen.“ |
+| Das Mitglied hat die Zustimmung im Netzbetreiber-Portal entzogen. | Der Zählpunkt gilt als **abgewiesen** (rot); in seinen Details steht „Die Anmeldung wurde abgebrochen.“ |
 | Für den Zählpunkt ist derzeit keine ausreichend stabile Kommunikation möglich. | Der Zählpunkt ist **nicht angenommen**. |
 
 Die Benachrichtigung unter [Nachrichten](07-nachrichten.md) nennt die betroffenen Zählpunkte und den Grund. Lehnt der
 Netzbetreiber mehrere Zählpunkte mit verschiedenen Gründen ab oder bricht er ab, bekommt jeder Zählpunkt seinen eigenen
-Grund. Ist die Ursache geklärt (z. B. das Mitglied stimmt doch zu), meldest du den Zählpunkt hier erneut an.
+Grund, und je Grund kommt eine eigene Benachrichtigung. Ist die Ursache geklärt (z. B. das Mitglied stimmt doch zu),
+meldest du den Zählpunkt mit **Zählpunkt aktivieren** (oben) erneut an.
 
 ## Zählpunkt abmelden
 

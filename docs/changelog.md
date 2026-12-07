@@ -9,8 +9,8 @@ Stand.
 
 - **Energiedaten-Export:** die Viertelstundenwerte nur noch mit Häkchen, ohne ist die Datei viel kleiner →
   [Mit Viertelstundenwerten](06-energiedaten.md#mit-viertelstundenwerten)
-- **Abbruch durch den Netzbetreiber:** der Zählpunkt wird abgewiesen bzw. nicht angenommen, die Benachrichtigung
-  nennt den Grund → [Abbruch durch den Netzbetreiber](08-prozesse.md#abbruch-durch-den-netzbetreiber)
+- **Abbruch durch den Netzbetreiber:** der Zählpunkt steht mit Grund als abgewiesen bzw. nicht angenommen da; du
+  meldest ihn danach neu an → [Abbruch durch den Netzbetreiber](08-prozesse.md#abbruch-durch-den-netzbetreiber)
 
 ## November 2026
 

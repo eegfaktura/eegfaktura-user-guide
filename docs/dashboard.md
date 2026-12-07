@@ -69,7 +69,7 @@ Abschnitt dabei vorgewählt ist, steht unter [Vorgewählter Abschnitt](#vorgewah
 --8<-- "pilot.md"
 
 Stellst du auf einen anderen Zeitraum um (z. B. von Vierteljahr auf Monat), wählt eegFaktura den Abschnitt mit den
-letzten Energiedaten der Gemeinschaft vor, nicht den heutigen: Ist Anfang Dezember „Okt–Dez“ gewählt und reichen die
-Daten bis Ende November, öffnet **Monat** den November statt des fast leeren Dezembers. Der neue Abschnitt liegt immer
-im bisher gewählten Zeitraum. Von einem gewählten Tag aus öffnet ein längerer Zeitraum den Monat, das Vierteljahr oder
+letzten Energiedaten der Gemeinschaft vor, nicht den heutigen: Ist Anfang Dezember „Okt-Dez 2026“ gewählt und reichen die
+Daten bis Ende November, öffnet **Monat** den November statt des fast leeren Dezembers. Der vorgewählte Abschnitt liegt im
+gewählten Zeitraum bzw. enthält ihn (z. B. von Oktober auf Vierteljahr: Okt-Dez). Von einem gewählten Tag aus öffnet ein längerer Zeitraum den Monat, das Vierteljahr oder
 das Halbjahr mit diesem Tag; vom Sommer- oder Winterhalbjahr aus bleibt die Wahl in diesem Halbjahr.

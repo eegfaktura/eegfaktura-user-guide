@@ -5,7 +5,7 @@ All notable changes to this guide. Format: [Keep a Changelog](https://keepachang
 ## [Unreleased]
 
 ### Added
-- Pilot release of 07.12.2026 (web 1.37.0, backend 1.27.0, eda-xp 1.7.0) with the pilot hint: chapter 6 „Mit
+- Pilot release of 07.12.2026 (web 1.37.0, backend 1.27.0, eda-xp 1.7.0, energystore 1.14.0) with the pilot hint: chapter 6 „Mit
   Viertelstundenwerten“ (export checkbox, off by default, platform#303); chapter 8 „Abbruch durch den Netzbetreiber“
   (ABBRUCH_ECON/ECOF with reasons 203/204) and two rows in „Häufige Ablehnungsgründe“; chapter 2 „Sortierung nach
   Name“ (platform#302) and „Umlaute und Akzente“ in the search, a status row „Die Anmeldung wurde abgebrochen.“;
