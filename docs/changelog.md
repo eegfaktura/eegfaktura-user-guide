@@ -3,6 +3,15 @@
 Neue Funktionen von eegFaktura, die du als EEG-Admin bemerkst. Die Kapitel beschreiben jeweils den aktuellen
 Stand.
 
+## In der Pilot-Zone
+
+--8<-- "pilot.md"
+
+- **Energiedaten-Export:** die Viertelstundenwerte nur noch mit Häkchen, ohne ist die Datei viel kleiner →
+  [Mit Viertelstundenwerten](06-energiedaten.md#mit-viertelstundenwerten)
+- **Abbruch durch den Netzbetreiber:** der Zählpunkt steht mit Grund als abgewiesen bzw. nicht angenommen da; du
+  meldest ihn danach neu an → [Abbruch durch den Netzbetreiber](08-prozesse.md#abbruch-durch-den-netzbetreiber)
+
 ## November 2026
 
 - **SEPA-Dateien:** im Format ISO 20022 Version 2019 → [Format der Dateien](05-abrechnung.md#format-der-dateien)

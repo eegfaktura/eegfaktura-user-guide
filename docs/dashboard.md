@@ -55,10 +55,21 @@ sagt, wie viele Zählpunkte deshalb fehlen und mit wie vielen kWh.
 ## Anderen Zeitraum für eine Kachel wählen
 
 Das Zahnrad von **Lastverlauf** oder **Tagesverlauf** ändert den Zeitraum nur für diese Kachel; die Übersicht und die
-Mitgliederliste behalten ihren. Zur Wahl stehen Jahr, Halbjahr, Vierteljahr, Monat oder ein einzelner Tag:
+Mitgliederliste behalten ihren. Zur Wahl stehen Jahr, Halbjahr, Vierteljahr, Monat oder ein einzelner Tag (welcher
+Abschnitt dabei vorgewählt ist, steht unter [Vorgewählter Abschnitt](#vorgewahlter-abschnitt)):
 
 - **Tag:** Wähle ein Datum (Tage mit Energiedaten bis gestern); mit den Pfeilen blätterst du tageweise. Eine andere
   Zeile im Zahnrad-Menü führt zurück.
 - **Halbjahr:** Neben den Kalender-Halbjahren gibt es das **Sommerhalbjahr** (April bis September) und das
   **Winterhalbjahr** (Oktober bis März). So vergleichst du etwa den Tagesverlauf im Sommer und im Winter, um Tarife
   nach Tageszeit zu planen.
+
+### Vorgewählter Abschnitt
+
+--8<-- "pilot.md"
+
+Stellst du auf einen anderen Zeitraum um (z. B. von Vierteljahr auf Monat), wählt eegFaktura den Abschnitt mit den
+letzten Energiedaten der Gemeinschaft vor, nicht den heutigen: Ist Anfang Dezember „Okt-Dez 2026“ gewählt und reichen die
+Daten bis Ende November, öffnet **Monat** den November statt des fast leeren Dezembers. Der vorgewählte Abschnitt liegt im
+gewählten Zeitraum bzw. enthält ihn (z. B. von Oktober auf Vierteljahr: Okt-Dez). Von einem gewählten Tag aus öffnet ein längerer Zeitraum den Monat, das Vierteljahr oder
+das Halbjahr mit diesem Tag; vom Sommer- oder Winterhalbjahr aus bleibt die Wahl in diesem Halbjahr.

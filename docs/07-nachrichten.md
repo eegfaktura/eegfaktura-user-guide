@@ -13,6 +13,7 @@ hilft dem Support, du brauchst es sonst nicht. Die häufigsten Nachrichten:
 | Online-Registrierung angefordert / gestartet | eegFaktura hat einen Zählpunkt beim Netzbetreiber angemeldet, der Netzbetreiber hat sie angenommen |
 | … vom Mitglied erfolgreich bestätigt | das Mitglied hat die Datenfreigabe bestätigt |
 | … vom Netzbetreiber in deine EEG aufgenommen | der Zählpunkt ist aktiv |
+| Anmeldung … wurde abgebrochen (Grund) | der Netzbetreiber hat eine laufende Anmeldung abgebrochen, siehe [Abbruch durch den Netzbetreiber](08-prozesse.md#abbruch-durch-den-netzbetreiber) |
 | … abgelehnt (Code) | der Netzbetreiber hat abgelehnt; der Grund steht beim Zählpunkt und in der [Prozess History](08-prozesse.md#prozess-history) |
 | Energiedatenanfrage … angenommen | eine Nachforderung wurde angenommen; die Daten kommen danach in eigenen Nachrichten, bei vielen Zählpunkten kann das Stunden dauern |
 | **Energiedaten-Anforderung läuft** | Zwischenstand einer laufenden Nachforderung; Zählpunkte ohne Antwort stehen unter „Antwort noch offen“. Die Nachricht wird danach zur Zusammenfassung |

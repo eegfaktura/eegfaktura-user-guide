@@ -52,7 +52,9 @@ des Zählpunkts beantragt wird (siehe [Aktiv ab](02-mitglieder-zaehlpunkte.md#ak
 Anlegens bzw. „Mitglied seit“; schon früher angemeldete Zählpunkte behalten ihren Wert. Das Datum des Netzbetreibers
 steht wie bisher in **aktiviert**.
 
-Die Excel-Datei mit den Energiedaten hat zwei Blätter:
+Die Excel-Datei mit den Energiedaten hat das Blatt **Summary** und, wenn du **Mit Viertelstundenwerten** ankreuzt, das Blatt
+**Energiedaten**
+(siehe [Mit Viertelstundenwerten](#mit-viertelstundenwerten)):
 
 - **Summary**: Summen der Gemeinschaft (Verbrauch, Erzeugung, Eigendeckung, Überschuss, Mengenbilanz — sie sollte
   nahe 0 sein) und je Zählpunkt, ab wann und bis wann Daten da sind und ob sie **vollständig** sind. Die Spalten
@@ -71,6 +73,15 @@ Die Farben zeigen die Qualität der Werte:
 Werte mit L0 oder L3 machen einen Zählpunkt „nicht vollständig“. Für sie kannst du die Daten unter
 [Prozesse → Zählpunktdaten nachfordern](08-prozesse.md#zahlpunktdaten-nachfordern) erneut anfordern — mit „Smart“
 nur die fehlenden.
+
+### Mit Viertelstundenwerten
+
+--8<-- "pilot.md"
+
+Unter dem Zeitraum steht das Häkchen **Mit Viertelstundenwerten**; es ist zu Beginn aus. Ohne Häkchen enthält die
+Datei nur das Blatt **Summary**: Sie ist deutlich kleiner und schneller erstellt. Brauchst du die einzelnen
+Viertelstundenwerte, setz das Häkchen vor dem Export; dann kommt das Blatt **Energiedaten** dazu. Klickst du ohne
+Zeitraum auf **Export**, sagt eegFaktura „Bitte zuerst einen Zeitraum wählen.“
 
 ## Woraus die Werte entstehen
 

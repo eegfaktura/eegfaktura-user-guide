@@ -42,6 +42,22 @@ Aktivierung (siehe [Aktiv ab](02-mitglieder-zaehlpunkte.md#aktiv-ab)). Läuft di
 
 ![Zählpunkt aktivieren mit Aktiv ab](images/prozesse-aktivieren.png)
 
+### Abbruch durch den Netzbetreiber
+
+--8<-- "pilot.md"
+
+Der Netzbetreiber kann eine laufende Anmeldung abbrechen. Der Zählpunkt wartet dann nicht weiter auf eine Antwort:
+
+| Grund | Folge |
+|---|---|
+| Das Mitglied hat die Zustimmung im Netzbetreiber-Portal entzogen. | Der Zählpunkt gilt als **abgewiesen** (rot); in seinen Details steht „Die Anmeldung wurde abgebrochen.“ |
+| Für den Zählpunkt ist derzeit keine ausreichend stabile Kommunikation möglich. | Der Zählpunkt ist **nicht angenommen**. |
+
+Die Benachrichtigung unter [Nachrichten](07-nachrichten.md) nennt die betroffenen Zählpunkte und den Grund. Lehnt der
+Netzbetreiber mehrere Zählpunkte mit verschiedenen Gründen ab oder bricht er ab, bekommt jeder Zählpunkt seinen eigenen
+Grund, und je Grund kommt eine eigene Benachrichtigung. Ist die Ursache geklärt (z. B. das Mitglied stimmt doch zu),
+meldest du den Zählpunkt mit **Zählpunkt aktivieren** (oben) erneut an.
+
 ## Zählpunkt abmelden
 
 Hebt die Datenfreigabe eines Zählpunkts beim Netzbetreiber auf — der Zählpunkt verlässt die Gemeinschaft. Soll er
@@ -172,6 +188,8 @@ Eine angenommene Anforderung (ANTWORT_PT) heißt noch nicht, dass die Daten da s
 | Teilnahmefaktor von 100 % würde überschritten werden | der Zählpunkt nimmt schon an einer anderen Gemeinschaft teil: dort zuerst den Faktor senken |
 | Summe der gemeldeten Aufteilungsschlüssel übersteigt 100% | nur beim statischen Verteilmodell: die Verteilungsfaktoren der Gemeinschaft ergeben zusammen mehr als 100 % (der Netzbetreiber versteht sie dann als Anteile); prüfe die Faktoren — **siehe Hinweis unter der Tabelle** |
 | Teilnahme-Limit wird überschritten | der Zählpunkt nimmt schon an der höchstzulässigen Zahl von Gemeinschaften teil (derzeit 5) |
+| Das Mitglied hat die Zustimmung im Netzbetreiber-Portal entzogen | die Anmeldung wurde abgebrochen: mit dem Mitglied klären, dann neu anmelden (siehe [Abbruch durch den Netzbetreiber](#abbruch-durch-den-netzbetreiber)) |
+| Für den Zählpunkt ist derzeit keine ausreichend stabile Kommunikation möglich | der Smart Meter ist für den Netzbetreiber gerade nicht gut erreichbar: später neu anmelden (siehe [Abbruch durch den Netzbetreiber](#abbruch-durch-den-netzbetreiber)) |
 | Keine Daten im angeforderten Zeitraum vorhanden | der Netzbetreiber hat für den Zeitraum (noch) keine Werte: später erneut anfordern |
 
 !!! warning "„Noch kein fernauslesbarer Zähler“ und „Summe … übersteigt 100%“: die Anmeldung läuft weiter"
