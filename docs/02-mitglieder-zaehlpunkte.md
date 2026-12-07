@@ -35,6 +35,13 @@ Mitgliedsnummer und E-Mail des Mitglieds sowie in Zählpunktnummer und Anlagenna
 - **Begriffe, die nur bei Zählpunkten vorkommen** (Anlagenname, Zählpunktnummer), grenzen die Zählpunkte ein:
   „markt pumpwerk“ zeigt bei der Marktgemeinde nur die Pumpwerke, „pv dach“ nur die Anlage „PV Dach“.
 
+#### Umlaute und Akzente
+
+--8<-- "pilot.md"
+
+Groß- und Kleinschreibung, Umlaute und Akzente spielen bei der Suche keine Rolle: „muller“ findet „Müller“, „zoe“
+findet „Zoë“.
+
 ### Anzeige, Zeitraum und Sortierung
 
 - Oben steht **Anzeige:** mit der gewählten Ansicht. Ein Klick darauf öffnet die Auswahl **Standard**, **Alle**,
@@ -54,7 +61,7 @@ Mitgliedsnummer und E-Mail des Mitglieds sowie in Zählpunktnummer und Anlagenna
 
   ![Anzeige](images/mitglieder-filter.png)
 
-- Das Pfeil-Symbol ganz rechts öffnet die **Sortierung**: Mitgliedsnummer (voreingestellt), Nachname, Vorname,
+- Das Pfeil-Symbol ganz rechts öffnet die **Sortierung**: Mitgliedsnummer (voreingestellt), [Name](#sortierung-nach-name),
   Mitglied seit (neueste bzw. älteste zuerst), Aktiv ab (neueste zuerst) oder Energiemenge. Mit dem
   Haken **Mitglieder mit nötiger Aktion oben** bleiben Mitglieder, bei denen etwas zu tun ist, vor den anderen; ohne
   Haken gilt die Sortierung für alle gleich. Die Wahl gilt nach **Übernehmen** und bleibt in deinem Browser
@@ -67,6 +74,14 @@ Mitgliedsnummer und E-Mail des Mitglieds sowie in Zählpunktnummer und Anlagenna
   siehst du z. B. die größten Erzeuger der Gemeinschaft oben. Sonst sortiert die Liste nach der Mitgliedsnummer;
   deine Wahl gilt wieder, sobald die Energiemenge wählbar ist.
 - Bei jedem Mitglied stehen die Verbraucher vor den Erzeugern.
+
+#### Sortierung nach Name
+
+--8<-- "pilot.md"
+
+**Name** sortiert Privatpersonen nach dem Nachnamen, bei gleichem Nachnamen nach dem Vornamen, und Firmen nach dem
+Firmennamen. Firmen stehen also mitten in der Liste, nicht gesammelt am Ende. Eine eigene Sortierung nach dem Vornamen
+gibt es nicht; eine gespeicherte Wahl „Nachname“ oder „Vorname“ gilt als **Name**.
 
 ### Farben
 
@@ -305,6 +320,7 @@ Ist ein Zählpunkt nicht aktiv, steht über den Details ein Hinweis zum Stand:
 | Zustimmung des Mitglieds noch ausstehend. | Das Mitglied muss die Datenfreigabe noch bestätigen; es bekommt dazu die Mail „Freigabe-Aufforderung“. Dauert es länger, erinnere das Mitglied — nach Ablauf der Frist (30 Arbeitstage) lehnt der Netzbetreiber ab. |
 | Abschlussmeldung vom Netzbetreiber noch ausstehend. | Das Mitglied hat zugestimmt, die Abschlussmeldung des Netzbetreibers fehlt noch. Ohne Smart Meter kann das dauern, bis der Netzbetreiber ihn eingebaut hat; du musst dafür nichts tun. |
 | Zählpunkt wurde vom Netzbetreiber abgewiesen. | Der Netzbetreiber hat die Anmeldung abgelehnt. |
+| Die Anmeldung wurde abgebrochen. | Der Netzbetreiber hat die Anmeldung abgebrochen, weil das Mitglied die Zustimmung im Portal entzogen hat (siehe [Abbruch durch den Netzbetreiber](08-prozesse.md#abbruch-durch-den-netzbetreiber)). |
 | Zählpunkt wurde vom Netzbetreiber nicht angenommen. | Die Anmeldung war ungültig, z. B. weil die Zählpunktnummer nicht gefunden wurde. |
 | Zählpunkt wurde vom Netzbetreiber aufgehoben. | Der Netzbetreiber hat die Teilnahme beendet. |
 | Zählpunkt inaktiv seit … / inaktiv am … | Der Zählpunkt gehört nicht mehr zur Gemeinschaft („am“: das Ende liegt noch in der Zukunft). |

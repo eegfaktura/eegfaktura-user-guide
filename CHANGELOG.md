@@ -4,6 +4,18 @@ All notable changes to this guide. Format: [Keep a Changelog](https://keepachang
 
 ## [Unreleased]
 
+### Added
+- Pilot release of 07.12.2026 (web 1.37.0, backend 1.27.0, eda-xp 1.7.0) with the pilot hint: chapter 6 „Mit
+  Viertelstundenwerten“ (export checkbox, off by default, platform#303); chapter 8 „Abbruch durch den Netzbetreiber“
+  (ABBRUCH_ECON/ECOF with reasons 203/204) and two rows in „Häufige Ablehnungsgründe“; chapter 2 „Sortierung nach
+  Name“ (platform#302) and „Umlaute und Akzente“ in the search, a status row „Die Anmeldung wurde abgebrochen.“;
+  dashboard „Vorgewählter Abschnitt“ (switch opens the segment of the last data). „Was ist neu?“ lists the export
+  and the abort under „In der Pilot-Zone“; sorting, preselection and search are not listed (rule 3).
+
+### Fixed
+- Chapter 2: the sort list no longer offers „Einzugsart“ and „Ort“, dropped in eegfaktura-web 1.36.0 (02.12.2026,
+  prod and pilot).
+
 ### Changed
 - Production release 2026-11-29: pilot hints removed from all chapters (`snippets/pilot.md` stays for future
   pilot features); „Was ist neu?“ entries moved from „In der Pilot-Zone“ to November 2026 and merged with existing
