@@ -5,6 +5,9 @@ All notable changes to this guide. Format: [Keep a Changelog](https://keepachang
 ## [Unreleased]
 
 ### Added
+- Chapter „Zugriff von Anbietern“: consent of an EEG admin to a registered provider and how to end the access
+  (account page → „Anwendungen“), without pilot hint: pilot and production share the Keycloak. „Was ist neu?“ lists it
+  under December 2026. Merge when the setup script (eegfaktura-platform#304) has run on the shared Keycloak.
 - Pilot release of 07.12.2026 (web 1.37.0, backend 1.27.0, eda-xp 1.7.0, energystore 1.14.0) with the pilot hint: chapter 6 „Mit
   Viertelstundenwerten“ (export checkbox, off by default, platform#303); chapter 8 „Abbruch durch den Netzbetreiber“
   (ABBRUCH_ECON/ECOF with reasons 203/204) and two rows in „Häufige Ablehnungsgründe“; chapter 2 „Sortierung nach
