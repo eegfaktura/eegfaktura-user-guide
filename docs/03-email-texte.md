@@ -150,8 +150,8 @@ Mit **Abbrechen** bleibt alles, wie es war.
     Lässt sich ein gespeicherter eigener Text beim Versand nicht
     verwenden, verschickt eegFaktura den Standardtext — die Mail kommt also trotzdem an. Bei den Mitglieder-Mails
     meldet eegFaktura das unter **Nachrichten**; prüfe dann deinen Text in der Vorschau. Bei der Rechnungs-Mail steht
-    bei einem versendeten Lauf unter dem Knopf „Bereits versendet (…)“ ein oranger Hinweis: „Beim Versand konnte euer
-    eigener Mailtext nicht verwendet werden, die Mails gingen mit dem Standardtext hinaus. …“ Er steht auch bei Läufen,
+    bei einem versendeten Lauf unter dem Knopf „Versandbericht (…)“ bzw. „Bereits versendet (…)“ ein oranger
+    Hinweis: „Beim Versand konnte euer eigener Mailtext nicht verwendet werden, die Mails gingen mit dem Standardtext hinaus. …“ Er steht auch bei Läufen,
     die seit 22.10.2026 versendet wurden, und bleibt, wenn du den Lauf später wieder öffnest. Prüfe dann den Text
     „Rechnung / Gutschrift“. Eine eigene Rechnungs-Mail prüfst du am besten schon vor dem Versand mit **Vorschau** und
     **Testmail**.

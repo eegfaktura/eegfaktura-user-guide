@@ -194,7 +194,9 @@ gilt, steht unter [Gutschriften und Umsatzsteuer](#gutschriften-und-umsatzsteuer
 | **SEPA** | Dateien für die Bank (siehe unten) |
 
 > **Vor dem Senden:** **SENDEN** fragt nach („Jetzt … Abrechnungsdokumente per E-Mail an die Mitglieder versenden?“)
-> und geht pro Lauf nur **einmal**: Danach steht am Knopf „Bereits versendet (Datum)“. Nur wenn der Mailserver gar
+> und geht pro Lauf nur **einmal**: Danach heißt der Knopf **Versandbericht (Datum)** und öffnet den
+> [Versandbericht](07-nachrichten.md#versandbericht-der-abrechnung); bei Abrechnungen, die vor Einführung des Berichts
+> versendet wurden, steht dort „Bereits versendet (Datum)“. Nur wenn der Mailserver gar
 > keine Mail bestätigt hat, heißt der Knopf **Erneut senden**. Einzelne Mails, die nicht versendet werden können
 > (fehlende oder ungültige Adresse, Domain ohne Mailserver), lassen sich nicht nachsenden. Sie stehen im
 > [Versandbericht](07-nachrichten.md#versandbericht-der-abrechnung). Gib Mitgliedern ohne Mail ihren Beleg aus dem
