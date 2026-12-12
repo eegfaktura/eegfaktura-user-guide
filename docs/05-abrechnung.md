@@ -37,8 +37,6 @@ In allen Texten der Abrechnungseinstellungen (und in den Tariftexten) erzeugt `#
 
 ### Kopie der Mails und Telefonnummer
 
---8<-- "pilot.md"
-
 In der Karte **Abrechnungseinstellungen** gibt es zwei Schalter:
 
 | Schalter | Wirkung |

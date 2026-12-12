@@ -3,9 +3,7 @@
 Neue Funktionen von eegFaktura, die du als EEG-Admin bemerkst. Die Kapitel beschreiben jeweils den aktuellen
 Stand.
 
-## In der Pilot-Zone
-
---8<-- "pilot.md"
+## Dezember 2026
 
 - **Energiedaten-Export:** die Viertelstundenwerte nur noch mit Häkchen, ohne ist die Datei viel kleiner →
   [Mit Viertelstundenwerten](06-energiedaten.md#mit-viertelstundenwerten)
@@ -16,6 +14,8 @@ Stand.
   abschaltbar → [Kopie der Mails und Telefonnummer](05-abrechnung.md#kopie-der-mails-und-telefonnummer)
 - **Abbruch durch den Netzbetreiber:** der Zählpunkt steht mit Grund als abgewiesen bzw. nicht angenommen da; du
   meldest ihn danach neu an → [Abbruch durch den Netzbetreiber](08-prozesse.md#abbruch-durch-den-netzbetreiber)
+- **Mitgliederliste:** eine Sortierung **Name** statt Nachname/Vorname, Firmen stehen mit im Alphabet; die Suche
+  ignoriert Umlaute und Akzente → [Sortierung nach Name](02-mitglieder-zaehlpunkte.md#sortierung-nach-name)
 
 ## November 2026
 

@@ -76,8 +76,6 @@ nur die fehlenden.
 
 ### Mit Viertelstundenwerten
 
---8<-- "pilot.md"
-
 Unter dem Zeitraum steht das Häkchen **Mit Viertelstundenwerten**; es ist zu Beginn aus. Ohne Häkchen enthält die
 Datei nur das Blatt **Summary**: Sie ist deutlich kleiner und schneller erstellt. Brauchst du die einzelnen
 Viertelstundenwerte, setz das Häkchen vor dem Export; dann kommt das Blatt **Energiedaten** dazu. Klickst du ohne
