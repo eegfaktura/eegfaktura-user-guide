@@ -17,6 +17,11 @@ Stand.
 - **Abbruch durch den Netzbetreiber:** der Zählpunkt steht mit Grund als abgewiesen bzw. nicht angenommen da; du
   meldest ihn danach neu an → [Abbruch durch den Netzbetreiber](08-prozesse.md#abbruch-durch-den-netzbetreiber)
 
+## Dezember 2026
+
+- **Zugriff von Anbietern:** einem registrierten Anbieter zustimmen und den Zugriff wieder beenden →
+  [Zugriff beenden](anbieter-zugriff.md#zugriff-beenden)
+
 ## November 2026
 
 - **SEPA-Dateien:** im Format ISO 20022 Version 2019 → [Format der Dateien](05-abrechnung.md#format-der-dateien)
