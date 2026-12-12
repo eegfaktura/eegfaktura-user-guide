@@ -9,8 +9,8 @@ Stand.
 
 - **Energiedaten-Export:** die Viertelstundenwerte nur noch mit Häkchen, ohne ist die Datei viel kleiner →
   [Mit Viertelstundenwerten](06-energiedaten.md#mit-viertelstundenwerten)
-- **Versandbericht der Abrechnung:** unter Nachrichten steht, welche Beleg-Mails nicht versendet wurden; Mails an
-  Domains ohne Mailserver (Tippfehler) gehen nicht mehr hinaus → [Versandbericht der
+- **Versandbericht der Abrechnung:** unter Nachrichten und am Knopf der Abrechnung steht, welche Beleg-Mails nicht
+  versendet wurden; Mails an Domains ohne Mailserver (Tippfehler) gehen nicht mehr hinaus → [Versandbericht der
   Abrechnung](07-nachrichten.md#versandbericht-der-abrechnung)
 - **Abrechnungseinstellungen:** Kopie der Beleg-Mails an die EEG nur noch mit Schalter, Telefonnummer auf den Belegen
   abschaltbar → [Kopie der Mails und Telefonnummer](05-abrechnung.md#kopie-der-mails-und-telefonnummer)

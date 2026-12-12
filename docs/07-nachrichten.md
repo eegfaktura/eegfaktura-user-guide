@@ -33,7 +33,12 @@ hilft dem Support, du brauchst es sonst nicht. Die häufigsten Nachrichten:
 Nach dem [Senden der Belege](05-abrechnung.md#nach-der-abrechnung) steht unter **Nachrichten** ein **Versandbericht
 Abrechnung** mit dem Abrechnungszeitraum (solange der Versand läuft: „Versand Abrechnung … läuft …“). Die Seite zeigt
 die Berichte der letzten 20 Abrechnungen, die nach Einführung des Berichts versendet wurden; frühere Abrechnungen haben
-keinen. Am Knopf **SENDEN** steht nach dem Versand ein Hinweis auf den Bericht.
+keinen.
+
+Den Bericht öffnest du auch direkt bei der [Abrechnung](05-abrechnung.md#nach-der-abrechnung), dort auch dann,
+wenn er unter Nachrichten nicht mehr angezeigt wird: Nach dem Versand heißt der Knopf **SENDEN** **Versandbericht
+(Datum)**. Wurden Mails nicht versendet, ist er rot und nennt ihre Zahl, z. B. „Versandbericht · 2 nicht versendet“.
+Nach einem fehlgeschlagenen Versand bleibt **Erneut senden**; den Bericht öffnet dann das kleine Symbol daneben.
 
 Die Zeile mit den Zahlen lautet z. B. „Belege 40 · an den Mailserver übergeben 38 · nicht versendet 2“:
 
