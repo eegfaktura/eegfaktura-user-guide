@@ -26,6 +26,45 @@ hilft dem Support, du brauchst es sonst nicht. Die häufigsten Nachrichten:
 | Mailversand fehlgeschlagen: … | eine der Mails zu Zählpunkten (Freigabe-Aufforderung, aktiv, inaktiv) konnte nicht verschickt werden, mit Grund. Fehler beim Versand von Rechnungen erscheinen hier **nicht** (siehe [Abrechnung](05-abrechnung.md#nach-der-abrechnung)) |
 | Excel Stammdaten importiert — Hinweise: … | ein Stammdaten-Import hat Hinweise oder Fehler ergeben (siehe [Stammdaten aus Excel importieren](stammdaten-import.md)). Ohne Hinweise kommt keine Nachricht |
 
+## Versandbericht der Abrechnung
+
+--8<-- "pilot.md"
+
+Nach dem [Senden der Belege](05-abrechnung.md#nach-der-abrechnung) steht unter **Nachrichten** ein **Versandbericht
+Abrechnung** mit dem Abrechnungszeitraum (solange der Versand läuft: „Versand Abrechnung … läuft …“). Die Seite zeigt
+die Berichte der letzten 20 Abrechnungen, die nach Einführung des Berichts versendet wurden; frühere Abrechnungen haben
+keinen. Am Knopf **SENDEN** steht nach dem Versand ein Hinweis auf den Bericht.
+
+Die Zeile mit den Zahlen lautet z. B. „Belege 40 · an den Mailserver übergeben 38 · nicht versendet 2“:
+
+| Zahl | Bedeutung |
+|------|-----------|
+| **Belege** | so viele Belege hat die Abrechnung |
+| **an den Mailserver übergeben** | diese Mails hat eegFaktura an den Mailserver abgegeben |
+| **nicht versendet** | diese Mails sind nicht hinausgegangen |
+
+Darunter stehen aufklappbar die Mitglieder, bei denen du nachschauen solltest, jeweils mit Mitgliedsnummer, Name,
+Adresse und Grund:
+
+- **Nicht versendet:** Die Mail ging nicht hinaus. Gründe sind „Adresse fehlt oder ungültig“, „Domain nimmt keine Mails
+  an – Tippfehler?“ (z. B. „gmx.att“ statt „gmx.at“) und „Übergabe an den Mailserver fehlgeschlagen“. Korrigiere die
+  Adresse beim Mitglied und gib ihm den Beleg aus dem **DOWNLOAD** (ZIP); ein erneuter Versand der Abrechnung ist nicht
+  möglich, wenn andere Mails schon hinausgegangen sind.
+- **Teilweise versendet:** Das Mitglied hat mehrere Adressen, die Mail ging an die brauchbaren hinaus, an andere nicht.
+  Der Grund nennt, welche Adresse ausgelassen wurde.
+
+Bei mehr als 20 Einträgen je Gruppe steht am Ende „… und N weitere“. Sind alle Mails übergeben, steht dort „Alle Mails
+wurden an den Mailserver übergeben.“
+
+**„An den Mailserver übergeben“ heißt nicht „zugestellt“.** Der Bericht zeigt nicht, ob die Mail im Postfach des
+Mitglieds angekommen ist („Zustellstatus nicht verfügbar“). Die Mails gehen außerdem gedrosselt hinaus: Bei großen
+Abrechnungen kommen die letzten Mails erst einige Stunden nach dem Versand an.
+
+**Domain-Prüfung:** Vor dem Versand prüft eegFaktura für jede Domain, ob sie überhaupt Mails annimmt. Nur wenn sicher
+feststeht, dass sie es nicht tut, hält eegFaktura die Mail zurück und zeigt sie im Bericht. Kann die Prüfung nicht
+antworten, geht die Mail trotzdem hinaus. Steht im Bericht „Domain-Prüfung nicht oder nur teilweise möglich“, wurden
+einige oder alle Domains nicht geprüft; eine falsche Adresse fällt dann nicht auf, sondern kommt vielleicht zurück.
+
 Nachrichten lassen sich nicht als gelesen markieren oder löschen. Läuft gerade eine Nachforderung, lädt die Seite
 jede Minute neu.
 

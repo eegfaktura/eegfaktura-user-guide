@@ -138,8 +138,13 @@ Mit **Abbrechen** bleibt alles, wie es war.
 ## Gut zu wissen
 
 - **Kopie an die Gemeinschaft:** Die Mails „Freigabe-Aufforderung“, „Zählpunkt aktiv“ und „Zählpunkt inaktiv“ gehen
-  mit der E-Mail-Adresse der Gemeinschaft (EEG-Seite → Kontakt) in Kopie hinaus. Auch die Mail „Rechnung /
-  Gutschrift“ geht in Kopie an die Gemeinschaft, an die Adresse zum Zeitpunkt der Abrechnung.
+  mit der E-Mail-Adresse der Gemeinschaft (EEG-Seite → Kontakt) in Kopie hinaus. Die Mail „Rechnung /
+  Gutschrift“ geht nur dann in Kopie an die Gemeinschaft, wenn in den Abrechnungseinstellungen der Schalter
+  „Kopie jeder Rechnungs-/Gutschrift-Mail an die EEG senden“ an ist (siehe
+  [Kopie der Mails und Telefonnummer](05-abrechnung.md#kopie-der-mails-und-telefonnummer)).
+
+    --8<-- "pilot.md"
+
 - **Wenn eure Fassung nicht verwendet werden kann:**
 
     Lässt sich ein gespeicherter eigener Text beim Versand nicht

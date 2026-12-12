@@ -31,7 +31,22 @@ hinzufügen**):
 
 Änderungen werden gespeichert, sobald du ein Feld verlässt.
 
+Darunter stehen zwei Schalter, siehe [Kopie der Mails und Telefonnummer](#kopie-der-mails-und-telefonnummer).
+
 In allen Texten der Abrechnungseinstellungen (und in den Tariftexten) erzeugt `##` einen Zeilenumbruch.
+
+### Kopie der Mails und Telefonnummer
+
+--8<-- "pilot.md"
+
+In der Karte **Abrechnungseinstellungen** gibt es zwei Schalter:
+
+| Schalter | Wirkung |
+|----------|---------|
+| **Kopie jeder Rechnungs-/Gutschrift-Mail an die EEG senden** | Ist er an, geht jede Beleg-Mail mit der E-Mail-Adresse der Gemeinschaft (EEG-Seite → Kontakt) in Kopie hinaus. Er ist **aus**, solange du ihn nicht einschaltest: Ohne den Schalter bekommt die Gemeinschaft keine Kopie. Die Adresse steht weiterhin auf dem Beleg. |
+| **Telefonnummer der EEG auf Belegen** | Ist er an (vorbelegt), steht die Telefonnummer der Gemeinschaft auf den Belegen und im Kontaktblock der Mail. Ist er aus, lassen die Belege sie weg. Die Einstellung gilt ab dem nächsten Abrechnungslauf; bereits erstellte Belege bleiben, wie sie sind. |
+
+Wie die anderen Felder werden auch die Schalter sofort gespeichert. Ändern können sie nur EEG-Admins.
 
 ### Gutschriften und Umsatzsteuer
 
@@ -173,16 +188,17 @@ gilt, steht unter [Gutschriften und Umsatzsteuer](#gutschriften-und-umsatzsteuer
 
 | Knopf | Was er tut |
 |-------|------------|
-| **SENDEN** | schickt jedem Mitglied mit E-Mail-Adresse seinen Beleg als PDF, mit der Gemeinschaft in Kopie. Text und Betreff kommen aus den [E-Mail-Texten](03-email-texte.md) („Rechnung / Gutschrift“) |
+| **SENDEN** | schickt jedem Mitglied mit E-Mail-Adresse seinen Beleg als PDF. Die Gemeinschaft bekommt nur dann eine Kopie, wenn der Schalter [Kopie jeder Rechnungs-/Gutschrift-Mail an die EEG senden](#kopie-der-mails-und-telefonnummer) an ist. Text und Betreff kommen aus den [E-Mail-Texten](03-email-texte.md) („Rechnung / Gutschrift“) |
 | **DOWNLOAD** | alle Belege als ZIP; die Dateien heißen wie die Belege, mit der Belegnummer |
 | **EXCEL** | Aufstellung aller Belege und Positionen, z. B. für die Buchhaltung |
 | **SEPA** | Dateien für die Bank (siehe unten) |
 
 > **Vor dem Senden:** **SENDEN** fragt nach („Jetzt … Abrechnungsdokumente per E-Mail an die Mitglieder versenden?“)
 > und geht pro Lauf nur **einmal**: Danach steht am Knopf „Bereits versendet (Datum)“. Nur wenn der Mailserver gar
-> keine Mail bestätigt hat, heißt der Knopf **Erneut senden**. Einzelne Mails, die nicht zugestellt werden können
-> (fehlende oder ungültige Adresse), zeigt eegFaktura nicht an, und sie lassen sich nicht nachsenden. Prüfe die
-> E-Mail-Adressen deshalb vorher und gib Mitgliedern ohne Mail ihren Beleg aus dem **DOWNLOAD** (ZIP).
+> keine Mail bestätigt hat, heißt der Knopf **Erneut senden**. Einzelne Mails, die nicht versendet werden können
+> (fehlende oder ungültige Adresse, Domain ohne Mailserver), lassen sich nicht nachsenden. Sie stehen im
+> [Versandbericht](07-nachrichten.md#versandbericht-der-abrechnung). Gib Mitgliedern ohne Mail ihren Beleg aus dem
+> **DOWNLOAD** (ZIP).
 
 ### SEPA-Dateien
 
