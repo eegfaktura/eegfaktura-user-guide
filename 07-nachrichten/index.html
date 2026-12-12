@@ -573,6 +573,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nachrichten
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -589,6 +607,36 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Inhaltsverzeichnis">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Inhaltsverzeichnis
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#versandbericht-der-abrechnung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Versandbericht der Abrechnung
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -714,6 +762,59 @@ hilft dem Support, du brauchst es sonst nicht. Die häufigsten Nachrichten:</p>
 </tr>
 </tbody>
 </table>
+<h2 id="versandbericht-der-abrechnung">Versandbericht der Abrechnung<a class="headerlink" href="#versandbericht-der-abrechnung" title="Link zu diesem Abschnitt">&para;</a></h2>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<p>Nach dem <a href="../05-abrechnung/#nach-der-abrechnung">Senden der Belege</a> steht unter <strong>Nachrichten</strong> ein <strong>Versandbericht
+Abrechnung</strong> mit dem Abrechnungszeitraum (solange der Versand läuft: „Versand Abrechnung … läuft …“). Die Seite zeigt
+die Berichte der letzten 20 Abrechnungen, die nach Einführung des Berichts versendet wurden; frühere Abrechnungen haben
+keinen. Am Knopf <strong>SENDEN</strong> steht nach dem Versand ein Hinweis auf den Bericht.</p>
+<p>Die Zeile mit den Zahlen lautet z. B. „Belege 40 · an den Mailserver übergeben 38 · nicht versendet 2“:</p>
+<table>
+<thead>
+<tr>
+<th>Zahl</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Belege</strong></td>
+<td>so viele Belege hat die Abrechnung</td>
+</tr>
+<tr>
+<td><strong>an den Mailserver übergeben</strong></td>
+<td>diese Mails hat eegFaktura an den Mailserver abgegeben</td>
+</tr>
+<tr>
+<td><strong>nicht versendet</strong></td>
+<td>diese Mails sind nicht hinausgegangen</td>
+</tr>
+</tbody>
+</table>
+<p>Darunter stehen aufklappbar die Mitglieder, bei denen du nachschauen solltest, jeweils mit Mitgliedsnummer, Name,
+Adresse und Grund:</p>
+<ul>
+<li><strong>Nicht versendet:</strong> Die Mail ging nicht hinaus. Gründe sind „Adresse fehlt oder ungültig“, „Domain nimmt keine Mails
+  an – Tippfehler?“ (z. B. „gmx.att“ statt „gmx.at“) und „Übergabe an den Mailserver fehlgeschlagen“. Korrigiere die
+  Adresse beim Mitglied und gib ihm den Beleg aus dem <strong>DOWNLOAD</strong> (ZIP); ein erneuter Versand der Abrechnung ist nicht
+  möglich, wenn andere Mails schon hinausgegangen sind.</li>
+<li><strong>Teilweise versendet:</strong> Das Mitglied hat mehrere Adressen, die Mail ging an die brauchbaren hinaus, an andere nicht.
+  Der Grund nennt, welche Adresse ausgelassen wurde.</li>
+</ul>
+<p>Bei mehr als 20 Einträgen je Gruppe steht am Ende „… und N weitere“. Sind alle Mails übergeben, steht dort „Alle Mails
+wurden an den Mailserver übergeben.“</p>
+<p><strong>„An den Mailserver übergeben“ heißt nicht „zugestellt“.</strong> Der Bericht zeigt nicht, ob die Mail im Postfach des
+Mitglieds angekommen ist („Zustellstatus nicht verfügbar“). Die Mails gehen außerdem gedrosselt hinaus: Bei großen
+Abrechnungen kommen die letzten Mails erst einige Stunden nach dem Versand an.</p>
+<p><strong>Domain-Prüfung:</strong> Vor dem Versand prüft eegFaktura für jede Domain, ob sie überhaupt Mails annimmt. Nur wenn sicher
+feststeht, dass sie es nicht tut, hält eegFaktura die Mail zurück und zeigt sie im Bericht. Kann die Prüfung nicht
+antworten, geht die Mail trotzdem hinaus. Steht im Bericht „Domain-Prüfung nicht oder nur teilweise möglich“, wurden
+einige oder alle Domains nicht geprüft; eine falsche Adresse fällt dann nicht auf, sondern kommt vielleicht zurück.</p>
 <p>Nachrichten lassen sich nicht als gelesen markieren oder löschen. Läuft gerade eine Nachforderung, lädt die Seite
 jede Minute neu.</p>
 <p>Kommt nach einer Anmeldung oder Nachforderung auch nach Stunden nicht einmal die Bestätigung des Netzbetreibers

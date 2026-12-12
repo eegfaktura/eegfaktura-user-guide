@@ -582,6 +582,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#kopie-der-mails-und-telefonnummer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kopie der Mails und Telefonnummer
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#gutschriften-und-umsatzsteuer" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -939,7 +950,35 @@ hinzufügen</strong>):</p>
 </tbody>
 </table>
 <p>Änderungen werden gespeichert, sobald du ein Feld verlässt.</p>
+<p>Darunter stehen zwei Schalter, siehe <a href="#kopie-der-mails-und-telefonnummer">Kopie der Mails und Telefonnummer</a>.</p>
 <p>In allen Texten der Abrechnungseinstellungen (und in den Tariftexten) erzeugt <code>##</code> einen Zeilenumbruch.</p>
+<h3 id="kopie-der-mails-und-telefonnummer">Kopie der Mails und Telefonnummer<a class="headerlink" href="#kopie-der-mails-und-telefonnummer" title="Link zu diesem Abschnitt">&para;</a></h3>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<p>In der Karte <strong>Abrechnungseinstellungen</strong> gibt es zwei Schalter:</p>
+<table>
+<thead>
+<tr>
+<th>Schalter</th>
+<th>Wirkung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Kopie jeder Rechnungs-/Gutschrift-Mail an die EEG senden</strong></td>
+<td>Ist er an, geht jede Beleg-Mail mit der E-Mail-Adresse der Gemeinschaft (EEG-Seite → Kontakt) in Kopie hinaus. Er ist <strong>aus</strong>, solange du ihn nicht einschaltest: Ohne den Schalter bekommt die Gemeinschaft keine Kopie. Die Adresse steht weiterhin auf dem Beleg.</td>
+</tr>
+<tr>
+<td><strong>Telefonnummer der EEG auf Belegen</strong></td>
+<td>Ist er an (vorbelegt), steht die Telefonnummer der Gemeinschaft auf den Belegen und im Kontaktblock der Mail. Ist er aus, lassen die Belege sie weg. Die Einstellung gilt ab dem nächsten Abrechnungslauf; bereits erstellte Belege bleiben, wie sie sind.</td>
+</tr>
+</tbody>
+</table>
+<p>Wie die anderen Felder werden auch die Schalter sofort gespeichert. Ändern können sie nur EEG-Admins.</p>
 <h3 id="gutschriften-und-umsatzsteuer">Gutschriften und Umsatzsteuer<a class="headerlink" href="#gutschriften-und-umsatzsteuer" title="Link zu diesem Abschnitt">&para;</a></h3>
 <p>Welche Texte eine Gutschrift bekommt, hängt am Feld <strong>UID</strong> des Mitglieds, nicht an Privat oder Firma: Erzeuger ohne
 UID bekommen die Texte „Gutschriften für Mitgliedstyp Privat“, Erzeuger mit eingetragener UID die Texte „Gutschriften
@@ -1082,7 +1121,7 @@ gilt, steht unter <a href="#gutschriften-und-umsatzsteuer">Gutschriften und Umsa
 <tbody>
 <tr>
 <td><strong>SENDEN</strong></td>
-<td>schickt jedem Mitglied mit E-Mail-Adresse seinen Beleg als PDF, mit der Gemeinschaft in Kopie. Text und Betreff kommen aus den <a href="../03-email-texte/">E-Mail-Texten</a> („Rechnung / Gutschrift“)</td>
+<td>schickt jedem Mitglied mit E-Mail-Adresse seinen Beleg als PDF. Die Gemeinschaft bekommt nur dann eine Kopie, wenn der Schalter <a href="#kopie-der-mails-und-telefonnummer">Kopie jeder Rechnungs-/Gutschrift-Mail an die EEG senden</a> an ist. Text und Betreff kommen aus den <a href="../03-email-texte/">E-Mail-Texten</a> („Rechnung / Gutschrift“)</td>
 </tr>
 <tr>
 <td><strong>DOWNLOAD</strong></td>
@@ -1101,9 +1140,10 @@ gilt, steht unter <a href="#gutschriften-und-umsatzsteuer">Gutschriften und Umsa
 <blockquote>
 <p><strong>Vor dem Senden:</strong> <strong>SENDEN</strong> fragt nach („Jetzt … Abrechnungsdokumente per E-Mail an die Mitglieder versenden?“)
 und geht pro Lauf nur <strong>einmal</strong>: Danach steht am Knopf „Bereits versendet (Datum)“. Nur wenn der Mailserver gar
-keine Mail bestätigt hat, heißt der Knopf <strong>Erneut senden</strong>. Einzelne Mails, die nicht zugestellt werden können
-(fehlende oder ungültige Adresse), zeigt eegFaktura nicht an, und sie lassen sich nicht nachsenden. Prüfe die
-E-Mail-Adressen deshalb vorher und gib Mitgliedern ohne Mail ihren Beleg aus dem <strong>DOWNLOAD</strong> (ZIP).</p>
+keine Mail bestätigt hat, heißt der Knopf <strong>Erneut senden</strong>. Einzelne Mails, die nicht versendet werden können
+(fehlende oder ungültige Adresse, Domain ohne Mailserver), lassen sich nicht nachsenden. Sie stehen im
+<a href="../07-nachrichten/#versandbericht-der-abrechnung">Versandbericht</a>. Gib Mitgliedern ohne Mail ihren Beleg aus dem
+<strong>DOWNLOAD</strong> (ZIP).</p>
 </blockquote>
 <h3 id="sepa-dateien">SEPA-Dateien<a class="headerlink" href="#sepa-dateien" title="Link zu diesem Abschnitt">&para;</a></h3>
 <p><strong>SEPA</strong> öffnet den Dialog <strong>SEPA Dateien</strong>:</p>
