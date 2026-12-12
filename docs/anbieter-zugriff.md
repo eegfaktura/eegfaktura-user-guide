@@ -40,7 +40,7 @@ deine Zustimmung bitten.
 !!! warning "Ein neues Passwort beendet den Zugriff nicht"
     Auch Abmelden in eegFaktura beendet ihn nicht. Den Zugriff beendest du nur unter **Anwendungen**.
 
-Ohne dein Zutun endet der Zugriff nach spätestens 180 Tagen, oder früher, wenn der Anbieter ihn 30 Tage lang nicht
+Ohne dein Zutun endet der Zugriff nach spätestens einem Jahr, oder früher, wenn der Anbieter ihn 30 Tage lang nicht
 nutzt. Danach kann der Anbieter dich bitten, dich wieder anzumelden. Deine Zustimmung bleibt gespeichert, du siehst
 den Dialog dann nicht noch einmal. Willst du das nicht, beende den Zugriff wie oben beschrieben.
 
