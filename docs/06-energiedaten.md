@@ -71,7 +71,7 @@ Die Farben zeigen die Qualität der Werte:
 | L2 | Ersatzwert des Netzbetreibers (gilt als vollständig) | gelb |
 | L3 | vorläufiger oder fehlerhafter Wert | rot |
 | L0 | kein Wert | grau |
-| – | Wert in einer [Versorgungslücke](#versorgungslucken) – klären | orange |
+| – | Wert in einer [Versorgungslücke](#versorgungslucken) – klären | rot |
 
 Werte mit L0 oder L3 machen einen Zählpunkt „nicht vollständig“. Für sie kannst du die Daten unter
 [Prozesse → Zählpunktdaten nachfordern](08-prozesse.md#zahlpunktdaten-nachfordern) erneut anfordern — mit „Smart“
@@ -90,8 +90,8 @@ ihnen ab. Auch die Prüfungen vor der Abrechnung und „Smart“ beim Nachforder
 der Wert nicht (der Zählpunkt war nicht dabei) oder die Lücke (der Netzbetreiber hat das Abmeldedatum später
 geändert). eegFaktura markiert solche Werte, damit du sie vor der Abrechnung klärst:
 
-- im Export: in der **Summary** ist die Zelle des Zählpunkts orange, die Notiz nennt die Tage; im Blatt
-  **Energiedaten** sind die Viertelstunden orange;
+- im Export: rot wie L3 – in der **Summary** die Zelle des Zählpunkts, ihre Notiz nennt die Tage; im Blatt
+  **Energiedaten** die Viertelstunden;
 - in der **Prüfung vor der Abrechnung** als Warnung mit den Tagen;
 - im **Dashboard** trägt der Balken im Lastverlauf ein „!“, der Tooltip nennt den Zählpunkt.
 
