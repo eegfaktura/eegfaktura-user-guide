@@ -631,6 +631,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#versorgungslucken" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Versorgungslücken
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#mit-viertelstundenwerten" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -793,6 +804,7 @@ sie und rechnet daraus die Anteile der Gemeinschaft.</p>
 <p><strong>EEG</strong> (grün) ist der Anteil aus der Gemeinschaft, <strong>EVU</strong> der Rest vom Energieversorger bzw. ins Netz. In der
 Tagesansicht blätterst du mit den Pfeilen; sie beginnt beim letzten Tag mit Daten:</p>
 <p><img alt="Tagesansicht" src="../images/energiedaten-tag.png" /></p>
+<p>Hat der Zählpunkt <a href="#versorgungslucken">Versorgungslücken</a>, stehen sie unter dem Diagramm.</p>
 <h2 id="energiedaten-exportieren">Energiedaten exportieren<a class="headerlink" href="#energiedaten-exportieren" title="Link zu diesem Abschnitt">&para;</a></h2>
 <p>Der Knopf mit dem Pfeil nach unten oben in der Mitgliederliste öffnet <strong>Download Daten für …</strong>:</p>
 <p><img alt="Export" src="../images/energiedaten-export.png" /></p>
@@ -849,11 +861,47 @@ steht wie bisher in <strong>aktiviert</strong>.</p>
 <td>kein Wert</td>
 <td>grau</td>
 </tr>
+<tr>
+<td>–</td>
+<td>Wert in einer <a href="#versorgungslucken">Versorgungslücke</a> – klären</td>
+<td>rot</td>
+</tr>
 </tbody>
 </table>
 <p>Werte mit L0 oder L3 machen einen Zählpunkt „nicht vollständig“. Für sie kannst du die Daten unter
 <a href="../08-prozesse/#zahlpunktdaten-nachfordern">Prozesse → Zählpunktdaten nachfordern</a> erneut anfordern — mit „Smart“
 nur die fehlenden.</p>
+<h3 id="versorgungslucken">Versorgungslücken<a class="headerlink" href="#versorgungslucken" title="Link zu diesem Abschnitt">&para;</a></h3>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<p>War ein Zählpunkt eine Zeit lang nicht in der Gemeinschaft und wird danach beim <strong>selben Mitglied</strong> wieder aktiv,
+merkt sich eegFaktura die Zeit dazwischen als Versorgungslücke: vom Tag nach der Abmeldung bis zum Tag vor der neuen
+Aktivierung. Viertelstunden ohne Wert sind dort im Export leer und zählen nicht als L0; „vollständig“ hängt nicht von
+ihnen ab. Auch die Prüfungen vor der Abrechnung und „Smart“ beim Nachfordern lassen sie aus.</p>
+<p><strong>Liegen trotzdem Werte in einer Lücke</strong> (Werte von 0 zählen dabei nicht), zählen sie ganz normal – die Abrechnung rechnet sie ab. Dann stimmt entweder
+der Wert nicht (der Zählpunkt war nicht dabei) oder die Lücke (der Netzbetreiber hat das Abmeldedatum später
+geändert). eegFaktura markiert solche Werte, damit du sie vor der Abrechnung klärst:</p>
+<ul>
+<li>im Export: rot wie L3 – in der <strong>Summary</strong> die Zelle des Zählpunkts, ihre Notiz nennt die Tage; im Blatt
+  <strong>Energiedaten</strong> die Viertelstunden;</li>
+<li>in der <strong>Prüfung vor der Abrechnung</strong> als Warnung mit den Tagen;</li>
+<li>im <strong>Dashboard</strong> trägt der Balken im Lastverlauf ein „!“, der Tooltip nennt den Zählpunkt.</li>
+</ul>
+<p>Korrigieren kann das nur der Support – melde dich dort mit Zählpunkt und Tagen.</p>
+<p>Unter dem <a href="#diagramm-eines-zahlpunkts">Diagramm des Zählpunkts</a> steht <strong>Nicht in der Gemeinschaft
+(Versorgungslücken)</strong> mit den gespeicherten Lücken, nur zum Lesen. Ohne Lücke fehlt die Zeile.</p>
+<p>Gut zu wissen:</p>
+<ul>
+<li>Aufgezeichnet werden Lücken ab Dezember 2026. <strong>Ältere Unterbrechungen sind nicht enthalten</strong> und erscheinen im Export
+  weiter als L0; sie werden nicht nachgetragen.</li>
+<li>Eine Lücke entsteht nur mit einem echten Aktivierungsdatum des Netzbetreibers. Meldet er „Zählpunkt bereits
+  zugeordnet“ oder wird der Zählpunkt ohne Datum aktiv gesetzt, gibt es keine Lücke.</li>
+<li>Meldet ein <strong>anderes</strong> Mitglied den Zählpunkt an, braucht es keine Lücke: Jedes Mitglied hat seinen eigenen Zeitraum.</li>
+</ul>
 <h3 id="mit-viertelstundenwerten">Mit Viertelstundenwerten<a class="headerlink" href="#mit-viertelstundenwerten" title="Link zu diesem Abschnitt">&para;</a></h3>
 <div class="admonition info">
 <p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
