@@ -86,7 +86,7 @@ merkt sich eegFaktura die Zeit dazwischen als Versorgungslücke: vom Tag nach de
 Aktivierung. Viertelstunden ohne Wert sind dort im Export leer und zählen nicht als L0; „vollständig“ hängt nicht von
 ihnen ab. Auch die Prüfungen vor der Abrechnung und „Smart“ beim Nachfordern lassen sie aus.
 
-**Liegen trotzdem Werte in einer Lücke**, zählen sie ganz normal – die Abrechnung rechnet sie ab. Dann stimmt entweder
+**Liegen trotzdem Werte in einer Lücke** (Werte von 0 zählen dabei nicht), zählen sie ganz normal – die Abrechnung rechnet sie ab. Dann stimmt entweder
 der Wert nicht (der Zählpunkt war nicht dabei) oder die Lücke (der Netzbetreiber hat das Abmeldedatum später
 geändert). eegFaktura markiert solche Werte, damit du sie vor der Abrechnung klärst:
 
