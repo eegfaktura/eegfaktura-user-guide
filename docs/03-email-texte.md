@@ -143,8 +143,6 @@ Mit **Abbrechen** bleibt alles, wie es war.
   „Kopie jeder Rechnungs-/Gutschrift-Mail an die EEG senden“ an ist (siehe
   [Kopie der Mails und Telefonnummer](05-abrechnung.md#kopie-der-mails-und-telefonnummer)).
 
-    --8<-- "pilot.md"
-
 - **Wenn eure Fassung nicht verwendet werden kann:**
 
     Lässt sich ein gespeicherter eigener Text beim Versand nicht

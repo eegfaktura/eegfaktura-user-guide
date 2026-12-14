@@ -28,8 +28,6 @@ hilft dem Support, du brauchst es sonst nicht. Die häufigsten Nachrichten:
 
 ## Versandbericht der Abrechnung
 
---8<-- "pilot.md"
-
 Nach dem [Senden der Belege](05-abrechnung.md#nach-der-abrechnung) steht unter **Nachrichten** ein **Versandbericht
 Abrechnung** mit dem Abrechnungszeitraum (solange der Versand läuft: „Versand Abrechnung … läuft …“). Die Seite zeigt
 die Berichte der letzten 20 Abrechnungen, die nach Einführung des Berichts versendet wurden; frühere Abrechnungen haben

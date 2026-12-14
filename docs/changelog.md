@@ -3,9 +3,7 @@
 Neue Funktionen von eegFaktura, die du als EEG-Admin bemerkst. Die Kapitel beschreiben jeweils den aktuellen
 Stand.
 
-## In der Pilot-Zone
-
---8<-- "pilot.md"
+## Dezember 2026
 
 - **Versorgungslücken:** war ein Zählpunkt kurz nicht in der Gemeinschaft und ist beim selben Mitglied wieder aktiv,
   zählt die Zeit dazwischen nicht mehr als L0; aufgezeichnet ab Dezember 2026, ältere Fälle bleiben L0; Werte, die
@@ -20,6 +18,8 @@ Stand.
   abschaltbar → [Kopie der Mails und Telefonnummer](05-abrechnung.md#kopie-der-mails-und-telefonnummer)
 - **Abbruch durch den Netzbetreiber:** der Zählpunkt steht mit Grund als abgewiesen bzw. nicht angenommen da; du
   meldest ihn danach neu an → [Abbruch durch den Netzbetreiber](08-prozesse.md#abbruch-durch-den-netzbetreiber)
+- **Mitgliederliste:** eine Sortierung **Name** statt Nachname/Vorname, Firmen stehen mit im Alphabet; die Suche
+  ignoriert Umlaute und Akzente → [Sortierung nach Name](02-mitglieder-zaehlpunkte.md#sortierung-nach-name)
 
 ## November 2026
 

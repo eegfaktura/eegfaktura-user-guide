@@ -44,8 +44,6 @@ Aktivierung (siehe [Aktiv ab](02-mitglieder-zaehlpunkte.md#aktiv-ab)). Läuft di
 
 ### Abbruch durch den Netzbetreiber
 
---8<-- "pilot.md"
-
 Der Netzbetreiber kann eine laufende Anmeldung abbrechen. Der Zählpunkt wartet dann nicht weiter auf eine Antwort:
 
 | Grund | Folge |

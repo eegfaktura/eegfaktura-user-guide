@@ -20,7 +20,7 @@ eigenen Speichern-Knopf gibt es nicht. EC-Nummer, Gemeinschafts-ID und Verteilun
 > **Tipp:** EEG Bezeichnung, Kontaktperson, Adresse, Telefon, E-Mail und Webseite der Gemeinschaft stehen im
 > Kontaktblock der Mails an deine Mitglieder (siehe [E-Mail-Texte](03-email-texte.md)). Kopien der Rechnungs- und
 > Gutschrift-Mails bekommt die E-Mail-Adresse nur, wenn das in den Abrechnungseinstellungen eingeschaltet ist
-> (in der Pilot-Zone, siehe [Kopie der Mails und Telefonnummer](05-abrechnung.md#kopie-der-mails-und-telefonnummer)).
+> (siehe [Kopie der Mails und Telefonnummer](05-abrechnung.md#kopie-der-mails-und-telefonnummer)).
 > Halte die Angaben aktuell.
 
 ## Modell und Nahebereich
