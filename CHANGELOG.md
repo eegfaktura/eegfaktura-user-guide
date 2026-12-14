@@ -17,6 +17,9 @@ All notable changes to this guide. Format: [Keep a Changelog](https://keepachang
   prod and pilot).
 
 ### Changed
+- Production release 2026-12-14: pilot hints removed from all chapters, „Was ist neu?“ block December 2026 (#40);
+  screenshots `mitglieder-sortierung` (sort „Name“) and `energiedaten-export` (checkbox „Mit Viertelstundenwerten“)
+  regenerated from the local stack.
 - Production release 2026-11-29: pilot hints removed from all chapters (`snippets/pilot.md` stays for future
   pilot features); „Was ist neu?“ entries moved from „In der Pilot-Zone“ to November 2026 and merged with existing
   entries; the empty section „In der Pilot-Zone“ removed.
