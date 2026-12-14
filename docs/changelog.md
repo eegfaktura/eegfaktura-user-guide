@@ -5,6 +5,10 @@ Stand.
 
 ## Dezember 2026
 
+- **Versorgungslücken:** war ein Zählpunkt kurz nicht in der Gemeinschaft und ist beim selben Mitglied wieder aktiv,
+  zählt die Zeit dazwischen nicht mehr als L0; aufgezeichnet ab Dezember 2026, ältere Fälle bleiben L0; Werte, die
+  trotzdem in einer Lücke liegen, zählen und werden markiert (rot im Export, Warnung in der Prüfung, „!“ im Dashboard) →
+  [Versorgungslücken](06-energiedaten.md#versorgungslucken)
 - **Energiedaten-Export:** die Viertelstundenwerte nur noch mit Häkchen, ohne ist die Datei viel kleiner →
   [Mit Viertelstundenwerten](06-energiedaten.md#mit-viertelstundenwerten)
 - **Versandbericht der Abrechnung:** unter Nachrichten und am Knopf der Abrechnung steht, welche Beleg-Mails nicht

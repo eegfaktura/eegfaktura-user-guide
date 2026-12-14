@@ -24,7 +24,9 @@ Daneben steht die Erzeugung (**Erzeugt**). Ist dieser Balken höher als der EEG-
 nicht an ihre Mitglieder verteilen — oder es fehlen noch Daten (siehe [Bilanzdifferenz](#bilanzdifferenz)). Der
 Tagesverlauf zeigt, zu welchen Tageszeiten das passiert — hilfreich, wenn ihr überlegt, welche Verbraucher gut zur
 Gemeinschaft passen. Im Lastverlauf ist ein Balken bei einem Monat ein Tag, bei Vierteljahr und Halbjahr eine Woche,
-bei einem Jahr ein Monat; auffällige Balken tragen ein „!“. Zwei Linien zeigen die Zahl der **Abnehmer** und
+bei einem Jahr ein Monat; auffällige Balken tragen ein „!“, der Tooltip nennt den Grund: eine
+[Bilanzdifferenz](#bilanzdifferenz) oder Werte in einer
+[Versorgungslücke](06-energiedaten.md#versorgungslucken). Zwei Linien zeigen die Zahl der **Abnehmer** und
 **Einspeiser** (rechte Achse). In der Ansicht eines einzelnen Tags zeigt der Lastverlauf Linien statt Balken.
 
 ## Übersicht EEG
