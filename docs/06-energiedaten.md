@@ -79,8 +79,6 @@ nur die fehlenden.
 
 ### Versorgungslücken
 
---8<-- "pilot.md"
-
 War ein Zählpunkt eine Zeit lang nicht in der Gemeinschaft und wird danach beim **selben Mitglied** wieder aktiv,
 merkt sich eegFaktura die Zeit dazwischen als Versorgungslücke: vom Tag nach der Abmeldung bis zum Tag vor der neuen
 Aktivierung. Viertelstunden ohne Wert sind dort im Export leer und zählen nicht als L0; „vollständig“ hängt nicht von
