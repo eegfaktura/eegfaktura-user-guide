@@ -5,6 +5,8 @@ All notable changes to this guide. Format: [Keep a Changelog](https://keepachang
 ## [Unreleased]
 
 ### Added
+- Chapter 8 „Häufige Ablehnungsgründe“ and the status row „Zustimmung des Mitglieds noch ausstehend.“ in chapter 2
+  link to the grid operator guides on docs.eegfaktura.at (Netzbetreiber-Infos: data release, quarter-hour values).
 - Pilot release of 07.12.2026 (web 1.37.0, backend 1.27.0, eda-xp 1.7.0, energystore 1.14.0) with the pilot hint: chapter 6 „Mit
   Viertelstundenwerten“ (export checkbox, off by default, platform#303); chapter 8 „Abbruch durch den Netzbetreiber“
   (ABBRUCH_ECON/ECOF with reasons 203/204) and two rows in „Häufige Ablehnungsgründe“; chapter 2 „Sortierung nach
