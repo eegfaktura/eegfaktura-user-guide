@@ -197,6 +197,9 @@ Eine angenommene Anforderung (ANTWORT_PT) heißt noch nicht, dass die Daten da s
     **Lösche den Zählpunkt nicht und melde ihn nicht neu an.** Bitte das Mitglied, die Datenfreigabe im Portal des
     Netzbetreibers zu bestätigen. Mit dem Abschluss der Anmeldung wird der Zählpunkt aktiv.
 
+Wie Datenfreigabe und Viertelstundenwerte im Portal des jeweiligen Netzbetreibers gehen, steht in den
+[Netzbetreiber-Infos](https://docs.eegfaktura.at/shelves/netz-betreiber-infos).
+
 Unbekannte Gründe zeigt eegFaktura als Nummer. Kommt dieselbe Ablehnung immer wieder, prüfe Zählpunktnummer und
 Netzbetreiber-ID auf Tippfehler oder Leerzeichen.
 
