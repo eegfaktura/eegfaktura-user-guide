@@ -5,6 +5,8 @@ Stand.
 
 ## Dezember 2026
 
+- **Zugriff von Anbietern:** einem registrierten Anbieter zustimmen und den Zugriff wieder beenden →
+  [Zugriff beenden](anbieter-zugriff.md#zugriff-beenden)
 - **Versorgungslücken:** war ein Zählpunkt kurz nicht in der Gemeinschaft und ist beim selben Mitglied wieder aktiv,
   zählt die Zeit dazwischen nicht mehr als L0; aufgezeichnet ab Dezember 2026, ältere Fälle bleiben L0; Werte, die
   trotzdem in einer Lücke liegen, zählen und werden markiert (rot im Export, Warnung in der Prüfung, „!“ im Dashboard) →
@@ -20,11 +22,6 @@ Stand.
   meldest ihn danach neu an → [Abbruch durch den Netzbetreiber](08-prozesse.md#abbruch-durch-den-netzbetreiber)
 - **Mitgliederliste:** eine Sortierung **Name** statt Nachname/Vorname, Firmen stehen mit im Alphabet; die Suche
   ignoriert Umlaute und Akzente → [Sortierung nach Name](02-mitglieder-zaehlpunkte.md#sortierung-nach-name)
-
-## Dezember 2026
-
-- **Zugriff von Anbietern:** einem registrierten Anbieter zustimmen und den Zugriff wieder beenden →
-  [Zugriff beenden](anbieter-zugriff.md#zugriff-beenden)
 
 ## November 2026
 
