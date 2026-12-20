@@ -37,8 +37,6 @@ Mitgliedsnummer und E-Mail des Mitglieds sowie in Zählpunktnummer und Anlagenna
 
 #### Umlaute und Akzente
 
---8<-- "pilot.md"
-
 Umlaute und Akzente spielen bei der Suche keine Rolle (Groß- und Kleinschreibung ohnehin nicht): „muller“ findet
 „Müller“, „zoe“ findet „Zoë“.
 
@@ -76,8 +74,6 @@ Umlaute und Akzente spielen bei der Suche keine Rolle (Groß- und Kleinschreibun
 - Bei jedem Mitglied stehen die Verbraucher vor den Erzeugern.
 
 #### Sortierung nach Name
-
---8<-- "pilot.md"
 
 **Name** sortiert Privatpersonen nach dem Nachnamen, bei gleichem Nachnamen nach dem Vornamen, und Firmen nach dem
 Firmennamen; Firmen und Privatpersonen stehen gemeinsam in einer alphabetischen Reihenfolge. Eine eigene Sortierung

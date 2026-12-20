@@ -3,14 +3,23 @@
 Neue Funktionen von eegFaktura, die du als EEG-Admin bemerkst. Die Kapitel beschreiben jeweils den aktuellen
 Stand.
 
-## In der Pilot-Zone
+## Dezember 2026
 
---8<-- "pilot.md"
-
+- **Versorgungslücken:** war ein Zählpunkt kurz nicht in der Gemeinschaft und ist beim selben Mitglied wieder aktiv,
+  zählt die Zeit dazwischen nicht mehr als L0; aufgezeichnet ab Dezember 2026, ältere Fälle bleiben L0; Werte, die
+  trotzdem in einer Lücke liegen, zählen und werden markiert (rot im Export, Warnung in der Prüfung, „!“ im Dashboard) →
+  [Versorgungslücken](06-energiedaten.md#versorgungslucken)
 - **Energiedaten-Export:** die Viertelstundenwerte nur noch mit Häkchen, ohne ist die Datei viel kleiner →
   [Mit Viertelstundenwerten](06-energiedaten.md#mit-viertelstundenwerten)
+- **Versandbericht der Abrechnung:** unter Nachrichten und am Knopf der Abrechnung steht, welche Beleg-Mails nicht
+  versendet wurden; Mails an Domains ohne Mailserver (Tippfehler) gehen nicht mehr hinaus → [Versandbericht der
+  Abrechnung](07-nachrichten.md#versandbericht-der-abrechnung)
+- **Abrechnungseinstellungen:** Kopie der Beleg-Mails an die EEG nur noch mit Schalter, Telefonnummer auf den Belegen
+  abschaltbar → [Kopie der Mails und Telefonnummer](05-abrechnung.md#kopie-der-mails-und-telefonnummer)
 - **Abbruch durch den Netzbetreiber:** der Zählpunkt steht mit Grund als abgewiesen bzw. nicht angenommen da; du
   meldest ihn danach neu an → [Abbruch durch den Netzbetreiber](08-prozesse.md#abbruch-durch-den-netzbetreiber)
+- **Mitgliederliste:** eine Sortierung **Name** statt Nachname/Vorname, Firmen stehen mit im Alphabet; die Suche
+  ignoriert Umlaute und Akzente → [Sortierung nach Name](02-mitglieder-zaehlpunkte.md#sortierung-nach-name)
 
 ## Dezember 2026
 

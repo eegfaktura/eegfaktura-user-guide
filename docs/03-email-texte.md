@@ -138,15 +138,18 @@ Mit **Abbrechen** bleibt alles, wie es war.
 ## Gut zu wissen
 
 - **Kopie an die Gemeinschaft:** Die Mails „Freigabe-Aufforderung“, „Zählpunkt aktiv“ und „Zählpunkt inaktiv“ gehen
-  mit der E-Mail-Adresse der Gemeinschaft (EEG-Seite → Kontakt) in Kopie hinaus. Auch die Mail „Rechnung /
-  Gutschrift“ geht in Kopie an die Gemeinschaft, an die Adresse zum Zeitpunkt der Abrechnung.
+  mit der E-Mail-Adresse der Gemeinschaft (EEG-Seite → Kontakt) in Kopie hinaus. Die Mail „Rechnung /
+  Gutschrift“ geht nur dann in Kopie an die Gemeinschaft, wenn in den Abrechnungseinstellungen der Schalter
+  „Kopie jeder Rechnungs-/Gutschrift-Mail an die EEG senden“ an ist (siehe
+  [Kopie der Mails und Telefonnummer](05-abrechnung.md#kopie-der-mails-und-telefonnummer)).
+
 - **Wenn eure Fassung nicht verwendet werden kann:**
 
     Lässt sich ein gespeicherter eigener Text beim Versand nicht
     verwenden, verschickt eegFaktura den Standardtext — die Mail kommt also trotzdem an. Bei den Mitglieder-Mails
     meldet eegFaktura das unter **Nachrichten**; prüfe dann deinen Text in der Vorschau. Bei der Rechnungs-Mail steht
-    bei einem versendeten Lauf unter dem Knopf „Bereits versendet (…)“ ein oranger Hinweis: „Beim Versand konnte euer
-    eigener Mailtext nicht verwendet werden, die Mails gingen mit dem Standardtext hinaus. …“ Er steht auch bei Läufen,
+    bei einem versendeten Lauf unter dem Knopf „Versandbericht (…)“ bzw. „Bereits versendet (…)“ ein oranger
+    Hinweis: „Beim Versand konnte euer eigener Mailtext nicht verwendet werden, die Mails gingen mit dem Standardtext hinaus. …“ Er steht auch bei Läufen,
     die seit 22.10.2026 versendet wurden, und bleibt, wenn du den Lauf später wieder öffnest. Prüfe dann den Text
     „Rechnung / Gutschrift“. Eine eigene Rechnungs-Mail prüfst du am besten schon vor dem Versand mit **Vorschau** und
     **Testmail**.

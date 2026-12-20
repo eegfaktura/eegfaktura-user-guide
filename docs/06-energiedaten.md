@@ -31,6 +31,8 @@ Tagesansicht blätterst du mit den Pfeilen; sie beginnt beim letzten Tag mit Dat
 
 ![Tagesansicht](images/energiedaten-tag.png)
 
+Hat der Zählpunkt [Versorgungslücken](#versorgungslucken), stehen sie unter dem Diagramm.
+
 ## Energiedaten exportieren
 
 Der Knopf mit dem Pfeil nach unten oben in der Mitgliederliste öffnet **Download Daten für …**:
@@ -69,14 +71,42 @@ Die Farben zeigen die Qualität der Werte:
 | L2 | Ersatzwert des Netzbetreibers (gilt als vollständig) | gelb |
 | L3 | vorläufiger oder fehlerhafter Wert | rot |
 | L0 | kein Wert | grau |
+| – | Wert in einer [Versorgungslücke](#versorgungslucken) – klären | rot |
 
 Werte mit L0 oder L3 machen einen Zählpunkt „nicht vollständig“. Für sie kannst du die Daten unter
 [Prozesse → Zählpunktdaten nachfordern](08-prozesse.md#zahlpunktdaten-nachfordern) erneut anfordern — mit „Smart“
 nur die fehlenden.
 
-### Mit Viertelstundenwerten
+### Versorgungslücken
 
---8<-- "pilot.md"
+War ein Zählpunkt eine Zeit lang nicht in der Gemeinschaft und wird danach beim **selben Mitglied** wieder aktiv,
+merkt sich eegFaktura die Zeit dazwischen als Versorgungslücke: vom Tag nach der Abmeldung bis zum Tag vor der neuen
+Aktivierung. Viertelstunden ohne Wert sind dort im Export leer und zählen nicht als L0; „vollständig“ hängt nicht von
+ihnen ab. Auch die Prüfungen vor der Abrechnung und „Smart“ beim Nachfordern lassen sie aus.
+
+**Liegen trotzdem Werte in einer Lücke** (Werte von 0 zählen dabei nicht), zählen sie ganz normal – die Abrechnung rechnet sie ab. Dann stimmt entweder
+der Wert nicht (der Zählpunkt war nicht dabei) oder die Lücke (der Netzbetreiber hat das Abmeldedatum später
+geändert). eegFaktura markiert solche Werte, damit du sie vor der Abrechnung klärst:
+
+- im Export: rot wie L3 – in der **Summary** die Zelle des Zählpunkts, ihre Notiz nennt die Tage; im Blatt
+  **Energiedaten** die Viertelstunden;
+- in der **Prüfung vor der Abrechnung** als Warnung mit den Tagen;
+- im **Dashboard** trägt der Balken im Lastverlauf ein „!“, der Tooltip nennt den Zählpunkt.
+
+Korrigieren kann das nur der Support – melde dich dort mit Zählpunkt und Tagen.
+
+Unter dem [Diagramm des Zählpunkts](#diagramm-eines-zahlpunkts) steht **Nicht in der Gemeinschaft
+(Versorgungslücken)** mit den gespeicherten Lücken, nur zum Lesen. Ohne Lücke fehlt die Zeile.
+
+Gut zu wissen:
+
+- Aufgezeichnet werden Lücken ab Dezember 2026. **Ältere Unterbrechungen sind nicht enthalten** und erscheinen im Export
+  weiter als L0; sie werden nicht nachgetragen.
+- Eine Lücke entsteht nur mit einem echten Aktivierungsdatum des Netzbetreibers. Meldet er „Zählpunkt bereits
+  zugeordnet“ oder wird der Zählpunkt ohne Datum aktiv gesetzt, gibt es keine Lücke.
+- Meldet ein **anderes** Mitglied den Zählpunkt an, braucht es keine Lücke: Jedes Mitglied hat seinen eigenen Zeitraum.
+
+### Mit Viertelstundenwerten
 
 Unter dem Zeitraum steht das Häkchen **Mit Viertelstundenwerten**; es ist zu Beginn aus. Ohne Häkchen enthält die
 Datei nur das Blatt **Summary**: Sie ist deutlich kleiner und schneller erstellt. Brauchst du die einzelnen

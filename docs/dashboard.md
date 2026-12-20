@@ -24,7 +24,9 @@ Daneben steht die Erzeugung (**Erzeugt**). Ist dieser Balken höher als der EEG-
 nicht an ihre Mitglieder verteilen — oder es fehlen noch Daten (siehe [Bilanzdifferenz](#bilanzdifferenz)). Der
 Tagesverlauf zeigt, zu welchen Tageszeiten das passiert — hilfreich, wenn ihr überlegt, welche Verbraucher gut zur
 Gemeinschaft passen. Im Lastverlauf ist ein Balken bei einem Monat ein Tag, bei Vierteljahr und Halbjahr eine Woche,
-bei einem Jahr ein Monat; auffällige Balken tragen ein „!“. Zwei Linien zeigen die Zahl der **Abnehmer** und
+bei einem Jahr ein Monat; auffällige Balken tragen ein „!“, der Tooltip nennt den Grund: eine
+[Bilanzdifferenz](#bilanzdifferenz) oder Werte in einer
+[Versorgungslücke](06-energiedaten.md#versorgungslucken). Zwei Linien zeigen die Zahl der **Abnehmer** und
 **Einspeiser** (rechte Achse). In der Ansicht eines einzelnen Tags zeigt der Lastverlauf Linien statt Balken.
 
 ## Übersicht EEG
@@ -65,8 +67,6 @@ Abschnitt dabei vorgewählt ist, steht unter [Vorgewählter Abschnitt](#vorgewah
   nach Tageszeit zu planen.
 
 ### Vorgewählter Abschnitt
-
---8<-- "pilot.md"
 
 Stellst du auf einen anderen Zeitraum um (z. B. von Vierteljahr auf Monat), wählt eegFaktura den Abschnitt mit den
 letzten Energiedaten der Gemeinschaft vor, nicht den heutigen: Ist Anfang Dezember „Okt-Dez 2026“ gewählt und reichen die
