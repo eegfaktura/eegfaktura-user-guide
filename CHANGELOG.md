@@ -5,6 +5,9 @@ All notable changes to this guide. Format: [Keep a Changelog](https://keepachang
 ## [Unreleased]
 
 ### Added
+- Chapter „Zugriff von Anbietern“: section „Mehrere Gemeinschaften“ – consent covers every community of the account;
+  if not every community commissioned the provider, the commissioning community requests an additional account from
+  VFEEG and consents with it. The consent hints follow the sharpened dialog text (platform, 22.12.2026).
 - Chapter „Zugriff von Anbietern“: consent of an EEG admin to a registered provider and how to end the access
   (account page → „Anwendungen“), without pilot hint: pilot and production share the Keycloak. „Was ist neu?“ lists it
   under December 2026. The first provider (S4E) is set up on the shared Keycloak since 20.12.2026.

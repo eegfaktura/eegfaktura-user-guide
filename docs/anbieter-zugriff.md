@@ -11,18 +11,34 @@ Der Anbieter schickt dich zur Anmeldeseite von eegFaktura. Nach der Anmeldung fr
 
 Lies die Hinweise im Dialog, bevor du **Ja** klickst:
 
-- Der Anbieter erhält **deine vollen Rechte in allen Gemeinschaften**, die du betreust. Er kann alle Daten lesen und
-  ändern: Mitglieder samt Bankverbindung, Abrechnungen und Energiedaten.
+- Der Anbieter erhält **deine vollen Rechte in jeder Gemeinschaft**, die du betreust, auch in Gemeinschaften, die ihn
+  nicht beauftragt haben. Er kann alle Daten lesen und ändern: Mitglieder samt Bankverbindung, Abrechnungen und
+  Energiedaten.
 - Er kann Abrechnungen erstellen und versenden und Meldungen an den Netzbetreiber auslösen, auch wenn du nicht
   angemeldet bist. Alles erscheint unter deinem Namen.
 - Auf einzelne Gemeinschaften oder Bereiche einschränken lässt sich das nicht.
-- VFEEG hat den Anbieter nicht geprüft. Kläre vorher, ob deine Gemeinschaft den Anbieter nutzen will und mit ihm eine
-  Vereinbarung zur Auftragsverarbeitung (AV-Vereinbarung) abgeschlossen hat.
+- Stimme nur zu, wenn **jede** Gemeinschaft, die du betreust, den Anbieter nutzen will und mit ihm eine Vereinbarung
+  zur Auftragsverarbeitung (AV-Vereinbarung) abgeschlossen hat. Sonst brich ab, siehe
+  [Mehrere Gemeinschaften](#mehrere-gemeinschaften).
+- VFEEG hat den Anbieter nicht geprüft.
 
 Mit **Nein** erhält der Anbieter keinen Zugriff.
 
 Der Anbieter hat immer genau deine Rechte. Verlierst du den Zugang zu einer Gemeinschaft, verliert ihn auch der
-Anbieter.
+Anbieter. Bekommst du später eine weitere Gemeinschaft dazu, erhält der Anbieter sie ohne neue Rückfrage mit.
+
+## Mehrere Gemeinschaften
+
+Betreust du mehrere Gemeinschaften und hat nicht jede den Anbieter beauftragt, stimme mit deinem Konto **nicht** zu.
+Auf einzelne Gemeinschaften einschränken lässt sich die Zustimmung nicht. So geht es stattdessen:
+
+1. Die Gemeinschaft, die den Anbieter beauftragt hat, beantragt bei VFEEG ein **zusätzliches Konto**, das nur sie
+   betreut. Das Konto braucht eine eigene E-Mail-Adresse, die noch kein anderes eegFaktura-Konto verwendet.
+2. VFEEG legt das Konto an und gibt ihm nur diese Gemeinschaft.
+3. Der Anbieter schickt dich zur Anmeldeseite. Melde dich dort mit dem zusätzlichen Konto an und stimme zu.
+
+Das zusätzliche Konto ist ein vollwertiges Konto dieser Gemeinschaft; du kannst dich damit auch normal in eegFaktura
+anmelden. Gib es nicht für andere Gemeinschaften frei, sonst erhält der Anbieter auch diese.
 
 ## Zugriff beenden
 
