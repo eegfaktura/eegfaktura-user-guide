@@ -35,6 +35,7 @@ In eegFaktura öffnest du dieses Handbuch über **Handbuch** im Menü.
 | [Was ist neu?](changelog.md) | neue Funktionen, nach Datum |
 | [Einrichtung & Hilfe](einrichtung-hilfe.md) | Anbindung an die Netzbetreiber, Datenfreigabe der Mitglieder, Datenschutz, Support |
 | [Anmeldung & Oberfläche](01-anmeldung.md) | Anmelden, Menü, Gemeinschaft wechseln |
+| [Zugriff von Anbietern](anbieter-zugriff.md) | einem registrierten Anbieter den Zugriff erlauben und wieder beenden |
 | [Dashboard](dashboard.md) | Kennzahlen und Diagramme, Bilanzdifferenz, Zeitraum einer Kachel |
 | [EEG-Seite](eeg-seite.md) | Stammdaten der Gemeinschaft, Modell und Nahebereich, Peer-to-Peer und Eigenversorgung |
 | [Mitglieder & Zählpunkte](02-mitglieder-zaehlpunkte.md) | Mitgliederliste, Mitglied anlegen, Zählpunkte, Status |
