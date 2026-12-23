@@ -841,27 +841,13 @@ Datum in „registriert seit“ — mit <code>NEW</code> würden sie erneut ange
 <li>Ein Fehler betrifft nur das jeweilige Mitglied; die übrigen Zeilen werden trotzdem importiert. Hinweise und Fehler
   (z. B. doppelte Mitgliedsnummer, Zählpunkt mit falscher Länge) kommen als Nachricht
   <strong>„Excel Stammdaten importiert — Hinweise: …“</strong> unter <a href="../07-nachrichten/">Nachrichten</a>; ohne Hinweise kommt keine
-  Nachricht.</li>
+  Nachricht. Die meisten nennen Zeile und Spalte der Datei und was mit der Zeile passiert ist, z. B. <em>Zeile 12, Spalte
+  „Zählpunkt“: Die Zählpunktnummer muss 33 Zeichen lang sein (gefunden: 31). Der Zählpunkt wurde nicht importiert.</em></li>
 <li>Bekommt ein neues Mitglied einen Tarif mit <a href="../04-tarife/#beitrittsgebuhr">Beitrittsgebühr</a>, weist die Nachricht
   darauf hin: Die Gebühr wird mit der ersten Energieabrechnung verrechnet, auch wenn das Mitglied sie schon früher
   bezahlt hat (z. B. vor dem Umstieg). Dann beim Mitglied <strong>Außerhalb bezahlt erfassen</strong>, siehe
   <a href="../02-mitglieder-zaehlpunkte/#beitrittsgebuhr-eines-mitglieds">Beitrittsgebühr eines Mitglieds</a>.</li>
 </ul>
-<details class="note">
-<summary>Hinweise des Imports (englisch) und was sie bedeuten</summary>
-<p>Die Hinweise stehen derzeit großteils auf Englisch. Die häufigsten:</p>
-<ul>
-<li>„Rows skipped: 'Gemeinschafts-ID' …“: Die Gemeinschafts-ID fehlt oder passt nicht zu deiner Gemeinschaft.</li>
-<li>„Len not equal 33“: Die Zählpunktnummer hat nicht 33 Zeichen.</li>
-<li>„Participant has wrong status“: Der Zählpunktstatus ist leer oder kein erlaubter Wert.</li>
-<li>„unknown 'Energierichtung'“: Erlaubt sind <code>CONSUMPTION</code> und <code>GENERATION</code>.</li>
-<li>„no active tariff named …“: Einen aktiven Tarif mit diesem Namen (und der passenden Art) gibt es nicht; das
-  Mitglied bzw. der Zählpunkt wird ohne Tarif angelegt.</li>
-<li>„MitgliedsNr … is already assigned …“ oder „… is used by several members“: Die Mitgliedsnummer ist schon
-  vergeben oder steht in der Datei bei mehreren Mitgliedern.</li>
-<li>„… have no direct debit type“: Mitglieder mit IBAN, aber ohne Einzugsart; sie werden nicht eingezogen.</li>
-</ul>
-</details>
 <h2 id="import-zuerst-mit-wenigen-mitgliedern-testen">Import zuerst mit wenigen Mitgliedern testen<a class="headerlink" href="#import-zuerst-mit-wenigen-mitgliedern-testen" title="Link zu diesem Abschnitt">&para;</a></h2>
 <p>Bevor du alle Mitglieder einliest, probiere den Import mit <strong>zwei oder drei Mitgliedern</strong> aus. So siehst du, ob die
 Spalten passen, ohne dass sich Fehler in Hunderten Mitgliedern wiederfinden.</p>
