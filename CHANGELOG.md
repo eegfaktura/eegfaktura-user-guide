@@ -21,6 +21,11 @@ All notable changes to this guide. Format: [Keep a Changelog](https://keepachang
   and the abort under „In der Pilot-Zone“; sorting, preselection and search are not listed (rule 3).
 
 ### Fixed
+- Review of the guide against the released code (23.12.2026): „Stammdaten importieren“ no longer lists the English import
+  hints (German with row and column since eegfaktura-backend 1.23.0); chapter 5 names the fifth check „Versorgungslücken“
+  (eegfaktura-web 1.40.0); „EEG-Seite“ names the labels of the company number per legal form (eegfaktura-web 1.34.0);
+  the chapter table lists „Zugriff von Anbietern“; chapter 7: two general paragraphs moved out of „Versandbericht der
+  Abrechnung“; one name for the demo community. The screenshot `abrechnung-pruefung` still shows four checks.
 - Chapter 2: the sort list no longer offers „Einzugsart“ and „Ort“, dropped in eegfaktura-web 1.36.0 (02.12.2026,
   prod and pilot).
 

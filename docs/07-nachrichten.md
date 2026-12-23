@@ -26,6 +26,13 @@ hilft dem Support, du brauchst es sonst nicht. Die häufigsten Nachrichten:
 | Mailversand fehlgeschlagen: … | eine der Mails zu Zählpunkten (Freigabe-Aufforderung, aktiv, inaktiv) konnte nicht verschickt werden, mit Grund. Fehler beim Versand von Rechnungen erscheinen hier **nicht** (siehe [Abrechnung](05-abrechnung.md#nach-der-abrechnung)) |
 | Excel Stammdaten importiert — Hinweise: … | ein Stammdaten-Import hat Hinweise oder Fehler ergeben (siehe [Stammdaten aus Excel importieren](stammdaten-import.md)). Ohne Hinweise kommt keine Nachricht |
 
+Nachrichten lassen sich nicht als gelesen markieren oder löschen. Läuft gerade eine Nachforderung, lädt die Seite
+jede Minute neu.
+
+Kommt nach einer Anmeldung oder Nachforderung auch nach Stunden nicht einmal die Bestätigung des Netzbetreibers
+(„angenommen“ bzw. „gestartet“), wende dich an den [Support](einrichtung-hilfe.md#hilfe-und-support). Die
+Energiedaten selbst brauchen länger (siehe [Wie lange dauert es?](08-prozesse.md#wie-lange-dauert-es)).
+
 ## Versandbericht der Abrechnung
 
 Nach dem [Senden der Belege](05-abrechnung.md#nach-der-abrechnung) steht unter **Nachrichten** ein **Versandbericht
@@ -67,10 +74,3 @@ Abrechnungen kommen die letzten Mails erst einige Stunden nach dem Versand an.
 feststeht, dass sie es nicht tut, hält eegFaktura die Mail zurück und zeigt sie im Bericht. Kann die Prüfung nicht
 antworten, geht die Mail trotzdem hinaus. Steht im Bericht „Domain-Prüfung nicht oder nur teilweise möglich“, wurden
 einige oder alle Domains nicht geprüft; eine falsche Adresse fällt dann nicht auf, sondern kommt vielleicht zurück.
-
-Nachrichten lassen sich nicht als gelesen markieren oder löschen. Läuft gerade eine Nachforderung, lädt die Seite
-jede Minute neu.
-
-Kommt nach einer Anmeldung oder Nachforderung auch nach Stunden nicht einmal die Bestätigung des Netzbetreibers
-(„angenommen“ bzw. „gestartet“), wende dich an den [Support](einrichtung-hilfe.md#hilfe-und-support). Die
-Energiedaten selbst brauchen länger (siehe [Wie lange dauert es?](08-prozesse.md#wie-lange-dauert-es)).

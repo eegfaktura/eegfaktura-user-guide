@@ -116,6 +116,7 @@ prüft eegFaktura die Daten des Zeitraums:
 | **L3-Werte** | Zählpunkte mit vorläufigen Werten des Netzbetreibers |
 | **Energiebilanz** | ob Produktion, Verbrauch und Verteilung zusammenpassen |
 | **Vollständigkeit** | Zählpunkte mit fehlenden Viertelstunden |
+| **Versorgungslücken** | Zählpunkte mit Werten in einer [Versorgungslücke](06-energiedaten.md#versorgungslucken) |
 
 Die Prüfung umfasst alle aktiven Zählpunkte der Gemeinschaft. Die Pfeile klappen
 die Details auf. Warnungen halten dich nicht auf (**Trotzdem Vorschau erstellen**), sie zeigen

@@ -48,7 +48,7 @@ Die Gemeinschaft, die du bearbeitest, wählst du im Benutzermenü mit **Gemeinsc
 immer, auch wenn du nur eine Gemeinschaft betreust. Es öffnet sich die Liste **Auswahl Gemeinschaft**, die aktuelle
 Gemeinschaft ist mit einem Häkchen markiert. Betreust du mehrere Gemeinschaften, steht oben ein **Suchfeld**: Tippe
 die Nummer oder einen Teil des Namens ein (Groß- und Kleinschreibung und Akzente spielen keine Rolle, „sonnen“ findet
-„EEG Sonnenfeld“). Ein Klick auf eine Gemeinschaft wechselt sofort; alle Seiten zeigen danach ihre Daten. Hast du
+„EEG Sonnenhang“). Ein Klick auf eine Gemeinschaft wechselt sofort; alle Seiten zeigen danach ihre Daten. Hast du
 gerade ungespeicherte Eingaben, fragt eegFaktura vorher nach.
 
 ![Gemeinschaft wechseln](images/oberflaeche-gemeinschaft-wechseln.png)
