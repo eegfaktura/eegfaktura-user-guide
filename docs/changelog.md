@@ -5,6 +5,8 @@ Stand.
 
 ## Dezember 2026
 
+- **Zugriff von Anbietern:** einem registrierten Anbieter zustimmen und den Zugriff wieder beenden →
+  [Zugriff beenden](anbieter-zugriff.md#zugriff-beenden)
 - **Versorgungslücken:** war ein Zählpunkt kurz nicht in der Gemeinschaft und ist beim selben Mitglied wieder aktiv,
   zählt die Zeit dazwischen nicht mehr als L0; aufgezeichnet ab Dezember 2026, ältere Fälle bleiben L0; Werte, die
   trotzdem in einer Lücke liegen, zählen und werden markiert (rot im Export, Warnung in der Prüfung, „!“ im Dashboard) →
