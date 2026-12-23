@@ -190,6 +190,9 @@ Eine angenommene Anforderung (ANTWORT_PT) heißt noch nicht, dass die Daten da s
 | Für den Zählpunkt ist derzeit keine ausreichend stabile Kommunikation möglich | der Smart Meter ist für den Netzbetreiber gerade nicht gut erreichbar: später neu anmelden (siehe [Abbruch durch den Netzbetreiber](#abbruch-durch-den-netzbetreiber)) |
 | Keine Daten im angeforderten Zeitraum vorhanden | der Netzbetreiber hat für den Zeitraum (noch) keine Werte: später erneut anfordern |
 
+Wie das Mitglied im Portal seines Netzbetreibers die Datenfreigabe bestätigt und Viertelstundenwerte einschaltet, steht
+unter [Datenfreigabe der Mitglieder](einrichtung-hilfe.md#datenfreigabe-der-mitglieder).
+
 !!! warning "„Noch kein fernauslesbarer Zähler“ und „Summe … übersteigt 100%“: die Anmeldung läuft weiter"
     Beim Netzbetreiber sind beide keine Ablehnung, sondern nur ein Hinweis: Die Anmeldung läuft dort weiter, die
     Teilnahme beginnt, sobald der Smart Meter in Betrieb ist. eegFaktura zeigt den Zählpunkt bis dahin aber als
