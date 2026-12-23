@@ -52,24 +52,12 @@ Probiere den Import zuerst mit wenigen Mitgliedern aus (siehe
 - Ein Fehler betrifft nur das jeweilige Mitglied; die übrigen Zeilen werden trotzdem importiert. Hinweise und Fehler
   (z. B. doppelte Mitgliedsnummer, Zählpunkt mit falscher Länge) kommen als Nachricht
   **„Excel Stammdaten importiert — Hinweise: …“** unter [Nachrichten](07-nachrichten.md); ohne Hinweise kommt keine
-  Nachricht.
+  Nachricht. Die meisten nennen Zeile und Spalte der Datei und was mit der Zeile passiert ist, z. B. *Zeile 12, Spalte
+  „Zählpunkt“: Die Zählpunktnummer muss 33 Zeichen lang sein (gefunden: 31). Der Zählpunkt wurde nicht importiert.*
 - Bekommt ein neues Mitglied einen Tarif mit [Beitrittsgebühr](04-tarife.md#beitrittsgebuhr), weist die Nachricht
   darauf hin: Die Gebühr wird mit der ersten Energieabrechnung verrechnet, auch wenn das Mitglied sie schon früher
   bezahlt hat (z. B. vor dem Umstieg). Dann beim Mitglied **Außerhalb bezahlt erfassen**, siehe
   [Beitrittsgebühr eines Mitglieds](02-mitglieder-zaehlpunkte.md#beitrittsgebuhr-eines-mitglieds).
-
-??? note "Hinweise des Imports (englisch) und was sie bedeuten"
-    Die Hinweise stehen derzeit großteils auf Englisch. Die häufigsten:
-
-    - „Rows skipped: 'Gemeinschafts-ID' …“: Die Gemeinschafts-ID fehlt oder passt nicht zu deiner Gemeinschaft.
-    - „Len not equal 33“: Die Zählpunktnummer hat nicht 33 Zeichen.
-    - „Participant has wrong status“: Der Zählpunktstatus ist leer oder kein erlaubter Wert.
-    - „unknown 'Energierichtung'“: Erlaubt sind `CONSUMPTION` und `GENERATION`.
-    - „no active tariff named …“: Einen aktiven Tarif mit diesem Namen (und der passenden Art) gibt es nicht; das
-      Mitglied bzw. der Zählpunkt wird ohne Tarif angelegt.
-    - „MitgliedsNr … is already assigned …“ oder „… is used by several members“: Die Mitgliedsnummer ist schon
-      vergeben oder steht in der Datei bei mehreren Mitgliedern.
-    - „… have no direct debit type“: Mitglieder mit IBAN, aber ohne Einzugsart; sie werden nicht eingezogen.
 
 ## Import zuerst mit wenigen Mitgliedern testen
 
