@@ -23,6 +23,8 @@ All notable changes to this guide. Format: [Keep a Changelog](https://keepachang
   prod and pilot).
 
 ### Changed
+- Chapter „Stammdaten aus Excel importieren“: the import template is served from this guide (`docs/assets/`) instead of
+  the test folder of eegfaktura-backend. README: links to the developer docs removed (no longer public).
 - Production release 2026-12-14: pilot hints removed from all chapters, „Was ist neu?“ block December 2026 (#40);
   screenshots `mitglieder-sortierung` (sort „Name“) and `energiedaten-export` (checkbox „Mit Viertelstundenwerten“)
   regenerated from the local stack.
