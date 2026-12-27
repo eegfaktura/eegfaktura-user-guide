@@ -328,9 +328,8 @@ Ist ein Zählpunkt nicht aktiv, steht über den Details ein Hinweis zum Stand:
 
 - Solange der Netzbetreiber keine Anmeldung bestätigt hat, steht beim Zählpunkt „Noch keine bestätigte Anmeldung beim
   Netzbetreiber.“
-- Hinter „Zustimmung des Mitglieds noch ausstehend.“ kann ein Hinweis des Netzbetreibers stehen: „Noch kein
-  fernauslesbarer Zähler eingebaut“ oder „Summe der gemeldeten Aufteilungsschlüssel übersteigt 100 %“. Die Anmeldung
-  läuft weiter (siehe [Hinweise zum Zähler](08-prozesse.md#hinweise-zaehler)).
+- Hinter „Zustimmung des Mitglieds noch ausstehend.“ kann ein Hinweis des Netzbetreibers stehen, z. B. „Noch kein
+  fernauslesbarer Zähler eingebaut“. Die Anmeldung läuft weiter (siehe [Hinweis zum Zähler](08-prozesse.md#hinweise-zaehler)).
 - Fehlt die Datenfreigabe, bekommt das Mitglied die Mail [„Freigabe fehlt“](03-email-texte.md#freigabe-fehlt).
 
 #### Grund einer Ablehnung
@@ -339,12 +338,11 @@ Bei Abweisung oder Nichtannahme steht der **Grund** fett dahinter, z. B. „Kund
 richtest du dich: Ist der Fehler behoben (z. B. Nummer korrigiert), meldest du den Zählpunkt unter
 **Prozesse → Zählpunkt aktivieren** erneut an.
 
-Steht kein Grund da, sieh in der **Prozess History** nach. Bei „Noch kein fernauslesbarer Zähler eingebaut“ oder
-„Summe der gemeldeten Aufteilungsschlüssel übersteigt 100%“ läuft die Anmeldung beim Netzbetreiber weiter: **nicht
-löschen und nicht neu anmelden** (siehe [Häufige Ablehnungsgründe](08-prozesse.md#haufige-ablehnungsgrunde)).
+Steht kein Grund da, sieh in der **Prozess History** nach. Bei „Noch kein fernauslesbarer Zähler eingebaut“
+läuft die Anmeldung beim Netzbetreiber weiter: **nicht löschen und nicht neu anmelden** (siehe [Häufige Ablehnungsgründe](08-prozesse.md#haufige-ablehnungsgrunde)).
 
-Einen nicht angenommenen Zählpunkt, der noch nie aktiv war, kannst du hier mit **Löschen** entfernen — außer in den
-beiden Fällen oben.
+Einen nicht angenommenen Zählpunkt, der noch nie aktiv war, kannst du hier mit **Löschen** entfernen — außer im
+Fall oben.
 
 ### Zählpunkt zu einem bestehenden Mitglied hinzufügen
 

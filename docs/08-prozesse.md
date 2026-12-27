@@ -195,8 +195,8 @@ bei einer abgelehnten Nachforderung „Zählpunkt nicht dem Lieferanten zugeordn
 | Zählpunkt nicht dem Lieferanten zugeordnet | oft liegt der angefragte Zeitraum vor dem Aktivierungsdatum: Zeitraum ab „Aktiv ab“ wählen |
 | konkurrierende Prozesse | ein früherer Vorgang zum selben Zählpunkt läuft noch: abwarten und später erneut senden |
 | Prozessdatum falsch | beim Teilnahmefaktor meist: außerhalb 9–17 Uhr gesendet |
-| Teilnahmefaktor von 100 % würde überschritten werden | der Zählpunkt nimmt schon an einer anderen Gemeinschaft teil: dort zuerst den Faktor senken |
-| Summe der gemeldeten Aufteilungsschlüssel übersteigt 100% | nur beim statischen Verteilmodell: die Verteilungsfaktoren der Gemeinschaft ergeben zusammen mehr als 100 % (der Netzbetreiber versteht sie dann als Anteile); prüfe die Faktoren — **siehe Hinweis unter der Tabelle** |
+| Teilnahmefaktor von 100 % würde überschritten werden | der Netzbetreiber lehnt ab, weil der Zählpunkt schon an einer anderen Gemeinschaft teilnimmt oder dort gerade angemeldet wird: einen der Faktoren senken und neu anmelden |
+| Summe der gemeldeten Aufteilungsschlüssel übersteigt 100% | nur bei älteren Gemeinschaften mit fester Aufteilung: keine Ablehnung, die Anmeldung läuft weiter. Nicht zu verwechseln mit dem Teilnahmefaktor (Zeile darüber) |
 | Teilnahme-Limit wird überschritten | der Zählpunkt nimmt schon an der höchstzulässigen Zahl von Gemeinschaften teil (derzeit 5) |
 | Das Mitglied hat die Zustimmung im Netzbetreiber-Portal entzogen | die Anmeldung wurde abgebrochen: mit dem Mitglied klären, dann neu anmelden (siehe [Abbruch durch den Netzbetreiber](#abbruch-durch-den-netzbetreiber)) |
 | Für den Zählpunkt ist derzeit keine ausreichend stabile Kommunikation möglich | der Smart Meter ist für den Netzbetreiber gerade nicht gut erreichbar: später neu anmelden (siehe [Abbruch durch den Netzbetreiber](#abbruch-durch-den-netzbetreiber)) |
@@ -209,19 +209,16 @@ Unbekannte Gründe zeigt eegFaktura als Nummer. Kommt dieselbe Ablehnung immer w
 Netzbetreiber-ID auf Tippfehler oder Leerzeichen.
 
 !!! warning "Steht ein Zählpunkt deswegen als „nicht angenommen“ da"
-    „Noch kein fernauslesbarer Zähler“ und „Summe … übersteigt 100%“ sind in der Antwort des Netzbetreibers auf die
-    Anmeldung nur Hinweise: Die Anmeldung läuft dort weiter. Steht der Zählpunkt trotzdem als „nicht angenommen“ da,
+    „Noch kein fernauslesbarer Zähler“ ist in der Antwort des Netzbetreibers auf die Anmeldung nur ein Hinweis: Die Anmeldung läuft dort weiter. Steht der Zählpunkt trotzdem als „nicht angenommen“ da,
     **lösche ihn nicht und melde ihn nicht neu an.** Bitte das Mitglied, die Datenfreigabe im Portal des
     Netzbetreibers zu bestätigen (eine Mail „Freigabe-Aufforderung“ hat es dann unter Umständen nicht bekommen). Mit
     dem Abschluss der Anmeldung wird der Zählpunkt aktiv.
 
-### Hinweise zum Zähler und zu den Aufteilungsschlüsseln {#hinweise-zaehler}
+### Hinweis zum Zähler {#hinweise-zaehler}
 
-Nennt der Netzbetreiber in seiner Antwort auf die Anmeldung „Noch kein fernauslesbarer Zähler eingebaut“ oder „Summe
-der gemeldeten Aufteilungsschlüssel übersteigt 100%“, ist das keine Ablehnung. Der Zählpunkt bleibt bei „Zustimmung
+Nennt der Netzbetreiber in seiner Antwort auf die Anmeldung „Noch kein fernauslesbarer Zähler eingebaut“, ist das keine Ablehnung. Der Zählpunkt bleibt bei „Zustimmung
 des Mitglieds noch ausstehend.“, der Hinweis steht fett dahinter. Das Mitglied bekommt die Mail
-„Freigabe-Aufforderung“. Du musst den Zählpunkt nicht neu anmelden. Bei den Aufteilungsschlüsseln prüfe die
-Verteilungsfaktoren deiner Gemeinschaft.
+„Freigabe-Aufforderung“. Du musst den Zählpunkt nicht neu anmelden.
 
 ## Wie lange dauert es?
 
