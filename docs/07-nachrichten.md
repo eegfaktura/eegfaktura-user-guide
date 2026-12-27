@@ -12,6 +12,7 @@ hilft dem Support, du brauchst es sonst nicht. Die häufigsten Nachrichten:
 |-----------|-----------|
 | Online-Registrierung angefordert / gestartet | eegFaktura hat einen Zählpunkt beim Netzbetreiber angemeldet, der Netzbetreiber hat sie angenommen |
 | … vom Mitglied erfolgreich bestätigt | das Mitglied hat die Datenfreigabe bestätigt |
+| … Datenfreigabe nicht bestätigt, … bereits zugeordnet, … beim Netzbetreiber angefordert | siehe [Meldungen zur Anmeldung und Abmeldung](#meldungen-anmeldung) |
 | … vom Netzbetreiber in deine EEG aufgenommen | der Zählpunkt ist aktiv |
 | Anmeldung … wurde abgebrochen (Grund) | der Netzbetreiber hat eine laufende Anmeldung abgebrochen, siehe [Abbruch durch den Netzbetreiber](08-prozesse.md#abbruch-durch-den-netzbetreiber) |
 | … abgelehnt (Code) | der Netzbetreiber hat abgelehnt; der Grund steht beim Zählpunkt und in der [Prozess History](08-prozesse.md#prozess-history) |
@@ -22,8 +23,8 @@ hilft dem Support, du brauchst es sonst nicht. Die häufigsten Nachrichten:
 | Antwort / Ablehnung zur Aufhebung | der Netzbetreiber hat eine Abmeldung bestätigt oder abgelehnt; eine Ablehnung nennt den Grund, z. B. „Keine Datenfreigabe vorhanden“ (siehe [Zählpunkt abmelden](08-prozesse.md#was-nach-dem-anfordern-passiert)) |
 | Teilnahmefaktor … abgelehnt | der Netzbetreiber hat eine Änderung des Teilnahmefaktors abgelehnt; bei „Prozessdatum falsch“ zwischen 9 und 17 Uhr erneut senden. Eine Annahme erscheint nur in der [Prozess History](08-prozesse.md#prozess-history) (ANTWORT_CPF) |
 | E-Mail-Texte: … | ein eigener Mailtext konnte nicht verwendet werden, es ging der Standardtext hinaus; oder eegFaktura hat den Standardtext einer Mail geändert, die ihr angepasst habt — eure Fassung gilt weiter (siehe [E-Mail-Texte](03-email-texte.md)) |
-| Mailversand nicht bestätigt: … | der Mailserver hat nicht rechtzeitig geantwortet; die Mail ging vermutlich trotzdem hinaus. Frag beim Empfänger nach, bevor du sie noch einmal auslöst |
-| Mailversand fehlgeschlagen: … | eine der Mails zu Zählpunkten (Freigabe-Aufforderung, aktiv, inaktiv) konnte nicht verschickt werden, mit Grund. Fehler beim Versand von Rechnungen erscheinen hier **nicht** (siehe [Abrechnung](05-abrechnung.md#nach-der-abrechnung)) |
+| Mailversand nicht bestätigt: … | der Mailserver hat nicht rechtzeitig geantwortet oder den Versand nicht bestätigt; lies, was die Nachricht rät (siehe [Mailversand nicht bestätigt](#mail-nicht-bestaetigt)) |
+| Mailversand fehlgeschlagen: … | eine der Mails zu Zählpunkten (Freigabe-Aufforderung, aktiv, inaktiv, [Freigabe fehlt](03-email-texte.md#freigabe-fehlt)) konnte nicht verschickt werden, mit Grund. Fehler beim Versand von Rechnungen erscheinen hier **nicht** (siehe [Abrechnung](05-abrechnung.md#nach-der-abrechnung)) |
 | Excel Stammdaten importiert — Hinweise: … | ein Stammdaten-Import hat Hinweise oder Fehler ergeben (siehe [Stammdaten aus Excel importieren](stammdaten-import.md)). Ohne Hinweise kommt keine Nachricht |
 
 Nachrichten lassen sich nicht als gelesen markieren oder löschen. Läuft gerade eine Nachforderung, lädt die Seite
@@ -32,6 +33,29 @@ jede Minute neu.
 Kommt nach einer Anmeldung oder Nachforderung auch nach Stunden nicht einmal die Bestätigung des Netzbetreibers
 („angenommen“ bzw. „gestartet“), wende dich an den [Support](einrichtung-hilfe.md#hilfe-und-support). Die
 Energiedaten selbst brauchen länger (siehe [Wie lange dauert es?](08-prozesse.md#wie-lange-dauert-es)).
+
+## Mailversand nicht bestätigt {#mail-nicht-bestaetigt}
+
+--8<-- "pilot.md"
+
+Die Nachricht hat zwei mögliche Texte. Auch die [Testmail](03-email-texte.md#vorschau-und-testmail) meldet sich so.
+
+| Text | Was du tust |
+|------|-------------|
+| „Der Mailserver hat den Versand nicht rechtzeitig bestätigt. Die Mail ist sehr wahrscheinlich angekommen – es ist nichts zu tun. Nur wenn der Empfänger sie nicht erhalten hat: erneut senden.“ | nichts |
+| „Der Mailserver hat nicht rechtzeitig geantwortet. Ob die Mail verschickt wurde, ist unklar – bitte beim Empfänger nachfragen und sie nur erneut senden, wenn sie nicht angekommen ist.“ | beim Empfänger nachfragen |
+
+## Meldungen zur Anmeldung und Abmeldung {#meldungen-anmeldung}
+
+--8<-- "pilot.md"
+
+| Nachricht | Bedeutung |
+|-----------|-----------|
+| … wurde die Datenfreigabe nicht bestätigt (Grund) | das Mitglied hat abgelehnt oder nicht rechtzeitig reagiert; es bekommt dazu die Mail [„Freigabe fehlt“](03-email-texte.md#freigabe-fehlt) |
+| … kamen unterschiedliche Antworten zur Datenfreigabe | die Nachricht betrifft mehrere Zählpunkte, nicht alle wurden bestätigt; sieh beim jeweiligen Zählpunkt nach |
+| … waren beim Netzbetreiber bereits zugeordnet und sind aktiv | du musst nichts tun |
+| … Online-Registrierung gestartet (Hinweis) | die Anmeldung läuft; der Netzbetreiber nennt einen [Hinweis](08-prozesse.md#hinweise-zaehler) |
+| … AUFHEBUNG der DATENFREIGABE beim Netzbetreiber angefordert | deine Abmeldung ist erst angefragt, der Zählpunkt bleibt bis zur Antwort aktiv |
 
 ## Versandbericht der Abrechnung
 

@@ -313,6 +313,7 @@ Ist ein Zählpunkt nicht aktiv, steht über den Details ein Hinweis zum Stand:
 | Hinweis | Bedeutung |
 |---------|-----------|
 | Antwort des Netzbetreibers noch ausstehend. | Die Anmeldung ist beim Netzbetreiber, er hat noch nicht geantwortet. |
+| Noch keine bestätigte Anmeldung beim Netzbetreiber. | Es gibt noch keine Anmeldung, die der Netzbetreiber bestätigt hat (siehe [Hinweise beim Zählpunkt](#hinweise-zaehlpunkt)). |
 | Zustimmung des Mitglieds noch ausstehend. | Das Mitglied muss die Datenfreigabe noch bestätigen; es bekommt dazu die Mail „Freigabe-Aufforderung“. Dauert es länger, erinnere das Mitglied — nach Ablauf der Frist (30 Arbeitstage) lehnt der Netzbetreiber ab. Anleitungen je Netzbetreiber: [Datenfreigabe der Mitglieder](einrichtung-hilfe.md#datenfreigabe-der-mitglieder). |
 | Abschlussmeldung vom Netzbetreiber noch ausstehend. | Das Mitglied hat zugestimmt, die Abschlussmeldung des Netzbetreibers fehlt noch. Ohne Smart Meter kann das dauern, bis der Netzbetreiber ihn eingebaut hat; du musst dafür nichts tun. |
 | Zählpunkt wurde vom Netzbetreiber abgewiesen. | Der Netzbetreiber hat die Anmeldung abgelehnt. |
@@ -322,6 +323,19 @@ Ist ein Zählpunkt nicht aktiv, steht über den Details ein Hinweis zum Stand:
 | Zählpunkt inaktiv seit … / inaktiv am … | Der Zählpunkt gehört nicht mehr zur Gemeinschaft („am“: das Ende liegt noch in der Zukunft). |
 | Zählpunkt wurde archiviert. | Der Zählpunkt ist abgeschlossen und nur noch zur Ansicht da. |
 | Zählpunkt hat eine Warnung, bitte die Prozess History prüfen. | Beim Netzbetreiber gab es eine Unstimmigkeit, siehe **Prozesse → Prozess History**. |
+
+#### Hinweise beim Zählpunkt {#hinweise-zaehlpunkt}
+
+--8<-- "pilot.md"
+
+- Solange der Netzbetreiber keine Anmeldung bestätigt hat, steht beim Zählpunkt „Noch keine bestätigte Anmeldung beim
+  Netzbetreiber.“
+- Hinter „Zustimmung des Mitglieds noch ausstehend.“ kann ein Hinweis des Netzbetreibers stehen: „Noch kein
+  fernauslesbarer Zähler eingebaut“ oder „Summe der gemeldeten Aufteilungsschlüssel übersteigt 100 %“. Die Anmeldung
+  läuft weiter (siehe [Hinweise zum Zähler](08-prozesse.md#hinweise-zaehler)).
+- Fehlt die Datenfreigabe, bekommt das Mitglied die Mail [„Freigabe fehlt“](03-email-texte.md#freigabe-fehlt).
+
+#### Grund einer Ablehnung
 
 Bei Abweisung oder Nichtannahme steht der **Grund** fett dahinter, z. B. „Kunde hat Datenfreigabe abgelehnt“. Danach
 richtest du dich: Ist der Fehler behoben (z. B. Nummer korrigiert), meldest du den Zählpunkt unter
