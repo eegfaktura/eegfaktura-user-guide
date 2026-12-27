@@ -10,7 +10,7 @@ Viele Mitglieder auf einmal — z. B. beim Umstieg auf eegFaktura — liest du a
 4. Klicke auf **Import**.
 
 Eine Vorlage mit allen Spalten gibt es hier; Zeile 5 erklärt die wichtigsten Spalten:
-[Vorlage Stammdatenimport (Excel)](https://github.com/eegfaktura/eegfaktura-backend/raw/master/tests/261124-vorlage-import-stammdaten.xlsx).
+[Vorlage Stammdatenimport (Excel)](assets/261124-vorlage-import-stammdaten.xlsx).
 Ältere Vorlagen funktionieren weiter: eegFaktura erkennt die Spalten an ihrer Überschrift, nicht an der Position.
 
 Probiere den Import zuerst mit wenigen Mitgliedern aus (siehe
