@@ -9,8 +9,8 @@ Die Formulare zum Nachfordern, Aktivieren, Abmelden und zum Teilnahmefaktor zeig
 der Zählpunkt-Auswahl steht jeder Zählpunkt mit **Verbraucher** oder **Erzeuger**, dem Anlagennamen (falls vergeben)
 und der Nummer; je nach Formular folgt noch der Status (englisch, z. B. ACTIVE oder INACTIVE) oder der
 Teilnahmefaktor. Nach **Anfordern** fragt eegFaktura noch einmal nach; erst wenn du bestätigst (**Senden**,
-**Anfordern** bzw. **Aufheben**), geht die Anfrage hinaus. Danach meldet eegFaktura „Die Anforderung wurde an den
-Netzbetreiber gesendet.“ oder den Grund, warum es nicht geklappt hat.
+**Anfordern** bzw. **Aufheben**), geht die Anfrage hinaus. Danach meldet eegFaktura, dass die Anforderung an den
+Netzbetreiber gesendet wurde, oder dass es nicht geklappt hat.
 
 ![Prozesse](images/prozesse.png)
 
@@ -55,6 +55,15 @@ Die Benachrichtigung unter [Nachrichten](07-nachrichten.md) nennt die betroffene
 Netzbetreiber mehrere Zählpunkte mit verschiedenen Gründen ab oder bricht er ab, bekommt jeder Zählpunkt seinen eigenen
 Grund, und je Grund kommt eine eigene Benachrichtigung. Ist die Ursache geklärt (z. B. das Mitglied stimmt doch zu),
 meldest du den Zählpunkt mit **Zählpunkt aktivieren** (oben) erneut an.
+
+### Mail an das Mitglied, wenn die Freigabe fehlt {#mail-freigabe-fehlt}
+
+--8<-- "pilot.md"
+
+Lehnt der Netzbetreiber ab, weil das Mitglied die Datenfreigabe abgelehnt oder nicht rechtzeitig bestätigt hat, oder
+bricht er ab, weil das Mitglied die Zustimmung zurückgezogen hat, bekommt das Mitglied die Mail
+[„Freigabe fehlt“](03-email-texte.md#freigabe-fehlt), die Gemeinschaft in Kopie. Bei einem Abbruch wegen instabiler
+Kommunikation geht keine Mail hinaus.
 
 ## Zählpunkt abmelden
 
@@ -115,8 +124,8 @@ In eegFaktura ändert sich der Faktor erst, wenn der Netzbetreiber bestätigt ha
 ## Teilnehmerliste anfordern
 
 Fordert beim Netzbetreiber die Liste aller Zählpunkte der Gemeinschaft an. Bei BEG, P2P und EVA wählst du zuerst die
-**Netzbetreiber-ID**. Klicke dann auf **Zählpunktliste anfordern** und bestätige mit **Anfordern**; eegFaktura meldet
-„Zählpunktliste konnte erfolgreich angefordert werden.“
+**Netzbetreiber-ID**. Klicke dann auf **Zählpunktliste anfordern** und bestätige mit **Anfordern**; eegFaktura meldet,
+dass die Anforderung gesendet wurde.
 
 Die Antwort kommt später. eegFaktura übernimmt sie dann **selbst**: Bei jedem Zählpunkt aus der Liste, der in
 eegFaktura einem Mitglied zugeordnet ist, wird er auf aktiv gesetzt und die **Kennung der Datenfreigabe
@@ -168,14 +177,21 @@ der noch läuft.
 Eine angenommene Anforderung (ANTWORT_PT) heißt noch nicht, dass die Daten da sind — das zeigt erst ein Eintrag unter
 **Versenden der Energiedaten**.
 
+### Antworten mit mehreren Gründen
+
+--8<-- "pilot.md"
+
+Nennt der Netzbetreiber in einer Antwort mehrere Gründe, zeigt die Prozess History alle, durch Komma getrennt, z. B.
+bei einer abgelehnten Nachforderung „Zählpunkt nicht dem Lieferanten zugeordnet, Ungültige Anforderungsdaten“.
+
 ## Häufige Ablehnungsgründe
 
 | Grund | Was meist dahintersteckt — und was du tun kannst |
 |-------|---------------------------------------------------|
 | Zählpunkt nicht gefunden | Tippfehler in der Zählpunktnummer: mit der Stromrechnung vergleichen, korrigieren, neu anmelden |
 | Zählpunkt befindet sich nicht im Bereich der Energiegemeinschaft | der Zählpunkt liegt außerhalb des Gebiets der Gemeinschaft; häufig ist auch ein Einspeisezählpunkt beim Netzbetreiber noch nicht fertig eingerichtet |
-| Kunde hat Datenfreigabe abgelehnt | das Mitglied hat im Portal abgelehnt (oft versehentlich): mit dem Mitglied klären, dann unter **Zählpunkt aktivieren** neu anmelden |
-| Kunde hat auf Datenfreigabe nicht reagiert (Timeout) | das Mitglied hat nicht rechtzeitig zugestimmt: erinnern und neu anmelden |
+| Kunde hat Datenfreigabe abgelehnt | das Mitglied hat im Portal abgelehnt (oft versehentlich): mit dem Mitglied klären, dann unter **Zählpunkt aktivieren** neu anmelden (siehe [Mail an das Mitglied](#mail-freigabe-fehlt)) |
+| Kunde hat auf Datenfreigabe nicht reagiert (Timeout) | das Mitglied hat nicht rechtzeitig zugestimmt: erinnern und neu anmelden (siehe [Mail an das Mitglied](#mail-freigabe-fehlt)) |
 | Kein Smart Meter | ohne Smart Meter geht die Teilnahme nicht: Netzbetreiber fragen, wann getauscht wird |
 | Noch kein fernauslesbarer Zähler eingebaut | kein Smart Meter in Betrieb (manche Netzbetreiber melden das auch, wenn er eingebaut, aber noch nicht in Betrieb ist) — **siehe Hinweis unter der Tabelle** |
 | Kunde hat optiert | das Mitglied hat Viertelstundenwerte im Smart Meter abgelehnt (Opt-out): das Mitglied muss beim Netzbetreiber wieder einwilligen |
@@ -193,15 +209,25 @@ Eine angenommene Anforderung (ANTWORT_PT) heißt noch nicht, dass die Daten da s
 Wie das Mitglied im Portal seines Netzbetreibers die Datenfreigabe bestätigt und Viertelstundenwerte einschaltet, steht
 unter [Datenfreigabe der Mitglieder](einrichtung-hilfe.md#datenfreigabe-der-mitglieder).
 
-!!! warning "„Noch kein fernauslesbarer Zähler“ und „Summe … übersteigt 100%“: die Anmeldung läuft weiter"
-    Beim Netzbetreiber sind beide keine Ablehnung, sondern nur ein Hinweis: Die Anmeldung läuft dort weiter, die
-    Teilnahme beginnt, sobald der Smart Meter in Betrieb ist. eegFaktura zeigt den Zählpunkt bis dahin aber als
-    „nicht angenommen“, und das Mitglied bekommt unter Umständen keine Mail „Freigabe-Aufforderung“.
-    **Lösche den Zählpunkt nicht und melde ihn nicht neu an.** Bitte das Mitglied, die Datenfreigabe im Portal des
-    Netzbetreibers zu bestätigen. Mit dem Abschluss der Anmeldung wird der Zählpunkt aktiv.
-
 Unbekannte Gründe zeigt eegFaktura als Nummer. Kommt dieselbe Ablehnung immer wieder, prüfe Zählpunktnummer und
 Netzbetreiber-ID auf Tippfehler oder Leerzeichen.
+
+!!! warning "Steht ein Zählpunkt deswegen als „nicht angenommen“ da"
+    „Noch kein fernauslesbarer Zähler“ und „Summe … übersteigt 100%“ sind in der Antwort des Netzbetreibers auf die
+    Anmeldung nur Hinweise: Die Anmeldung läuft dort weiter. Steht der Zählpunkt trotzdem als „nicht angenommen“ da,
+    **lösche ihn nicht und melde ihn nicht neu an.** Bitte das Mitglied, die Datenfreigabe im Portal des
+    Netzbetreibers zu bestätigen (eine Mail „Freigabe-Aufforderung“ hat es dann unter Umständen nicht bekommen). Mit
+    dem Abschluss der Anmeldung wird der Zählpunkt aktiv.
+
+### Hinweise zum Zähler und zu den Aufteilungsschlüsseln {#hinweise-zaehler}
+
+--8<-- "pilot.md"
+
+Nennt der Netzbetreiber in seiner Antwort auf die Anmeldung „Noch kein fernauslesbarer Zähler eingebaut“ oder „Summe
+der gemeldeten Aufteilungsschlüssel übersteigt 100%“, ist das keine Ablehnung. Der Zählpunkt bleibt bei „Zustimmung
+des Mitglieds noch ausstehend.“, der Hinweis steht fett dahinter. Das Mitglied bekommt die Mail
+„Freigabe-Aufforderung“. Du musst den Zählpunkt nicht neu anmelden. Bei den Aufteilungsschlüsseln prüfe die
+Verteilungsfaktoren deiner Gemeinschaft.
 
 ## Wie lange dauert es?
 

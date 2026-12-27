@@ -5,6 +5,11 @@ All notable changes to this guide. Format: [Keep a Changelog](https://keepachang
 ## [Unreleased]
 
 ### Added
+- Pilot release of 27.12.2026 (backend 1.30.0, web 1.41.0) with the pilot hint: member mail „Freigabe fehlt“ (chapter
+  E-Mail-Texte, chapter 8); codes 182/183 as hints of a pending metering point and the status „Noch keine bestätigte
+  Anmeldung“ (chapters 2 and 8); the two texts of „Mailversand nicht bestätigt“ and new notifications about
+  registration and revocation (chapter 7); all response codes in the process history (chapter 8). „Was ist neu?“ lists
+  the mail and the hints under „In der Pilot-Zone“. Two quoted confirmation messages in chapter 8 are now paraphrased.
 - Chapter „Zugriff von Anbietern“: section „Mehrere Gemeinschaften“ – consent covers every community of the account;
   if not every community commissioned the provider, the commissioning community requests an additional account from
   VFEEG and consents with it. The consent hints follow the sharpened dialog text (platform, 22.12.2026).

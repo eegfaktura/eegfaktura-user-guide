@@ -24,12 +24,39 @@ Klicke auf **E-Mail-Texte bearbeiten**. Es öffnet sich die Liste der Mails:
 | **Freigabe-Aufforderung** | wenn der Netzbetreiber den Eingang der Anmeldung eines Zählpunkts bestätigt; das Mitglied wird gebeten, die Datenfreigabe zu bestätigen |
 | **Zählpunkt aktiv** | wenn die Anmeldung eines Zählpunkts abgeschlossen und der Zählpunkt aktiv ist |
 | **Zählpunkt inaktiv** | wenn ein Zählpunkt nicht mehr Teil der Gemeinschaft ist (Datenfreigabe beendet oder Zählpunkt abgemeldet) |
+| **Freigabe fehlt** | wenn die Anmeldung eines Zählpunkts scheitert, weil die Datenfreigabe des Mitglieds fehlt, siehe [Die Mail „Freigabe fehlt“](#freigabe-fehlt) |
 | **Rechnung / Gutschrift** | beim Versand eines Abrechnungslaufs an jedes Mitglied mit E-Mail-Adresse; der Beleg (PDF) ist immer angehängt |
 
 Bei jeder Mail siehst du, was gerade verschickt wird:
 
 - **Standard**: der Standardtext von eegFaktura,
 - **Eigener Text**: eure gespeicherte Fassung, mit dem Hinweis „Angepasst (am … von …)“.
+
+## Die Mail „Freigabe fehlt“ {#freigabe-fehlt}
+
+--8<-- "pilot.md"
+
+Scheitert die Anmeldung eines Zählpunkts an der Datenfreigabe, sagt eegFaktura das dem Mitglied selbst. Die Mail geht
+mit der E-Mail-Adresse der Gemeinschaft in Kopie hinaus. Der Betreff des Standardtexts lautet „Dein Zählpunkt nimmt
+noch nicht an der Energiegemeinschaft teil“. Je nach Anlass nennt die Mail diesen Grund:
+
+| Anlass | Grund in der Mail |
+|--------|-------------------|
+| das Mitglied hat die Datenfreigabe nicht rechtzeitig bestätigt | „Die Datenfreigabe wurde nicht rechtzeitig bestätigt, deshalb ist die Anmeldung leider abgelaufen.“ |
+| das Mitglied hat die Datenfreigabe abgelehnt | „Du hast die Datenfreigabe abgelehnt.“ |
+| das Mitglied hat die Zustimmung zurückgezogen, bevor die Anmeldung abgeschlossen war | „Du hast deine Zustimmung zur Datenfreigabe zurückgezogen, bevor die Anmeldung abgeschlossen war. Deshalb wurde sie abgebrochen.“ |
+
+Die Mail lässt sich nicht abschalten, du kannst aber wie bei den anderen Mails einen eigenen Text verwenden. Der
+Platzhalter **Grund** setzt den passenden Satz ein; die Vorschau zeigt ein Beispiel.
+
+Keine Mail geht hinaus,
+
+- wenn der Zählpunkt trotzdem an der Gemeinschaft teilnimmt,
+- wenn der Netzbetreiber dieselbe Ablehnung nur wiederholt,
+- wenn beim Zählpunkt ein anderer Grund steht, z. B. weil er außerhalb des Gebiets der Gemeinschaft liegt,
+- wenn das Mitglied keine E-Mail-Adresse hat.
+
+Lässt sich die Mail nicht verschicken, steht das unter [Nachrichten](07-nachrichten.md).
 
 ## Der Standardtext
 
@@ -76,7 +103,7 @@ Ein neues Bild ist zunächst **Klein** (200 px breit). Klickst du ein Bild an, s
 
 Unter dem Text stehen die Grenzen der jeweiligen Mail:
 
-| | Freigabe-Aufforderung, Zählpunkt aktiv, Zählpunkt inaktiv | Rechnung / Gutschrift |
+| | Freigabe-Aufforderung, Zählpunkt aktiv, Zählpunkt inaktiv, [Freigabe fehlt](#freigabe-fehlt) | Rechnung / Gutschrift |
 |---|---|---|
 | Bilder | höchstens 3, je höchstens 1 MB | höchstens 3 |
 | alle Bilder zusammen | — (3 × 1 MB) | höchstens 500 KB |
@@ -137,9 +164,9 @@ Mit **Abbrechen** bleibt alles, wie es war.
 
 ## Gut zu wissen
 
-- **Kopie an die Gemeinschaft:** Die Mails „Freigabe-Aufforderung“, „Zählpunkt aktiv“ und „Zählpunkt inaktiv“ gehen
-  mit der E-Mail-Adresse der Gemeinschaft (EEG-Seite → Kontakt) in Kopie hinaus. Die Mail „Rechnung /
-  Gutschrift“ geht nur dann in Kopie an die Gemeinschaft, wenn in den Abrechnungseinstellungen der Schalter
+- **Kopie an die Gemeinschaft:** Die Mails „Freigabe-Aufforderung“, „Zählpunkt aktiv“, „Zählpunkt inaktiv“ und
+  [„Freigabe fehlt“](#freigabe-fehlt) gehen mit der E-Mail-Adresse der Gemeinschaft (EEG-Seite → Kontakt) in Kopie
+  hinaus. Die Mail „Rechnung / Gutschrift“ geht nur dann in Kopie an die Gemeinschaft, wenn in den Abrechnungseinstellungen der Schalter
   „Kopie jeder Rechnungs-/Gutschrift-Mail an die EEG senden“ an ist (siehe
   [Kopie der Mails und Telefonnummer](05-abrechnung.md#kopie-der-mails-und-telefonnummer)).
 
