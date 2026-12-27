@@ -34,8 +34,6 @@ Bei jeder Mail siehst du, was gerade verschickt wird:
 
 ## Die Mail „Freigabe fehlt“ {#freigabe-fehlt}
 
---8<-- "pilot.md"
-
 Scheitert die Anmeldung eines Zählpunkts an der Datenfreigabe, sagt eegFaktura das dem Mitglied selbst. Die Mail geht
 mit der E-Mail-Adresse der Gemeinschaft in Kopie hinaus. Der Betreff des Standardtexts lautet „Dein Zählpunkt nimmt
 noch nicht an der Energiegemeinschaft teil“. Je nach Anlass nennt die Mail diesen Grund:

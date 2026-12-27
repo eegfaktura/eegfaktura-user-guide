@@ -35,6 +35,8 @@ All notable changes to this guide. Format: [Keep a Changelog](https://keepachang
   prod and pilot).
 
 ### Changed
+- Production release 2026-12-28 (backend 1.30.0, web 1.41.0): pilot hints removed from chapters 2, 3, 7 and 8; the two entries
+  of „Was ist neu?“ moved from „In der Pilot-Zone“ to December 2026.
 - Chapter „Stammdaten aus Excel importieren“: the import template is served from this guide (`docs/assets/`) instead of
   the test folder of eegfaktura-backend. README: links to the developer docs removed (no longer public).
 - Production release 2026-12-14: pilot hints removed from all chapters, „Was ist neu?“ block December 2026 (#40);

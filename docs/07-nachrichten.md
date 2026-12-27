@@ -36,8 +36,6 @@ Energiedaten selbst brauchen länger (siehe [Wie lange dauert es?](08-prozesse.m
 
 ## Mailversand nicht bestätigt {#mail-nicht-bestaetigt}
 
---8<-- "pilot.md"
-
 Die Nachricht hat zwei mögliche Texte. Auch die [Testmail](03-email-texte.md#vorschau-und-testmail) meldet sich so.
 
 | Text | Was du tust |
@@ -46,8 +44,6 @@ Die Nachricht hat zwei mögliche Texte. Auch die [Testmail](03-email-texte.md#vo
 | „Der Mailserver hat nicht rechtzeitig geantwortet. Ob die Mail verschickt wurde, ist unklar – bitte beim Empfänger nachfragen und sie nur erneut senden, wenn sie nicht angekommen ist.“ | beim Empfänger nachfragen |
 
 ## Meldungen zur Anmeldung und Abmeldung {#meldungen-anmeldung}
-
---8<-- "pilot.md"
 
 | Nachricht | Bedeutung |
 |-----------|-----------|

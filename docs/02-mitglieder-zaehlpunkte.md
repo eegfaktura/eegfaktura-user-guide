@@ -326,8 +326,6 @@ Ist ein Zählpunkt nicht aktiv, steht über den Details ein Hinweis zum Stand:
 
 #### Hinweise beim Zählpunkt {#hinweise-zaehlpunkt}
 
---8<-- "pilot.md"
-
 - Solange der Netzbetreiber keine Anmeldung bestätigt hat, steht beim Zählpunkt „Noch keine bestätigte Anmeldung beim
   Netzbetreiber.“
 - Hinter „Zustimmung des Mitglieds noch ausstehend.“ kann ein Hinweis des Netzbetreibers stehen: „Noch kein

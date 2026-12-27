@@ -58,8 +58,6 @@ meldest du den Zählpunkt mit **Zählpunkt aktivieren** (oben) erneut an.
 
 ### Mail an das Mitglied, wenn die Freigabe fehlt {#mail-freigabe-fehlt}
 
---8<-- "pilot.md"
-
 Lehnt der Netzbetreiber ab, weil das Mitglied die Datenfreigabe abgelehnt oder nicht rechtzeitig bestätigt hat, oder
 bricht er ab, weil das Mitglied die Zustimmung zurückgezogen hat, bekommt das Mitglied die Mail
 [„Freigabe fehlt“](03-email-texte.md#freigabe-fehlt), die Gemeinschaft in Kopie. Bei einem Abbruch wegen instabiler
@@ -179,8 +177,6 @@ Eine angenommene Anforderung (ANTWORT_PT) heißt noch nicht, dass die Daten da s
 
 ### Antworten mit mehreren Gründen
 
---8<-- "pilot.md"
-
 Nennt der Netzbetreiber in einer Antwort mehrere Gründe, zeigt die Prozess History alle, durch Komma getrennt, z. B.
 bei einer abgelehnten Nachforderung „Zählpunkt nicht dem Lieferanten zugeordnet, Ungültige Anforderungsdaten“.
 
@@ -220,8 +216,6 @@ Netzbetreiber-ID auf Tippfehler oder Leerzeichen.
     dem Abschluss der Anmeldung wird der Zählpunkt aktiv.
 
 ### Hinweise zum Zähler und zu den Aufteilungsschlüsseln {#hinweise-zaehler}
-
---8<-- "pilot.md"
 
 Nennt der Netzbetreiber in seiner Antwort auf die Anmeldung „Noch kein fernauslesbarer Zähler eingebaut“ oder „Summe
 der gemeldeten Aufteilungsschlüssel übersteigt 100%“, ist das keine Ablehnung. Der Zählpunkt bleibt bei „Zustimmung
