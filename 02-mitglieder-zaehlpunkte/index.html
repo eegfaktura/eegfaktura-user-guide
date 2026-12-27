@@ -715,6 +715,34 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Status eines Zählpunkts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#hinweise-zaehlpunkt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hinweise beim Zählpunkt
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#grund-einer-ablehnung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Grund einer Ablehnung
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
         
           <li class="md-nav__item">
@@ -1380,6 +1408,10 @@ Datum der ersten Aktivierung erhalten.</p>
 <td>Die Anmeldung ist beim Netzbetreiber, er hat noch nicht geantwortet.</td>
 </tr>
 <tr>
+<td>Noch keine bestätigte Anmeldung beim Netzbetreiber.</td>
+<td>Es gibt noch keine Anmeldung, die der Netzbetreiber bestätigt hat (siehe <a href="#hinweise-zaehlpunkt">Hinweise beim Zählpunkt</a>).</td>
+</tr>
+<tr>
 <td>Zustimmung des Mitglieds noch ausstehend.</td>
 <td>Das Mitglied muss die Datenfreigabe noch bestätigen; es bekommt dazu die Mail „Freigabe-Aufforderung“. Dauert es länger, erinnere das Mitglied — nach Ablauf der Frist (30 Arbeitstage) lehnt der Netzbetreiber ab. Anleitungen je Netzbetreiber: <a href="../einrichtung-hilfe/#datenfreigabe-der-mitglieder">Datenfreigabe der Mitglieder</a>.</td>
 </tr>
@@ -1417,6 +1449,22 @@ Datum der ersten Aktivierung erhalten.</p>
 </tr>
 </tbody>
 </table>
+<h4 id="hinweise-zaehlpunkt">Hinweise beim Zählpunkt<a class="headerlink" href="#hinweise-zaehlpunkt" title="Link zu diesem Abschnitt">&para;</a></h4>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<ul>
+<li>Solange der Netzbetreiber keine Anmeldung bestätigt hat, steht beim Zählpunkt „Noch keine bestätigte Anmeldung beim
+  Netzbetreiber.“</li>
+<li>Hinter „Zustimmung des Mitglieds noch ausstehend.“ kann ein Hinweis des Netzbetreibers stehen: „Noch kein
+  fernauslesbarer Zähler eingebaut“ oder „Summe der gemeldeten Aufteilungsschlüssel übersteigt 100 %“. Die Anmeldung
+  läuft weiter (siehe <a href="../08-prozesse/#hinweise-zaehler">Hinweise zum Zähler</a>).</li>
+<li>Fehlt die Datenfreigabe, bekommt das Mitglied die Mail <a href="../03-email-texte/#freigabe-fehlt">„Freigabe fehlt“</a>.</li>
+</ul>
+<h4 id="grund-einer-ablehnung">Grund einer Ablehnung<a class="headerlink" href="#grund-einer-ablehnung" title="Link zu diesem Abschnitt">&para;</a></h4>
 <p>Bei Abweisung oder Nichtannahme steht der <strong>Grund</strong> fett dahinter, z. B. „Kunde hat Datenfreigabe abgelehnt“. Danach
 richtest du dich: Ist der Fehler behoben (z. B. Nummer korrigiert), meldest du den Zählpunkt unter
 <strong>Prozesse → Zählpunkt aktivieren</strong> erneut an.</p>

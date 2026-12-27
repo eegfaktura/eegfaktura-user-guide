@@ -651,6 +651,28 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#mail-nicht-bestaetigt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mailversand nicht bestätigt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#meldungen-anmeldung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Meldungen zur Anmeldung und Abmeldung
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#versandbericht-der-abrechnung" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -736,6 +758,10 @@ hilft dem Support, du brauchst es sonst nicht. Die häufigsten Nachrichten:</p>
 <td>das Mitglied hat die Datenfreigabe bestätigt</td>
 </tr>
 <tr>
+<td>… Datenfreigabe nicht bestätigt, … bereits zugeordnet, … beim Netzbetreiber angefordert</td>
+<td>siehe <a href="#meldungen-anmeldung">Meldungen zur Anmeldung und Abmeldung</a></td>
+</tr>
+<tr>
 <td>… vom Netzbetreiber in deine EEG aufgenommen</td>
 <td>der Zählpunkt ist aktiv</td>
 </tr>
@@ -777,11 +803,11 @@ hilft dem Support, du brauchst es sonst nicht. Die häufigsten Nachrichten:</p>
 </tr>
 <tr>
 <td>Mailversand nicht bestätigt: …</td>
-<td>der Mailserver hat nicht rechtzeitig geantwortet; die Mail ging vermutlich trotzdem hinaus. Frag beim Empfänger nach, bevor du sie noch einmal auslöst</td>
+<td>der Mailserver hat nicht rechtzeitig geantwortet oder den Versand nicht bestätigt; lies, was die Nachricht rät (siehe <a href="#mail-nicht-bestaetigt">Mailversand nicht bestätigt</a>)</td>
 </tr>
 <tr>
 <td>Mailversand fehlgeschlagen: …</td>
-<td>eine der Mails zu Zählpunkten (Freigabe-Aufforderung, aktiv, inaktiv) konnte nicht verschickt werden, mit Grund. Fehler beim Versand von Rechnungen erscheinen hier <strong>nicht</strong> (siehe <a href="../05-abrechnung/#nach-der-abrechnung">Abrechnung</a>)</td>
+<td>eine der Mails zu Zählpunkten (Freigabe-Aufforderung, aktiv, inaktiv, <a href="../03-email-texte/#freigabe-fehlt">Freigabe fehlt</a>) konnte nicht verschickt werden, mit Grund. Fehler beim Versand von Rechnungen erscheinen hier <strong>nicht</strong> (siehe <a href="../05-abrechnung/#nach-der-abrechnung">Abrechnung</a>)</td>
 </tr>
 <tr>
 <td>Excel Stammdaten importiert — Hinweise: …</td>
@@ -794,6 +820,69 @@ jede Minute neu.</p>
 <p>Kommt nach einer Anmeldung oder Nachforderung auch nach Stunden nicht einmal die Bestätigung des Netzbetreibers
 („angenommen“ bzw. „gestartet“), wende dich an den <a href="../einrichtung-hilfe/#hilfe-und-support">Support</a>. Die
 Energiedaten selbst brauchen länger (siehe <a href="../08-prozesse/#wie-lange-dauert-es">Wie lange dauert es?</a>).</p>
+<h2 id="mail-nicht-bestaetigt">Mailversand nicht bestätigt<a class="headerlink" href="#mail-nicht-bestaetigt" title="Link zu diesem Abschnitt">&para;</a></h2>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<p>Die Nachricht hat zwei mögliche Texte. Auch die <a href="../03-email-texte/#vorschau-und-testmail">Testmail</a> meldet sich so.</p>
+<table>
+<thead>
+<tr>
+<th>Text</th>
+<th>Was du tust</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>„Der Mailserver hat den Versand nicht rechtzeitig bestätigt. Die Mail ist sehr wahrscheinlich angekommen – es ist nichts zu tun. Nur wenn der Empfänger sie nicht erhalten hat: erneut senden.“</td>
+<td>nichts</td>
+</tr>
+<tr>
+<td>„Der Mailserver hat nicht rechtzeitig geantwortet. Ob die Mail verschickt wurde, ist unklar – bitte beim Empfänger nachfragen und sie nur erneut senden, wenn sie nicht angekommen ist.“</td>
+<td>beim Empfänger nachfragen</td>
+</tr>
+</tbody>
+</table>
+<h2 id="meldungen-anmeldung">Meldungen zur Anmeldung und Abmeldung<a class="headerlink" href="#meldungen-anmeldung" title="Link zu diesem Abschnitt">&para;</a></h2>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<table>
+<thead>
+<tr>
+<th>Nachricht</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>… wurde die Datenfreigabe nicht bestätigt (Grund)</td>
+<td>das Mitglied hat abgelehnt oder nicht rechtzeitig reagiert; es bekommt dazu die Mail <a href="../03-email-texte/#freigabe-fehlt">„Freigabe fehlt“</a></td>
+</tr>
+<tr>
+<td>… kamen unterschiedliche Antworten zur Datenfreigabe</td>
+<td>die Nachricht betrifft mehrere Zählpunkte, nicht alle wurden bestätigt; sieh beim jeweiligen Zählpunkt nach</td>
+</tr>
+<tr>
+<td>… waren beim Netzbetreiber bereits zugeordnet und sind aktiv</td>
+<td>du musst nichts tun</td>
+</tr>
+<tr>
+<td>… Online-Registrierung gestartet (Hinweis)</td>
+<td>die Anmeldung läuft; der Netzbetreiber nennt einen <a href="../08-prozesse/#hinweise-zaehler">Hinweis</a></td>
+</tr>
+<tr>
+<td>… AUFHEBUNG der DATENFREIGABE beim Netzbetreiber angefordert</td>
+<td>deine Abmeldung ist erst angefragt, der Zählpunkt bleibt bis zur Antwort aktiv</td>
+</tr>
+</tbody>
+</table>
 <h2 id="versandbericht-der-abrechnung">Versandbericht der Abrechnung<a class="headerlink" href="#versandbericht-der-abrechnung" title="Link zu diesem Abschnitt">&para;</a></h2>
 <p>Nach dem <a href="../05-abrechnung/#nach-der-abrechnung">Senden der Belege</a> steht unter <strong>Nachrichten</strong> ein <strong>Versandbericht
 Abrechnung</strong> mit dem Abrechnungszeitraum (solange der Versand läuft: „Versand Abrechnung … läuft …“). Die Seite zeigt

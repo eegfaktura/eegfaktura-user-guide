@@ -709,6 +709,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#mail-freigabe-fehlt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mail an das Mitglied, wenn die Freigabe fehlt
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -784,6 +795,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Prozess History">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#antworten-mit-mehreren-grunden" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Antworten mit mehreren Gründen
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -794,6 +822,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Häufige Ablehnungsgründe">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#hinweise-zaehler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hinweise zum Zähler und zu den Aufteilungsschlüsseln
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -853,8 +898,8 @@ Prozess.</p>
 der Zählpunkt-Auswahl steht jeder Zählpunkt mit <strong>Verbraucher</strong> oder <strong>Erzeuger</strong>, dem Anlagennamen (falls vergeben)
 und der Nummer; je nach Formular folgt noch der Status (englisch, z. B. ACTIVE oder INACTIVE) oder der
 Teilnahmefaktor. Nach <strong>Anfordern</strong> fragt eegFaktura noch einmal nach; erst wenn du bestätigst (<strong>Senden</strong>,
-<strong>Anfordern</strong> bzw. <strong>Aufheben</strong>), geht die Anfrage hinaus. Danach meldet eegFaktura „Die Anforderung wurde an den
-Netzbetreiber gesendet.“ oder den Grund, warum es nicht geklappt hat.</p>
+<strong>Anfordern</strong> bzw. <strong>Aufheben</strong>), geht die Anfrage hinaus. Danach meldet eegFaktura, dass die Anforderung an den
+Netzbetreiber gesendet wurde, oder dass es nicht geklappt hat.</p>
 <p><img alt="Prozesse" src="../images/prozesse.png" /></p>
 <h2 id="zahlpunktdaten-nachfordern">Zählpunktdaten nachfordern<a class="headerlink" href="#zahlpunktdaten-nachfordern" title="Link zu diesem Abschnitt">&para;</a></h2>
 <p>Fordert Energiedaten für einen Zeitraum erneut an, z. B. wenn Daten fehlen oder nur vorläufig (L3) sind.</p>
@@ -902,6 +947,17 @@ Aktivierung (siehe <a href="../02-mitglieder-zaehlpunkte/#aktiv-ab">Aktiv ab</a>
 Netzbetreiber mehrere Zählpunkte mit verschiedenen Gründen ab oder bricht er ab, bekommt jeder Zählpunkt seinen eigenen
 Grund, und je Grund kommt eine eigene Benachrichtigung. Ist die Ursache geklärt (z. B. das Mitglied stimmt doch zu),
 meldest du den Zählpunkt mit <strong>Zählpunkt aktivieren</strong> (oben) erneut an.</p>
+<h3 id="mail-freigabe-fehlt">Mail an das Mitglied, wenn die Freigabe fehlt<a class="headerlink" href="#mail-freigabe-fehlt" title="Link zu diesem Abschnitt">&para;</a></h3>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<p>Lehnt der Netzbetreiber ab, weil das Mitglied die Datenfreigabe abgelehnt oder nicht rechtzeitig bestätigt hat, oder
+bricht er ab, weil das Mitglied die Zustimmung zurückgezogen hat, bekommt das Mitglied die Mail
+<a href="../03-email-texte/#freigabe-fehlt">„Freigabe fehlt“</a>, die Gemeinschaft in Kopie. Bei einem Abbruch wegen instabiler
+Kommunikation geht keine Mail hinaus.</p>
 <h2 id="zahlpunkt-abmelden">Zählpunkt abmelden<a class="headerlink" href="#zahlpunkt-abmelden" title="Link zu diesem Abschnitt">&para;</a></h2>
 <p>Hebt die Datenfreigabe eines Zählpunkts beim Netzbetreiber auf — der Zählpunkt verlässt die Gemeinschaft. Soll er
 später wieder teilnehmen, ist eine neue Anmeldung nötig.</p>
@@ -965,8 +1021,8 @@ falsch“ ablehnt.</p>
 <a href="#prozess-history">Prozess History</a>). Eine Nachricht kommt nur bei einer Ablehnung.</p>
 <h2 id="teilnehmerliste-anfordern">Teilnehmerliste anfordern<a class="headerlink" href="#teilnehmerliste-anfordern" title="Link zu diesem Abschnitt">&para;</a></h2>
 <p>Fordert beim Netzbetreiber die Liste aller Zählpunkte der Gemeinschaft an. Bei BEG, P2P und EVA wählst du zuerst die
-<strong>Netzbetreiber-ID</strong>. Klicke dann auf <strong>Zählpunktliste anfordern</strong> und bestätige mit <strong>Anfordern</strong>; eegFaktura meldet
-„Zählpunktliste konnte erfolgreich angefordert werden.“</p>
+<strong>Netzbetreiber-ID</strong>. Klicke dann auf <strong>Zählpunktliste anfordern</strong> und bestätige mit <strong>Anfordern</strong>; eegFaktura meldet,
+dass die Anforderung gesendet wurde.</p>
 <p>Die Antwort kommt später. eegFaktura übernimmt sie dann <strong>selbst</strong>: Bei jedem Zählpunkt aus der Liste, der in
 eegFaktura einem Mitglied zugeordnet ist, wird er auf aktiv gesetzt und die <strong>Kennung der Datenfreigabe
 (Consent-ID)</strong> eingetragen. Auch der Teilnahmefaktor der Zählpunkte, der Nahebereich und bei EEGs das Modell
@@ -1054,6 +1110,15 @@ der noch läuft.</p>
 </details>
 <p>Eine angenommene Anforderung (ANTWORT_PT) heißt noch nicht, dass die Daten da sind — das zeigt erst ein Eintrag unter
 <strong>Versenden der Energiedaten</strong>.</p>
+<h3 id="antworten-mit-mehreren-grunden">Antworten mit mehreren Gründen<a class="headerlink" href="#antworten-mit-mehreren-grunden" title="Link zu diesem Abschnitt">&para;</a></h3>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<p>Nennt der Netzbetreiber in einer Antwort mehrere Gründe, zeigt die Prozess History alle, durch Komma getrennt, z. B.
+bei einer abgelehnten Nachforderung „Zählpunkt nicht dem Lieferanten zugeordnet, Ungültige Anforderungsdaten“.</p>
 <h2 id="haufige-ablehnungsgrunde">Häufige Ablehnungsgründe<a class="headerlink" href="#haufige-ablehnungsgrunde" title="Link zu diesem Abschnitt">&para;</a></h2>
 <table>
 <thead>
@@ -1073,11 +1138,11 @@ der noch läuft.</p>
 </tr>
 <tr>
 <td>Kunde hat Datenfreigabe abgelehnt</td>
-<td>das Mitglied hat im Portal abgelehnt (oft versehentlich): mit dem Mitglied klären, dann unter <strong>Zählpunkt aktivieren</strong> neu anmelden</td>
+<td>das Mitglied hat im Portal abgelehnt (oft versehentlich): mit dem Mitglied klären, dann unter <strong>Zählpunkt aktivieren</strong> neu anmelden (siehe <a href="#mail-freigabe-fehlt">Mail an das Mitglied</a>)</td>
 </tr>
 <tr>
 <td>Kunde hat auf Datenfreigabe nicht reagiert (Timeout)</td>
-<td>das Mitglied hat nicht rechtzeitig zugestimmt: erinnern und neu anmelden</td>
+<td>das Mitglied hat nicht rechtzeitig zugestimmt: erinnern und neu anmelden (siehe <a href="#mail-freigabe-fehlt">Mail an das Mitglied</a>)</td>
 </tr>
 <tr>
 <td>Kein Smart Meter</td>
@@ -1135,16 +1200,28 @@ der noch läuft.</p>
 </table>
 <p>Wie das Mitglied im Portal seines Netzbetreibers die Datenfreigabe bestätigt und Viertelstundenwerte einschaltet, steht
 unter <a href="../einrichtung-hilfe/#datenfreigabe-der-mitglieder">Datenfreigabe der Mitglieder</a>.</p>
-<div class="admonition warning">
-<p class="admonition-title">„Noch kein fernauslesbarer Zähler“ und „Summe … übersteigt 100%“: die Anmeldung läuft weiter</p>
-<p>Beim Netzbetreiber sind beide keine Ablehnung, sondern nur ein Hinweis: Die Anmeldung läuft dort weiter, die
-Teilnahme beginnt, sobald der Smart Meter in Betrieb ist. eegFaktura zeigt den Zählpunkt bis dahin aber als
-„nicht angenommen“, und das Mitglied bekommt unter Umständen keine Mail „Freigabe-Aufforderung“.
-<strong>Lösche den Zählpunkt nicht und melde ihn nicht neu an.</strong> Bitte das Mitglied, die Datenfreigabe im Portal des
-Netzbetreibers zu bestätigen. Mit dem Abschluss der Anmeldung wird der Zählpunkt aktiv.</p>
-</div>
 <p>Unbekannte Gründe zeigt eegFaktura als Nummer. Kommt dieselbe Ablehnung immer wieder, prüfe Zählpunktnummer und
 Netzbetreiber-ID auf Tippfehler oder Leerzeichen.</p>
+<div class="admonition warning">
+<p class="admonition-title">Steht ein Zählpunkt deswegen als „nicht angenommen“ da</p>
+<p>„Noch kein fernauslesbarer Zähler“ und „Summe … übersteigt 100%“ sind in der Antwort des Netzbetreibers auf die
+Anmeldung nur Hinweise: Die Anmeldung läuft dort weiter. Steht der Zählpunkt trotzdem als „nicht angenommen“ da,
+<strong>lösche ihn nicht und melde ihn nicht neu an.</strong> Bitte das Mitglied, die Datenfreigabe im Portal des
+Netzbetreibers zu bestätigen (eine Mail „Freigabe-Aufforderung“ hat es dann unter Umständen nicht bekommen). Mit
+dem Abschluss der Anmeldung wird der Zählpunkt aktiv.</p>
+</div>
+<h3 id="hinweise-zaehler">Hinweise zum Zähler und zu den Aufteilungsschlüsseln<a class="headerlink" href="#hinweise-zaehler" title="Link zu diesem Abschnitt">&para;</a></h3>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<p>Nennt der Netzbetreiber in seiner Antwort auf die Anmeldung „Noch kein fernauslesbarer Zähler eingebaut“ oder „Summe
+der gemeldeten Aufteilungsschlüssel übersteigt 100%“, ist das keine Ablehnung. Der Zählpunkt bleibt bei „Zustimmung
+des Mitglieds noch ausstehend.“, der Hinweis steht fett dahinter. Das Mitglied bekommt die Mail
+„Freigabe-Aufforderung“. Du musst den Zählpunkt nicht neu anmelden. Bei den Aufteilungsschlüsseln prüfe die
+Verteilungsfaktoren deiner Gemeinschaft.</p>
 <h2 id="wie-lange-dauert-es">Wie lange dauert es?<a class="headerlink" href="#wie-lange-dauert-es" title="Link zu diesem Abschnitt">&para;</a></h2>
 <p>Erfahrungswerte aus der Praxis, je nach Netzbetreiber verschieden:</p>
 <ul>

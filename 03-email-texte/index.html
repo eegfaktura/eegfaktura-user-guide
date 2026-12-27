@@ -554,6 +554,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#freigabe-fehlt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Die Mail „Freigabe fehlt“
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#der-standardtext" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -829,6 +840,10 @@ VFEEG - https://vfeeg.org/“. Im Editor siehst du sie grau unter dem Text („W
 <td>wenn ein Zählpunkt nicht mehr Teil der Gemeinschaft ist (Datenfreigabe beendet oder Zählpunkt abgemeldet)</td>
 </tr>
 <tr>
+<td><strong>Freigabe fehlt</strong></td>
+<td>wenn die Anmeldung eines Zählpunkts scheitert, weil die Datenfreigabe des Mitglieds fehlt, siehe <a href="#freigabe-fehlt">Die Mail „Freigabe fehlt“</a></td>
+</tr>
+<tr>
 <td><strong>Rechnung / Gutschrift</strong></td>
 <td>beim Versand eines Abrechnungslaufs an jedes Mitglied mit E-Mail-Adresse; der Beleg (PDF) ist immer angehängt</td>
 </tr>
@@ -839,6 +854,48 @@ VFEEG - https://vfeeg.org/“. Im Editor siehst du sie grau unter dem Text („W
 <li><strong>Standard</strong>: der Standardtext von eegFaktura,</li>
 <li><strong>Eigener Text</strong>: eure gespeicherte Fassung, mit dem Hinweis „Angepasst (am … von …)“.</li>
 </ul>
+<h2 id="freigabe-fehlt">Die Mail „Freigabe fehlt“<a class="headerlink" href="#freigabe-fehlt" title="Link zu diesem Abschnitt">&para;</a></h2>
+<div class="admonition info">
+<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
+<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
+Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
+es dort noch anders aussehen.</p>
+</div>
+<p>Scheitert die Anmeldung eines Zählpunkts an der Datenfreigabe, sagt eegFaktura das dem Mitglied selbst. Die Mail geht
+mit der E-Mail-Adresse der Gemeinschaft in Kopie hinaus. Der Betreff des Standardtexts lautet „Dein Zählpunkt nimmt
+noch nicht an der Energiegemeinschaft teil“. Je nach Anlass nennt die Mail diesen Grund:</p>
+<table>
+<thead>
+<tr>
+<th>Anlass</th>
+<th>Grund in der Mail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>das Mitglied hat die Datenfreigabe nicht rechtzeitig bestätigt</td>
+<td>„Die Datenfreigabe wurde nicht rechtzeitig bestätigt, deshalb ist die Anmeldung leider abgelaufen.“</td>
+</tr>
+<tr>
+<td>das Mitglied hat die Datenfreigabe abgelehnt</td>
+<td>„Du hast die Datenfreigabe abgelehnt.“</td>
+</tr>
+<tr>
+<td>das Mitglied hat die Zustimmung zurückgezogen, bevor die Anmeldung abgeschlossen war</td>
+<td>„Du hast deine Zustimmung zur Datenfreigabe zurückgezogen, bevor die Anmeldung abgeschlossen war. Deshalb wurde sie abgebrochen.“</td>
+</tr>
+</tbody>
+</table>
+<p>Die Mail lässt sich nicht abschalten, du kannst aber wie bei den anderen Mails einen eigenen Text verwenden. Der
+Platzhalter <strong>Grund</strong> setzt den passenden Satz ein; die Vorschau zeigt ein Beispiel.</p>
+<p>Keine Mail geht hinaus,</p>
+<ul>
+<li>wenn der Zählpunkt trotzdem an der Gemeinschaft teilnimmt,</li>
+<li>wenn der Netzbetreiber dieselbe Ablehnung nur wiederholt,</li>
+<li>wenn beim Zählpunkt ein anderer Grund steht, z. B. weil er außerhalb des Gebiets der Gemeinschaft liegt,</li>
+<li>wenn das Mitglied keine E-Mail-Adresse hat.</li>
+</ul>
+<p>Lässt sich die Mail nicht verschicken, steht das unter <a href="../07-nachrichten/">Nachrichten</a>.</p>
 <h2 id="der-standardtext">Der Standardtext<a class="headerlink" href="#der-standardtext" title="Link zu diesem Abschnitt">&para;</a></h2>
 <p>Ein Klick auf eine Mail öffnet sie. Solange der Schalter <strong>Eigenen Text verwenden</strong> aus ist, verschickt eegFaktura
 den Standardtext. Der Kasten darunter sagt das ausdrücklich, Betreff und Text sind zum Lesen da und gesperrt:</p>
@@ -882,7 +939,7 @@ Ein neues Bild ist zunächst <strong>Klein</strong> (200 px breit). Klickst du e
 <thead>
 <tr>
 <th></th>
-<th>Freigabe-Aufforderung, Zählpunkt aktiv, Zählpunkt inaktiv</th>
+<th>Freigabe-Aufforderung, Zählpunkt aktiv, Zählpunkt inaktiv, <a href="#freigabe-fehlt">Freigabe fehlt</a></th>
 <th>Rechnung / Gutschrift</th>
 </tr>
 </thead>
@@ -974,9 +1031,9 @@ nicht gespeichert ist. So kannst du Änderungen prüfen, bevor du sie speicherst
 <h2 id="gut-zu-wissen">Gut zu wissen<a class="headerlink" href="#gut-zu-wissen" title="Link zu diesem Abschnitt">&para;</a></h2>
 <ul>
 <li>
-<p><strong>Kopie an die Gemeinschaft:</strong> Die Mails „Freigabe-Aufforderung“, „Zählpunkt aktiv“ und „Zählpunkt inaktiv“ gehen
-  mit der E-Mail-Adresse der Gemeinschaft (EEG-Seite → Kontakt) in Kopie hinaus. Die Mail „Rechnung /
-  Gutschrift“ geht nur dann in Kopie an die Gemeinschaft, wenn in den Abrechnungseinstellungen der Schalter
+<p><strong>Kopie an die Gemeinschaft:</strong> Die Mails „Freigabe-Aufforderung“, „Zählpunkt aktiv“, „Zählpunkt inaktiv“ und
+  <a href="#freigabe-fehlt">„Freigabe fehlt“</a> gehen mit der E-Mail-Adresse der Gemeinschaft (EEG-Seite → Kontakt) in Kopie
+  hinaus. Die Mail „Rechnung / Gutschrift“ geht nur dann in Kopie an die Gemeinschaft, wenn in den Abrechnungseinstellungen der Schalter
   „Kopie jeder Rechnungs-/Gutschrift-Mail an die EEG senden“ an ist (siehe
   <a href="../05-abrechnung/#kopie-der-mails-und-telefonnummer">Kopie der Mails und Telefonnummer</a>).</p>
 </li>
