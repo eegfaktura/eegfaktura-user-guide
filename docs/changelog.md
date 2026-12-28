@@ -3,18 +3,12 @@
 Neue Funktionen von eegFaktura, die du als EEG-Admin bemerkst. Die Kapitel beschreiben jeweils den aktuellen
 Stand.
 
-## In der Pilot-Zone
-
---8<-- "pilot.md"
+## Dezember 2026
 
 - **Mail „Freigabe fehlt“:** scheitert eine Anmeldung an der Datenfreigabe, erfährt das Mitglied es per Mail, die du
   anpassen kannst → [Die Mail „Freigabe fehlt“](03-email-texte.md#freigabe-fehlt)
-- **Anmeldung:** „Noch kein fernauslesbarer Zähler“ und „Summe … übersteigt 100%“ sind nur noch Hinweise, die
-  Anmeldung läuft weiter und du musst nichts neu anmelden →
-  [Hinweise zum Zähler](08-prozesse.md#hinweise-zaehler)
-
-## Dezember 2026
-
+- **Anmeldung:** „Noch kein fernauslesbarer Zähler“ ist nur noch ein Hinweis, die Anmeldung läuft weiter und du musst
+  nichts neu anmelden → [Hinweis zum Zähler](08-prozesse.md#hinweise-zaehler)
 - **Zugriff von Anbietern:** einem registrierten Anbieter zustimmen und den Zugriff wieder beenden →
   [Zugriff beenden](anbieter-zugriff.md#zugriff-beenden)
 - **Versorgungslücken:** war ein Zählpunkt kurz nicht in der Gemeinschaft und ist beim selben Mitglied wieder aktiv,
