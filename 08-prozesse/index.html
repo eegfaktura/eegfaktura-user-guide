@@ -830,7 +830,7 @@
   <a href="#hinweise-zaehler" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Hinweise zum Zähler und zu den Aufteilungsschlüsseln
+        Hinweis zum Zähler
       
     </span>
   </a>
@@ -948,12 +948,6 @@ Netzbetreiber mehrere Zählpunkte mit verschiedenen Gründen ab oder bricht er a
 Grund, und je Grund kommt eine eigene Benachrichtigung. Ist die Ursache geklärt (z. B. das Mitglied stimmt doch zu),
 meldest du den Zählpunkt mit <strong>Zählpunkt aktivieren</strong> (oben) erneut an.</p>
 <h3 id="mail-freigabe-fehlt">Mail an das Mitglied, wenn die Freigabe fehlt<a class="headerlink" href="#mail-freigabe-fehlt" title="Link zu diesem Abschnitt">&para;</a></h3>
-<div class="admonition info">
-<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
-<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
-Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
-es dort noch anders aussehen.</p>
-</div>
 <p>Lehnt der Netzbetreiber ab, weil das Mitglied die Datenfreigabe abgelehnt oder nicht rechtzeitig bestätigt hat, oder
 bricht er ab, weil das Mitglied die Zustimmung zurückgezogen hat, bekommt das Mitglied die Mail
 <a href="../03-email-texte/#freigabe-fehlt">„Freigabe fehlt“</a>, die Gemeinschaft in Kopie. Bei einem Abbruch wegen instabiler
@@ -1111,12 +1105,6 @@ der noch läuft.</p>
 <p>Eine angenommene Anforderung (ANTWORT_PT) heißt noch nicht, dass die Daten da sind — das zeigt erst ein Eintrag unter
 <strong>Versenden der Energiedaten</strong>.</p>
 <h3 id="antworten-mit-mehreren-grunden">Antworten mit mehreren Gründen<a class="headerlink" href="#antworten-mit-mehreren-grunden" title="Link zu diesem Abschnitt">&para;</a></h3>
-<div class="admonition info">
-<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
-<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
-Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
-es dort noch anders aussehen.</p>
-</div>
 <p>Nennt der Netzbetreiber in einer Antwort mehrere Gründe, zeigt die Prozess History alle, durch Komma getrennt, z. B.
 bei einer abgelehnten Nachforderung „Zählpunkt nicht dem Lieferanten zugeordnet, Ungültige Anforderungsdaten“.</p>
 <h2 id="haufige-ablehnungsgrunde">Häufige Ablehnungsgründe<a class="headerlink" href="#haufige-ablehnungsgrunde" title="Link zu diesem Abschnitt">&para;</a></h2>
@@ -1174,11 +1162,11 @@ bei einer abgelehnten Nachforderung „Zählpunkt nicht dem Lieferanten zugeordn
 </tr>
 <tr>
 <td>Teilnahmefaktor von 100 % würde überschritten werden</td>
-<td>der Zählpunkt nimmt schon an einer anderen Gemeinschaft teil: dort zuerst den Faktor senken</td>
+<td>der Netzbetreiber lehnt ab, weil der Zählpunkt schon an einer anderen Gemeinschaft teilnimmt oder dort gerade angemeldet wird: einen der Faktoren senken und neu anmelden</td>
 </tr>
 <tr>
 <td>Summe der gemeldeten Aufteilungsschlüssel übersteigt 100%</td>
-<td>nur beim statischen Verteilmodell: die Verteilungsfaktoren der Gemeinschaft ergeben zusammen mehr als 100 % (der Netzbetreiber versteht sie dann als Anteile); prüfe die Faktoren — <strong>siehe Hinweis unter der Tabelle</strong></td>
+<td>nur bei älteren Gemeinschaften mit fester Aufteilung: keine Ablehnung, die Anmeldung läuft weiter. Nicht zu verwechseln mit dem Teilnahmefaktor (Zeile darüber)</td>
 </tr>
 <tr>
 <td>Teilnahme-Limit wird überschritten</td>
@@ -1204,24 +1192,15 @@ unter <a href="../einrichtung-hilfe/#datenfreigabe-der-mitglieder">Datenfreigabe
 Netzbetreiber-ID auf Tippfehler oder Leerzeichen.</p>
 <div class="admonition warning">
 <p class="admonition-title">Steht ein Zählpunkt deswegen als „nicht angenommen“ da</p>
-<p>„Noch kein fernauslesbarer Zähler“ und „Summe … übersteigt 100%“ sind in der Antwort des Netzbetreibers auf die
-Anmeldung nur Hinweise: Die Anmeldung läuft dort weiter. Steht der Zählpunkt trotzdem als „nicht angenommen“ da,
+<p>„Noch kein fernauslesbarer Zähler“ ist in der Antwort des Netzbetreibers auf die Anmeldung nur ein Hinweis: Die Anmeldung läuft dort weiter. Steht der Zählpunkt trotzdem als „nicht angenommen“ da,
 <strong>lösche ihn nicht und melde ihn nicht neu an.</strong> Bitte das Mitglied, die Datenfreigabe im Portal des
 Netzbetreibers zu bestätigen (eine Mail „Freigabe-Aufforderung“ hat es dann unter Umständen nicht bekommen). Mit
 dem Abschluss der Anmeldung wird der Zählpunkt aktiv.</p>
 </div>
-<h3 id="hinweise-zaehler">Hinweise zum Zähler und zu den Aufteilungsschlüsseln<a class="headerlink" href="#hinweise-zaehler" title="Link zu diesem Abschnitt">&para;</a></h3>
-<div class="admonition info">
-<p class="admonition-title">Derzeit nur in der Pilot-Zone</p>
-<p>Diese Funktion bzw. dieses Verhalten gibt es derzeit nur in der <strong>Pilot-Zone</strong> für eine kleine Zahl von
-Friendly Usern. In der allgemeinen Version von eegFaktura kommt es mit einem der nächsten Releases; bis dahin kann
-es dort noch anders aussehen.</p>
-</div>
-<p>Nennt der Netzbetreiber in seiner Antwort auf die Anmeldung „Noch kein fernauslesbarer Zähler eingebaut“ oder „Summe
-der gemeldeten Aufteilungsschlüssel übersteigt 100%“, ist das keine Ablehnung. Der Zählpunkt bleibt bei „Zustimmung
+<h3 id="hinweise-zaehler">Hinweis zum Zähler<a class="headerlink" href="#hinweise-zaehler" title="Link zu diesem Abschnitt">&para;</a></h3>
+<p>Nennt der Netzbetreiber in seiner Antwort auf die Anmeldung „Noch kein fernauslesbarer Zähler eingebaut“, ist das keine Ablehnung. Der Zählpunkt bleibt bei „Zustimmung
 des Mitglieds noch ausstehend.“, der Hinweis steht fett dahinter. Das Mitglied bekommt die Mail
-„Freigabe-Aufforderung“. Du musst den Zählpunkt nicht neu anmelden. Bei den Aufteilungsschlüsseln prüfe die
-Verteilungsfaktoren deiner Gemeinschaft.</p>
+„Freigabe-Aufforderung“. Du musst den Zählpunkt nicht neu anmelden.</p>
 <h2 id="wie-lange-dauert-es">Wie lange dauert es?<a class="headerlink" href="#wie-lange-dauert-es" title="Link zu diesem Abschnitt">&para;</a></h2>
 <p>Erfahrungswerte aus der Praxis, je nach Netzbetreiber verschieden:</p>
 <ul>
