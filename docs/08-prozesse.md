@@ -71,7 +71,8 @@ später wieder teilnehmen, ist eine neue Anmeldung nötig.
 ![Zählpunkt abmelden](images/prozesse-abmelden.png)
 
 1. Wähle **Mitglied** und **Zählpunkt** (mehrere möglich).
-2. Wähle unter **Zeitraum** das Ende der Teilnahme (frühestens morgen). Optional trägst du eine
+2. Wähle unter **Zeitraum** das Ende der Teilnahme (frühestens heute, höchstens 30 Arbeitstage im Voraus; in der
+   allgemeinen Version derzeit noch frühestens morgen). Optional trägst du eine
    [Begründung](#begrundung) ein.
 3. Klicke auf **Anfordern** und bestätige „Datenfreigabe aufheben“ mit **Aufheben**.
 
