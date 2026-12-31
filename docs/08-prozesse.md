@@ -71,14 +71,20 @@ später wieder teilnehmen, ist eine neue Anmeldung nötig.
 ![Zählpunkt abmelden](images/prozesse-abmelden.png)
 
 1. Wähle **Mitglied** und **Zählpunkt** (mehrere möglich).
-2. Wähle unter **Zeitraum** das Ende der Teilnahme (frühestens heute, höchstens 30 Arbeitstage im Voraus; in der
-   allgemeinen Version derzeit noch frühestens morgen). Optional trägst du eine
+2. Wähle unter **Zeitraum** das [Ende der Teilnahme](#ende-der-teilnahme). Optional trägst du eine
    [Begründung](#begrundung) ein.
 3. Klicke auf **Anfordern** und bestätige „Datenfreigabe aufheben“ mit **Aufheben**.
 
 **Fehlt die Kennung der Datenfreigabe (Consent-ID)** — das kommt bei importierten Zählpunkten vor —, meldet eegFaktura
 das beim Anfordern. Fordere dann zuerst die [Teilnehmerliste](#teilnehmerliste-anfordern) an. Sobald sie da ist, hat
 eegFaktura die Kennung selbst eingetragen, und du forderst die Abmeldung noch einmal an.
+
+### Ende der Teilnahme {#ende-der-teilnahme}
+
+--8<-- "pilot.md"
+
+Das Ende liegt frühestens **heute** und höchstens **30 Arbeitstage** im Voraus; den letzten möglichen Tag nennt die Zeile
+unter dem Feld. Beginnt die Teilnahme des Zählpunkts erst später, ist ihr erster Tag das früheste Ende.
 
 ### Begründung
 

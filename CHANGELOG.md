@@ -26,8 +26,8 @@ All notable changes to this guide. Format: [Keep a Changelog](https://keepachang
   and the abort under „In der Pilot-Zone“; sorting, preselection and search are not listed (rule 3).
 
 ### Fixed
-- Chapter 8 „Zählpunkt abmelden“: the end can be the current day, at most 30 working days ahead (platform#327); the
-  general version still starts tomorrow until the production release.
+- Chapter 8 „Zählpunkt abmelden“: the end can be the current day, at most 30 working days ahead (platform#327), with
+  the pilot hint; „Was ist neu?“ lists it under „In der Pilot-Zone“.
 - Review of the guide against the released code (23.12.2026): „Stammdaten importieren“ no longer lists the English import
   hints (German with row and column since eegfaktura-backend 1.23.0); chapter 5 names the fifth check „Versorgungslücken“
   (eegfaktura-web 1.40.0); „EEG-Seite“ names the labels of the company number per legal form (eegfaktura-web 1.34.0);
