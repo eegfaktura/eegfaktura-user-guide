@@ -9,6 +9,8 @@ Stand.
 
 - **Zählpunkt abmelden:** das Ende der Teilnahme kann schon der heutige Tag sein →
   [Ende der Teilnahme](08-prozesse.md#ende-der-teilnahme)
+- **Mail „Freigabe fehlt“:** der Standardtext sagt klarer, was passiert ist und was das Mitglied tun kann →
+  [Was im Standardtext steht](03-email-texte.md#freigabe-fehlt-text)
 
 ## Dezember 2026
 
