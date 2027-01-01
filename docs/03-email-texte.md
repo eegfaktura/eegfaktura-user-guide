@@ -35,14 +35,7 @@ Bei jeder Mail siehst du, was gerade verschickt wird:
 ## Die Mail „Freigabe fehlt“ {#freigabe-fehlt}
 
 Scheitert die Anmeldung eines Zählpunkts an der Datenfreigabe, sagt eegFaktura das dem Mitglied selbst. Die Mail geht
-mit der E-Mail-Adresse der Gemeinschaft in Kopie hinaus. Der Betreff des Standardtexts lautet „Dein Zählpunkt nimmt
-noch nicht an der Energiegemeinschaft teil“. Je nach Anlass nennt die Mail diesen Grund:
-
-| Anlass | Grund in der Mail |
-|--------|-------------------|
-| das Mitglied hat die Datenfreigabe nicht rechtzeitig bestätigt | „Die Datenfreigabe wurde nicht rechtzeitig bestätigt, deshalb ist die Anmeldung leider abgelaufen.“ |
-| das Mitglied hat die Datenfreigabe abgelehnt | „Du hast die Datenfreigabe abgelehnt.“ |
-| das Mitglied hat die Zustimmung zurückgezogen, bevor die Anmeldung abgeschlossen war | „Du hast deine Zustimmung zur Datenfreigabe zurückgezogen, bevor die Anmeldung abgeschlossen war. Deshalb wurde sie abgebrochen.“ |
+mit der E-Mail-Adresse der Gemeinschaft in Kopie hinaus.
 
 Die Mail lässt sich nicht abschalten, du kannst aber wie bei den anderen Mails einen eigenen Text verwenden. Der
 Platzhalter **Grund** setzt den passenden Satz ein; die Vorschau zeigt ein Beispiel.
@@ -55,6 +48,20 @@ Keine Mail geht hinaus,
 - wenn das Mitglied keine E-Mail-Adresse hat.
 
 Lässt sich die Mail nicht verschicken, steht das unter [Nachrichten](07-nachrichten.md).
+
+### Was im Standardtext steht {#freigabe-fehlt-text}
+
+--8<-- "pilot.md"
+
+Der Betreff lautet „Dein Zählpunkt nimmt derzeit nicht an der Energiegemeinschaft teil“. Die Mail sagt dem Mitglied,
+dass es die Datenfreigabe für diese Anmeldung nicht mehr nachholen kann und sich bei euch melden soll, wenn es
+teilnehmen möchte. Je nach Anlass nennt sie diesen Grund:
+
+| Anlass | Grund in der Mail |
+|--------|-------------------|
+| das Mitglied hat die Datenfreigabe nicht rechtzeitig bestätigt | „Deine Bestätigung der Datenfreigabe ist bei deinem Netzbetreiber nicht rechtzeitig eingelangt. Deshalb ist die Anmeldung abgelaufen.“ |
+| das Mitglied hat die Datenfreigabe abgelehnt | „Du hast die Datenfreigabe bei deinem Netzbetreiber abgelehnt.“ |
+| das Mitglied hat die Datenfreigabe zurückgezogen, bevor die Anmeldung abgeschlossen war | „Du hast die Datenfreigabe zurückgezogen, bevor die Anmeldung abgeschlossen war. Deshalb wurde die Anmeldung abgebrochen.“ |
 
 ## Der Standardtext
 

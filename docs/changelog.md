@@ -3,6 +3,15 @@
 Neue Funktionen von eegFaktura, die du als EEG-Admin bemerkst. Die Kapitel beschreiben jeweils den aktuellen
 Stand.
 
+## In der Pilot-Zone
+
+--8<-- "pilot.md"
+
+- **Zählpunkt abmelden:** das Ende der Teilnahme kann schon der heutige Tag sein →
+  [Ende der Teilnahme](08-prozesse.md#ende-der-teilnahme)
+- **Mail „Freigabe fehlt“:** der Standardtext sagt klarer, was passiert ist und was das Mitglied tun kann →
+  [Was im Standardtext steht](03-email-texte.md#freigabe-fehlt-text)
+
 ## Dezember 2026
 
 - **Mail „Freigabe fehlt“:** scheitert eine Anmeldung an der Datenfreigabe, erfährt das Mitglied es per Mail, die du
